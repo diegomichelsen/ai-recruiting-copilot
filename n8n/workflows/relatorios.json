@@ -1,0 +1,208 @@
+{
+  "id": "recrRelator0001",
+  "name": "Recrutamento · relatórios diário e semanal",
+  "active": false,
+  "pinData": {},
+  "nodes": [
+    {
+      "id": "818c8c11-a1fd-5c0f-b4d8-844d77ac6d00",
+      "name": "Sobre",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -60,
+        -280
+      ],
+      "parameters": {
+        "content": "## Relatórios para o RH\nDiário às 07:00 e semanal às segundas 07:30: HTML + PDF com funil por vaga, tempo economizado, entrevistas, equidade e LGPD, enviados por e-mail ao RH (simulado sem SMTP).",
+        "width": 900,
+        "height": 160
+      }
+    },
+    {
+      "id": "388eecc0-1c7f-548a-b2f7-9cbb11422b01",
+      "name": "Todo dia 07:00",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        -40
+      ],
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0 7 * * *"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "c2a29bf3-6915-53e5-aceb-0513820b5c46",
+      "name": "Segunda 07:30",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        340
+      ],
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "30 7 * * 1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "8767affb-dcad-5c4a-9fee-1b023810876a",
+      "name": "Simulador · fim da semana",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        0,
+        150
+      ],
+      "webhookId": "e0db933e-a2c8-5b69-b890-a2300496f20d",
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "relatorios",
+        "responseMode": "lastNode",
+        "options": {}
+      }
+    },
+    {
+      "id": "ac2eeea0-f965-5318-ad2a-b438c4d349a0",
+      "name": "Semanal?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        260,
+        150
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "7683aa84-394a-576e-9f01-01dae88f2487",
+              "leftValue": "={{ $json.body.tipo }}",
+              "rightValue": "semanal",
+              "operator": {
+                "type": "string",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "e9e4321f-b9ca-5c6c-acab-adcda4033874",
+      "name": "Relatório diário (HTML + PDF + e-mail)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        540,
+        20
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "=http://api:8000/relatorios/diario",
+        "options": {
+          "timeout": 120000
+        }
+      }
+    },
+    {
+      "id": "edb0bf77-4890-5e3c-b102-4fef455f3e95",
+      "name": "Relatório semanal (HTML + PDF + e-mail)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        540,
+        280
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "=http://api:8000/relatorios/semanal",
+        "options": {
+          "timeout": 120000
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Todo dia 07:00": {
+      "main": [
+        [
+          {
+            "node": "Relatório diário (HTML + PDF + e-mail)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Segunda 07:30": {
+      "main": [
+        [
+          {
+            "node": "Relatório semanal (HTML + PDF + e-mail)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Simulador · fim da semana": {
+      "main": [
+        [
+          {
+            "node": "Semanal?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Semanal?": {
+      "main": [
+        [
+          {
+            "node": "Relatório semanal (HTML + PDF + e-mail)",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Relatório diário (HTML + PDF + e-mail)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "America/Sao_Paulo",
+    "saveManualExecutions": true,
+    "saveDataSuccessExecution": "all",
+    "saveDataErrorExecution": "all",
+    "errorWorkflow": "recrErros000001"
+  }
+}

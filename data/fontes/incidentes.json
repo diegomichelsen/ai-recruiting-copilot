@@ -1,0 +1,17 @@
+{
+ "descricao": "Falhas planejadas para demonstrar retry com backoff, alerta e retomada sem perda (o cursor só avança com sucesso).",
+ "falhas": [
+  {
+   "ciclo": 10,
+   "fonte": "email",
+   "falhas_seguidas": 1,
+   "erro": "IMAP: tempo esgotado na caixa vagas@"
+  },
+  {
+   "ciclo": 18,
+   "fonte": "drive",
+   "falhas_seguidas": 3,
+   "erro": "HTTP 503 da API do Drive"
+  }
+ ]
+}

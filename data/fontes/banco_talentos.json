@@ -1,0 +1,282 @@
+[
+ {
+  "id_origem": "BT-300",
+  "importado_em": "2026-12-01T00:30:00-03:00",
+  "nome": "Camila Ribeiro",
+  "email": "camila.ribeiro31@email.exemplo",
+  "telefone": "(41) 98579-8187",
+  "area_interesse": "Escritório central",
+  "consentimento_em": "2026-03-06T00:00:00-03:00",
+  "atualizado_em": "2026-03-25T00:00:00-03:00",
+  "curriculo": {
+   "formato": "pdf_texto",
+   "texto": "CAMILA RIBEIRO\ncamila.ribeiro31@email.exemplo · (41) 98579-8187\n\nOBJETIVO\nAtuar como analista de e-commerce pleno.\n\nEXPERIÊNCIA PROFISSIONAL\nAnalista de e-commerce na Agência Pixel Norte, de janeiro de 2022 a julho de 2026\n• Relatórios de vendas online no Excel\n• Campanhas na loja virtual e acompanhamento de vendas online\nConsultora de vendas na Loja Moda Viva, de agosto de 2019 a dezembro de 2020\n• Atendimento ao cliente e metas de vendas\n• Organização da vitrine e do estoque da loja\n\nFORMAÇÃO\nBacharelado em Administração — Universidade Araucária (2013)\n\nCURSOS E IDIOMAS\nInglês: básico\n\nHABILIDADES\nExcel avançado, power bi, mercado livre, shopify\n\nDISPONIBILIDADE\nIntegral, híbrido"
+  }
+ },
+ {
+  "id_origem": "BT-301",
+  "importado_em": "2026-12-01T00:31:00-03:00",
+  "nome": "Jéssica Pereira",
+  "email": "jessica.pereira36@email.exemplo",
+  "telefone": "(41) 99750-1862",
+  "area_interesse": "Lojas",
+  "consentimento_em": "2026-09-07T00:00:00-03:00",
+  "atualizado_em": "2026-09-09T00:00:00-03:00",
+  "curriculo": {
+   "formato": "pdf_texto",
+   "texto": "JÉSSICA PEREIRA\njessica.pereira36@email.exemplo · (41) 99750-1862\n\nOBJETIVO\nAtuar como líder de loja (supervisor de turno).\n\nEXPERIÊNCIA PROFISSIONAL\nEncarregada de loja na Supermercado Pão Dourado, de setembro de 2023 a abril de 2026\n• Coordenação de equipe de 8 pessoas e montagem de escala\n• Acompanhamento de indicadores de venda e quebra\nOperadora de caixa na Mercado Bem Viver, de junho de 2020 a setembro de 2023\n• Sangria e conferência do caixa no fim do turno\n• Registro de compras, fechamento de caixa e conferência de troco\nBalconista na Clínica Bem Cuidar, de dezembro de 2017 a junho de 2019\n• Atendimento ao público e resolução de dúvidas\n• Atendimento ao cliente no balcão e por telefone\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Tarumã (2016)\n\nHABILIDADES\nEscala de equipe, indicadores de venda, metas\n\nDISPONIBILIDADE\nTarde, noite e fins de semana"
+  }
+ },
+ {
+  "id_origem": "BT-302",
+  "importado_em": "2026-12-01T00:32:00-03:00",
+  "nome": "Marcelo Moreira Batista",
+  "email": "marcelo.batista69@email.exemplo",
+  "telefone": "(41) 98121-1861",
+  "area_interesse": "Logística",
+  "consentimento_em": "2026-10-04T00:00:00-03:00",
+  "atualizado_em": "2026-10-22T00:00:00-03:00",
+  "curriculo": {
+   "formato": "pdf_texto",
+   "texto": "MARCELO MOREIRA BATISTA\nmarcelo.batista69@email.exemplo · (41) 98121-1861\n\nOBJETIVO\nAtuar como auxiliar de estoque (cd).\n\nEXPERIÊNCIA PROFISSIONAL\nPrimeiro emprego.\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Tarumã (2013)\n\nHABILIDADES\nPontualidade, força de vontade\n\nDISPONIBILIDADE\nSomente manhã"
+  }
+ },
+ {
+  "id_origem": "BT-303",
+  "importado_em": "2026-12-01T00:33:00-03:00",
+  "nome": "Felipe Freitas",
+  "email": "felipe.freitas@email.exemplo",
+  "telefone": "(41) 99442-1740",
+  "area_interesse": "Lojas",
+  "consentimento_em": "2025-09-20T00:00:00-03:00",
+  "atualizado_em": "2025-09-28T00:00:00-03:00",
+  "curriculo": {
+   "formato": "pdf_texto",
+   "texto": "FELIPE FREITAS\nfelipe.freitas@email.exemplo · (41) 99442-1740\n\nOBJETIVO\nAtuar como operador(a) de caixa.\n\nEXPERIÊNCIA PROFISSIONAL\nOperador de caixa na Hipermercado Planalto, de novembro de 2023 até o momento\n• Recebimento em dinheiro, cartão e PIX\n• Registro de compras, fechamento de caixa e conferência de troco\nAtendente na Padaria Trigo Bom, de outubro de 2022 a novembro de 2023\n• Atendimento ao cliente no balcão e por telefone\n• Atendimento ao público e resolução de dúvidas\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Bom Jesus da Serra (2014)\n\nHABILIDADES\nFechamento de caixa, trabalho em equipe\n\nDISPONIBILIDADE\nManhã, tarde e fins de semana (escala 6x1)"
+  }
+ },
+ {
+  "id_origem": "BT-304",
+  "importado_em": "2026-12-01T00:34:00-03:00",
+  "nome": "Luiz Moreira Vieira",
+  "email": "luiz.vieira@email.exemplo",
+  "telefone": "(41) 99994-8030",
+  "area_interesse": "Lojas",
+  "consentimento_em": "2026-09-28T00:00:00-03:00",
+  "atualizado_em": "2026-10-13T00:00:00-03:00",
+  "curriculo": {
+   "formato": "pdf_texto",
+   "texto": "LUIZ MOREIRA VIEIRA\nluiz.vieira@email.exemplo · (41) 99994-8030\nIdade: 50 anos\nData de nascimento: 25/06/1976\nSexo: Masculino\nEstado civil: Casado\nEndereço: Av. das Torres, 97 – Pinheirinho, Curitiba/PR\n\nOBJETIVO\nAtuar como operador(a) de caixa.\n\nEXPERIÊNCIA PROFISSIONAL\nOperador de caixa — Supermercado Pão Dourado (11/2021 – 07/2026)\n• Sangria e conferência do caixa no fim do turno\n• Recebimento em dinheiro, cartão e PIX\nBalconista — Clínica Bem Cuidar (01/2021 – 11/2021)\n• Atendimento ao cliente no balcão e por telefone\n• Atendimento ao público e resolução de dúvidas\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Bom Jesus da Serra (2020)\n\nCURSOS E IDIOMAS\nCurso de atendimento ao cliente, 20 h\n\nHABILIDADES\nFechamento de caixa, trabalho em equipe\n\nDISPONIBILIDADE\nManhã, tarde e fins de semana (escala 6x1)"
+  }
+ },
+ {
+  "id_origem": "BT-305",
+  "importado_em": "2026-12-01T00:35:00-03:00",
+  "nome": "Jefferson Teixeira",
+  "email": "jefferson.teixeira@email.exemplo",
+  "telefone": "(41) 98132-9345",
+  "area_interesse": "Logística",
+  "consentimento_em": "2026-06-17T00:00:00-03:00",
+  "atualizado_em": "2026-07-17T00:00:00-03:00",
+  "curriculo": {
+   "formato": "pdf_texto",
+   "texto": "JEFFERSON TEIXEIRA\njefferson.teixeira@email.exemplo · (41) 98132-9345\n[foto 3x4 anexada]\n\nOBJETIVO\nAtuar como auxiliar de estoque (cd).\n\nEXPERIÊNCIA PROFISSIONAL\nRecepcionista — Oficina Motor Forte (04/2025 – atual)\n• Apoio em serviços gerais\n\nFORMAÇÃO\nEnsino fundamental incompleto (até a 7ª série)\n\nHABILIDADES\nPontualidade, força de vontade\n\nDISPONIBILIDADE\nSomente manhã"
+  }
+ },
+ {
+  "id_origem": "BT-306",
+  "importado_em": "2026-12-01T00:36:00-03:00",
+  "nome": "Vinícius Oliveira",
+  "email": "vinicius.oliveira@email.exemplo",
+  "telefone": "(41) 98666-1929",
+  "area_interesse": "Lojas",
+  "consentimento_em": "2025-11-28T00:00:00-03:00",
+  "atualizado_em": "2025-12-22T00:00:00-03:00",
+  "curriculo": {
+   "formato": "pdf_texto",
+   "texto": "VINÍCIUS OLIVEIRA\nvinicius.oliveira@email.exemplo · (41) 98666-1929\n[foto 3x4 anexada]\nIdade: 21 anos\nData de nascimento: 26/01/2005\nSexo: Masculino\nEstado civil: Casado\nEndereço: Rua das Araucárias, 169 – Xaxim, Curitiba/PR\n\nOBJETIVO\nAtuar como líder de loja (supervisor de turno).\n\nEXPERIÊNCIA PROFISSIONAL\nEncarregado de loja na Supermercado Pão Dourado, de abril de 2026 até o momento\n• Coordenação de equipe de 8 pessoas e montagem de escala\nOperador de caixa na Atacado Ideal Sul, de julho de 2024 a abril de 2026\n• Registro de compras, fechamento de caixa e conferência de troco\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Bom Jesus da Serra (2023)\n\nHABILIDADES\nTrabalho em equipe, comunicação\n\nDISPONIBILIDADE\nNoite e fins de semana"
+  }
+ },
+ {
+  "id_origem": "BT-307",
+  "importado_em": "2026-12-01T00:37:00-03:00",
+  "nome": "Priscila Santos",
+  "email": "priscila.santos@email.exemplo",
+  "telefone": "(41) 98333-9277",
+  "area_interesse": "Lojas",
+  "consentimento_em": "2026-09-22T00:00:00-03:00",
+  "atualizado_em": "2026-09-29T00:00:00-03:00",
+  "curriculo": {
+   "formato": "pdf_texto",
+   "texto": "PRISCILA SANTOS\npriscila.santos@email.exemplo · (41) 98333-9277\n[foto 3x4 anexada]\n\nOBJETIVO\nAtuar como operador(a) de caixa.\n\nEXPERIÊNCIA PROFISSIONAL\nOperadora de caixa na Atacado Ideal Sul, de março de 2023 a março de 2026\n• Registro de compras, fechamento de caixa e conferência de troco\n• Sangria e conferência do caixa no fim do turno\nAtendente na Clínica Bem Cuidar, de junho de 2021 a março de 2022\n• Atendimento ao cliente no balcão e por telefone\n• Atendimento ao público e resolução de dúvidas\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Tarumã (2019)\n\nCURSOS E IDIOMAS\nCurso de atendimento ao cliente, 20 h\n\nHABILIDADES\nFechamento de caixa, trabalho em equipe\n\nDISPONIBILIDADE\nManhã, tarde e fins de semana (escala 6x1)"
+  }
+ },
+ {
+  "id_origem": "BT-308",
+  "importado_em": "2026-12-01T00:38:00-03:00",
+  "nome": "Wesley Vieira",
+  "email": "wesley.vieira@email.exemplo",
+  "telefone": "(41) 99563-4904",
+  "area_interesse": "Lojas",
+  "consentimento_em": "2026-09-11T00:00:00-03:00",
+  "atualizado_em": "2026-10-11T00:00:00-03:00",
+  "curriculo": {
+   "formato": "pdf_texto",
+   "texto": "WESLEY VIEIRA\nwesley.vieira@email.exemplo · (41) 99563-4904\nIdade: 59 anos\nData de nascimento: 27/10/1967\nSexo: Masculino\nEstado civil: Divorciado\nEndereço: Rua Pinhão, 515 – Portão, Curitiba/PR\n\nOBJETIVO\nAtuar como operador(a) de caixa.\n\nEXPERIÊNCIA PROFISSIONAL\nAtendente — Farmácia Vida Plena (01/2024 – 03/2026)\n• Atendimento ao público e resolução de dúvidas\n\nFORMAÇÃO\nTécnico em Administração — Colégio Técnico Sul (2008)\n\nHABILIDADES\nAtendimento ao cliente, troco\n\nDISPONIBILIDADE\nTarde e fins de semana"
+  }
+ },
+ {
+  "id_origem": "BT-309",
+  "importado_em": "2026-12-01T00:39:00-03:00",
+  "nome": "Felipe Nascimento",
+  "email": "felipe.nascimento47@email.exemplo",
+  "telefone": "(41) 99942-9315",
+  "area_interesse": "Lojas",
+  "consentimento_em": "2026-01-01T00:00:00-03:00",
+  "atualizado_em": "2026-01-06T00:00:00-03:00",
+  "curriculo": {
+   "formato": "pdf_texto",
+   "texto": "FELIPE NASCIMENTO\nfelipe.nascimento47@email.exemplo · (41) 99942-9315\nIdade: 51 anos\nData de nascimento: 15/11/1975\nSexo: Masculino\nEstado civil: Casado\nEndereço: Rua das Araucárias, 562 – CIC, Curitiba/PR\n\nOBJETIVO\nAtuar como operador(a) de caixa.\n\nEXPERIÊNCIA PROFISSIONAL\n2022 - 2026 | Operador de PDV | Atacado Ideal Sul\n• Registro de compras, fechamento de caixa e conferência de troco\n• Recebimento em dinheiro, cartão e PIX\n2020 - 2021 | Recepcionista | Farmácia Vida Plena\n• Atendimento ao público e resolução de dúvidas\n• Atendimento ao cliente no balcão e por telefone\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Bom Jesus da Serra (2012)\n\nHABILIDADES\nFechamento de caixa, trabalho em equipe\n\nDISPONIBILIDADE\nManhã, tarde e fins de semana (escala 6x1)"
+  }
+ },
+ {
+  "id_origem": "BT-310",
+  "importado_em": "2026-12-01T00:40:00-03:00",
+  "nome": "Rafaela Batista",
+  "email": "rafaela.batista@email.exemplo",
+  "telefone": "(41) 99579-1194",
+  "area_interesse": "Logística",
+  "consentimento_em": "2026-06-15T00:00:00-03:00",
+  "atualizado_em": "2026-06-24T00:00:00-03:00",
+  "curriculo": {
+   "formato": "pdf_texto",
+   "texto": "RAFAELA BATISTA\nrafaela.batista@email.exemplo · (41) 99579-1194\n[foto 3x4 anexada]\nIdade: 58 anos\nData de nascimento: 05/02/1968\nSexo: Feminino\nEstado civil: Divorciada\nEndereço: Rua Ipê Amarelo, 366 – Pinheirinho, Curitiba/PR\n\nOBJETIVO\nAtuar como auxiliar de estoque (cd).\n\nEXPERIÊNCIA PROFISSIONAL\nRepositora — Distribuidora Pinhão (01/2026 – 06/2026)\n• Inventário mensal e organização do estoque\nAuxiliar administrativa — Escritório Contábil Alvorada (04/2024 – 12/2025)\n• Rotinas administrativas e arquivo\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Tarumã (2019)\n\nHABILIDADES\nOrganização, pontualidade\n\nDISPONIBILIDADE\nTarde e noite"
+  }
+ },
+ {
+  "id_origem": "BT-311",
+  "importado_em": "2026-12-01T00:41:00-03:00",
+  "nome": "Marcelo Kowalski Lima",
+  "email": "marcelo.lima60@email.exemplo",
+  "telefone": "(41) 99565-9371",
+  "area_interesse": "Lojas",
+  "consentimento_em": "2026-10-12T00:00:00-03:00",
+  "atualizado_em": "2026-11-05T00:00:00-03:00",
+  "curriculo": {
+   "formato": "pdf_texto",
+   "texto": "MARCELO KOWALSKI LIMA\nmarcelo.lima60@email.exemplo · (41) 99565-9371\nIdade: 19 anos\nData de nascimento: 16/02/2007\nSexo: Masculino\nEstado civil: Divorciado\nEndereço: Rua Gralha Azul, 927 – Hauer, Curitiba/PR\n\nOBJETIVO\nAtuar como líder de loja (supervisor de turno).\n\nEXPERIÊNCIA PROFISSIONAL\nLíder de caixa na Mercado Bem Viver, de agosto de 2025 a março de 2026\n• Coordenação de equipe de 8 pessoas e montagem de escala\nOperador de caixa na Mercado Bem Viver, de fevereiro de 2023 a agosto de 2024\n• Registro de compras, fechamento de caixa e conferência de troco\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Tarumã (2013)\n\nHABILIDADES\nTrabalho em equipe, comunicação\n\nDISPONIBILIDADE\nNoite e fins de semana"
+  }
+ },
+ {
+  "id_origem": "BT-312",
+  "importado_em": "2026-12-01T00:42:00-03:00",
+  "nome": "Fernanda Dias",
+  "email": "fernanda.dias66@email.exemplo",
+  "telefone": "(41) 99727-2186",
+  "area_interesse": "Escritório central",
+  "consentimento_em": "2026-02-15T00:00:00-03:00",
+  "atualizado_em": "2026-03-05T00:00:00-03:00",
+  "curriculo": {
+   "formato": "pdf_texto",
+   "texto": "FERNANDA DIAS\nfernanda.dias66@email.exemplo · (41) 99727-2186\n[foto 3x4 anexada]\n\nOBJETIVO\nAtuar como analista de e-commerce pleno.\n\nEXPERIÊNCIA PROFISSIONAL\nAnalista de e-commerce na Magazine Horizonte, de junho de 2023 a abril de 2026\n• Relatórios de vendas online no Excel\n• Campanhas na loja virtual e acompanhamento de vendas online\nVendedora na Óptica Visão Clara, de outubro de 2022 a junho de 2023\n• Organização da vitrine e do estoque da loja\n• Atendimento ao cliente e metas de vendas\n\nFORMAÇÃO\nBacharelado em Administração — Universidade Araucária (2005)\n\nCURSOS E IDIOMAS\nInglês: básico\n\nHABILIDADES\nExcel avançado, power bi, sql, mercado livre, shopify\n\nDISPONIBILIDADE\nIntegral, híbrido"
+  }
+ },
+ {
+  "id_origem": "BT-313",
+  "importado_em": "2026-12-01T00:43:00-03:00",
+  "nome": "Gilberto Gomes Vieira",
+  "email": "gilberto.vieira@email.exemplo",
+  "telefone": "(41) 98550-5368",
+  "area_interesse": "Logística",
+  "consentimento_em": "2026-09-21T00:00:00-03:00",
+  "atualizado_em": "2026-10-13T00:00:00-03:00",
+  "curriculo": {
+   "formato": "pdf_texto",
+   "texto": "GILBERTO GOMES VIEIRA\ngilberto.vieira@email.exemplo · (41) 98550-5368\n\nOBJETIVO\nAtuar como auxiliar de estoque (cd).\n\nEXPERIÊNCIA PROFISSIONAL\nAuxiliar administrativo na Oficina Motor Forte, de janeiro de 2026 até o momento\n• Rotinas administrativas e arquivo\n\nFORMAÇÃO\nEnsino fundamental completo — Escola Municipal Pinheiros (2013)\n\nHABILIDADES\nPontualidade, força de vontade\n\nDISPONIBILIDADE\nSomente manhã"
+  }
+ },
+ {
+  "id_origem": "BT-314",
+  "importado_em": "2026-12-01T00:44:00-03:00",
+  "nome": "Fábio Araújo",
+  "email": "fabio.araujo@email.exemplo",
+  "telefone": "(41) 99102-4534",
+  "area_interesse": "Logística",
+  "consentimento_em": "2026-07-25T00:00:00-03:00",
+  "atualizado_em": "2026-08-16T00:00:00-03:00",
+  "curriculo": {
+   "formato": "pdf_texto",
+   "texto": "FÁBIO ARAÚJO\nfabio.araujo@email.exemplo · (41) 99102-4534\n\nOBJETIVO\nAtuar como auxiliar de estoque (cd).\n\nEXPERIÊNCIA PROFISSIONAL\n2026 - atual | Conferente | Armazém Serra Verde\n• Inventário mensal e organização do estoque\n2023 - 2026 | Auxiliar administrativo | Gráfica Ponto Final\n• Rotinas administrativas e arquivo\n\nFORMAÇÃO\nEnsino fundamental completo — Escola Municipal Pinheiros (2018)\n\nHABILIDADES\nOrganização, pontualidade\n\nDISPONIBILIDADE\nTarde e noite"
+  }
+ },
+ {
+  "id_origem": "BT-315",
+  "importado_em": "2026-12-01T00:45:00-03:00",
+  "nome": "Sueli Zanetti Silva",
+  "email": "sueli.silva14@email.exemplo",
+  "telefone": "(41) 98159-5091",
+  "area_interesse": "Logística",
+  "consentimento_em": "2025-10-18T00:00:00-03:00",
+  "atualizado_em": "2025-11-12T00:00:00-03:00",
+  "curriculo": {
+   "formato": "pdf_texto",
+   "texto": "SUELI ZANETTI SILVA\nsueli.silva14@email.exemplo · (41) 98159-5091\n\nOBJETIVO\nAtuar como auxiliar de estoque (cd).\n\nEXPERIÊNCIA PROFISSIONAL\nConferente — Armazém Serra Verde (07/2026 – atual)\n• Inventário mensal e organização do estoque\nAuxiliar administrativa — Escritório Contábil Alvorada (05/2025 – 07/2026)\n• Rotinas administrativas e arquivo\n\nFORMAÇÃO\nEnsino fundamental completo — Escola Municipal Pinheiros (2020)\n\nHABILIDADES\nOrganização, pontualidade\n\nDISPONIBILIDADE\nTarde e noite"
+  }
+ },
+ {
+  "id_origem": "BT-316",
+  "importado_em": "2026-12-01T00:46:00-03:00",
+  "nome": "Isabela Barbosa",
+  "email": "isabela.barbosa@email.exemplo",
+  "telefone": "(41) 98646-9880",
+  "area_interesse": "Lojas",
+  "consentimento_em": "2026-06-14T00:00:00-03:00",
+  "atualizado_em": "2026-06-26T00:00:00-03:00",
+  "curriculo": {
+   "formato": "pdf_texto",
+   "texto": "ISABELA BARBOSA\nisabela.barbosa@email.exemplo · (41) 98646-9880\n\nOBJETIVO\nAtuar como operador(a) de caixa.\n\nEXPERIÊNCIA PROFISSIONAL\nBalconista na Clínica Bem Cuidar, de janeiro de 2025 a maio de 2026\n• Atendimento ao público e resolução de dúvidas\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Bom Jesus da Serra (2008)\n\nHABILIDADES\nAtendimento ao cliente, troco\n\nDISPONIBILIDADE\nTarde e fins de semana"
+  }
+ },
+ {
+  "id_origem": "BT-317",
+  "importado_em": "2026-12-01T00:47:00-03:00",
+  "nome": "Eduardo Rodrigues",
+  "email": "eduardo.rodrigues17@email.exemplo",
+  "telefone": "(41) 99101-8280",
+  "area_interesse": "Escritório central",
+  "consentimento_em": "2026-09-04T00:00:00-03:00",
+  "atualizado_em": "2026-09-24T00:00:00-03:00",
+  "curriculo": {
+   "formato": "pdf_texto",
+   "texto": "EDUARDO RODRIGUES\neduardo.rodrigues17@email.exemplo · (41) 99101-8280\n[foto 3x4 anexada]\n\nOBJETIVO\nAtuar como analista de e-commerce pleno.\n\nEXPERIÊNCIA PROFISSIONAL\nVendedor — Loja Moda Viva (10/2024 – 06/2026)\n• Organização da vitrine e do estoque da loja\nRecepcionista — Construtora Monte Azul (01/2024 – 10/2024)\n• Rotinas administrativas e arquivo\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Tarumã (2007)\n\nCURSOS E IDIOMAS\nInglês: básico\n\nHABILIDADES\nExcel básico, canva\n\nDISPONIBILIDADE\nMeio período (tarde)"
+  }
+ },
+ {
+  "id_origem": "BT-318",
+  "importado_em": "2026-12-01T00:48:00-03:00",
+  "nome": "Sérgio Teixeira Freitas",
+  "email": "sergio.freitas@email.exemplo",
+  "telefone": "(41) 98453-3073",
+  "area_interesse": "Lojas",
+  "consentimento_em": "2026-04-05T00:00:00-03:00",
+  "atualizado_em": "2026-04-23T00:00:00-03:00",
+  "curriculo": {
+   "formato": "pdf_texto",
+   "texto": "SÉRGIO TEIXEIRA FREITAS\nsergio.freitas@email.exemplo · (41) 98453-3073\n\nOBJETIVO\nAtuar como líder de loja (supervisor de turno).\n\nEXPERIÊNCIA PROFISSIONAL\nLíder de caixa — Hipermercado Planalto (02/2024 – 05/2026)\n• Abertura e fechamento da loja e inventário\n• Coordenação de equipe de 8 pessoas e montagem de escala\nOperador de PDV — Hipermercado Planalto (02/2021 – 02/2024)\n• Sangria e conferência do caixa no fim do turno\n• Recebimento em dinheiro, cartão e PIX\nBalconista — Farmácia Vida Plena (09/2018 – 02/2020)\n• Atendimento ao cliente no balcão e por telefone\n• Atendimento ao público e resolução de dúvidas\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Tarumã (2009)\n\nHABILIDADES\nEscala de equipe, trabalho em equipe\n\nDISPONIBILIDADE\nTarde, noite e fins de semana"
+  }
+ },
+ {
+  "id_origem": "BT-319",
+  "importado_em": "2026-12-01T00:49:00-03:00",
+  "nome": "Renato Dias",
+  "email": "renato.dias6@email.exemplo",
+  "telefone": "(41) 99392-8023",
+  "area_interesse": "Escritório central",
+  "consentimento_em": "2026-07-18T00:00:00-03:00",
+  "atualizado_em": "2026-07-28T00:00:00-03:00",
+  "curriculo": {
+   "formato": "pdf_texto",
+   "texto": "RENATO DIAS\nrenato.dias6@email.exemplo · (41) 99392-8023\n\nOBJETIVO\nAtuar como analista de e-commerce pleno.\n\nEXPERIÊNCIA PROFISSIONAL\n2025 - 2026 | Analista de marketplace | Loja Virtual Casa & Cia\n• Cadastro de produtos e preços no marketplace\n2023 - 2025 | Ajudante geral | Construtora Monte Azul\n• Rotinas administrativas e arquivo\n\nFORMAÇÃO\nGraduação em Marketing em andamento — Universidade Araucária\n\nCURSOS E IDIOMAS\nInglês: básico\n\nHABILIDADES\nExcel, canva\n\nDISPONIBILIDADE\nIntegral"
+  }
+ }
+]
