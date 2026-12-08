@@ -1,0 +1,74 @@
+{
+  "id": "recrErros000001",
+  "name": "Recrutamento · alerta de falha do fluxo",
+  "active": false,
+  "pinData": {},
+  "nodes": [
+    {
+      "id": "818c8c11-a1fd-5c0f-b4d8-844d77ac6d00",
+      "name": "Sobre",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -60,
+        -220
+      ],
+      "parameters": {
+        "content": "## Alerta de falha do fluxo\nQualquer erro não recuperado nos workflows de recrutamento cai aqui e vira alerta no Slack (simulado sem webhook).",
+        "width": 700,
+        "height": 150
+      }
+    },
+    {
+      "id": "aab33d93-3d8d-5c34-be57-173da22bd233",
+      "name": "Erro em workflow",
+      "type": "n8n-nodes-base.errorTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "3ab8e7f0-16eb-5831-a543-32f62109974f",
+      "name": "Alertar RH (Slack)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        280,
+        0
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "=http://api:8000/alertas/falha-fluxo",
+        "options": {
+          "timeout": 120000
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json) }}"
+      }
+    }
+  ],
+  "connections": {
+    "Erro em workflow": {
+      "main": [
+        [
+          {
+            "node": "Alertar RH (Slack)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "America/Sao_Paulo",
+    "saveManualExecutions": true,
+    "saveDataSuccessExecution": "all",
+    "saveDataErrorExecution": "all"
+  }
+}

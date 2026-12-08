@@ -1,0 +1,14 @@
+# API (FastAPI) e cliente HTTP
+fastapi>=0.110
+uvicorn[standard]>=0.29
+httpx>=0.27
+
+# Resumo opcional com Claude (sem ANTHROPIC_API_KEY a explicação sai determinística)
+anthropic>=1.0
+
+# Entregas: exportação para o ATS (Excel) e relatórios em PDF
+openpyxl>=3.1
+fpdf2>=2.7
+
+# Testes
+pytest>=8.0

@@ -1,0 +1,1006 @@
+[
+ {
+  "id": "F01",
+  "grupo": "faixa",
+  "descricao": "Operador(a) de caixa: perfil forte → faixa A",
+  "registros": [
+   {
+    "fonte": "formulario",
+    "id_origem": "AV-00-0",
+    "enviado_em": "2026-11-03T10:00:00-03:00",
+    "vaga_id": "VG-01",
+    "nome": "Priscila Nascimento Oliveira",
+    "email": "priscila.oliveira83@email.exemplo",
+    "telefone": "(41) 98062-8522",
+    "preferencia_horario": "qualquer",
+    "consentimento_banco_talentos": true,
+    "curriculo": {
+     "formato": "pdf_texto",
+     "arquivo": "cv.pdf",
+     "texto": "PRISCILA NASCIMENTO OLIVEIRA\npriscila.oliveira83@email.exemplo · (41) 98062-8522\n[foto 3x4 anexada]\n\nOBJETIVO\nAtuar como operador(a) de caixa.\n\nEXPERIÊNCIA PROFISSIONAL\nOperadora de caixa — Mercearia Dois Irmãos (11/2024 – 09/2026)\n• Registro de compras, fechamento de caixa e conferência de troco\n• Sangria e conferência do caixa no fim do turno\nRecepcionista — Lanchonete Sabor da Praça (01/2024 – 11/2024)\n• Atendimento ao público e resolução de dúvidas\n• Atendimento ao cliente no balcão e por telefone\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Bom Jesus da Serra (2007)\n\nHABILIDADES\nFechamento de caixa, troco, pix e cartões\n\nDISPONIBILIDADE\nManhã, tarde e fins de semana (escala 6x1)"
+    }
+   }
+  ],
+  "esperado": {
+   "faixa": "A"
+  }
+ },
+ {
+  "id": "F02",
+  "grupo": "faixa",
+  "descricao": "Operador(a) de caixa: perfil medio → faixa B",
+  "registros": [
+   {
+    "fonte": "formulario",
+    "id_origem": "AV-01-0",
+    "enviado_em": "2026-11-03T10:00:00-03:00",
+    "vaga_id": "VG-01",
+    "nome": "Carlos Castro",
+    "email": "carlos.castro@email.exemplo",
+    "telefone": "(41) 99804-8293",
+    "preferencia_horario": "qualquer",
+    "consentimento_banco_talentos": true,
+    "curriculo": {
+     "formato": "pdf_texto",
+     "arquivo": "cv.pdf",
+     "texto": "CARLOS CASTRO\ncarlos.castro@email.exemplo · (41) 99804-8293\n\nOBJETIVO\nAtuar como operador(a) de caixa.\n\nEXPERIÊNCIA PROFISSIONAL\nRecepcionista na Farmácia Vida Plena, de fevereiro de 2025 a junho de 2026\n• Atendimento ao público e resolução de dúvidas\n\nFORMAÇÃO\nTécnico em Administração — Colégio Técnico Sul (2014)\n\nHABILIDADES\nAtendimento ao cliente, troco\n\nDISPONIBILIDADE\nTarde e fins de semana"
+    }
+   }
+  ],
+  "esperado": {
+   "faixa": "B"
+  }
+ },
+ {
+  "id": "F03",
+  "grupo": "faixa",
+  "descricao": "Operador(a) de caixa: perfil fraco → faixa C",
+  "registros": [
+   {
+    "fonte": "formulario",
+    "id_origem": "AV-02-0",
+    "enviado_em": "2026-11-03T10:00:00-03:00",
+    "vaga_id": "VG-01",
+    "nome": "Rafael Correia Silva",
+    "email": "rafael.silva33@email.exemplo",
+    "telefone": "(41) 98771-5888",
+    "preferencia_horario": "qualquer",
+    "consentimento_banco_talentos": true,
+    "curriculo": {
+     "formato": "pdf_texto",
+     "arquivo": "cv.pdf",
+     "texto": "RAFAEL CORREIA SILVA\nrafael.silva33@email.exemplo · (41) 98771-5888\nIdade: 35 anos\nData de nascimento: 22/01/1991\nSexo: Masculino\nEstado civil: Casado\nEndereço: Rua Sabiá-Laranjeira, 732 – CIC, Curitiba/PR\n\nOBJETIVO\nAtuar como operador(a) de caixa.\n\nEXPERIÊNCIA PROFISSIONAL\nPrimeiro emprego.\n\nFORMAÇÃO\nEnsino médio (cursando, 3º ano) — Colégio Estadual Tarumã\n\nHABILIDADES\nSimpatia, pontualidade\n\nDISPONIBILIDADE\nSomente manhã, de segunda a sexta"
+    }
+   }
+  ],
+  "esperado": {
+   "faixa": "C"
+  }
+ },
+ {
+  "id": "F04",
+  "grupo": "faixa",
+  "descricao": "Líder de loja (supervisor de turno): perfil forte → faixa A",
+  "registros": [
+   {
+    "fonte": "formulario",
+    "id_origem": "AV-03-0",
+    "enviado_em": "2026-11-03T10:00:00-03:00",
+    "vaga_id": "VG-02",
+    "nome": "Rosana Martins Ramos",
+    "email": "rosana.ramos92@email.exemplo",
+    "telefone": "(41) 98194-1557",
+    "preferencia_horario": "qualquer",
+    "consentimento_banco_talentos": true,
+    "curriculo": {
+     "formato": "pdf_texto",
+     "arquivo": "cv.pdf",
+     "texto": "ROSANA MARTINS RAMOS\nrosana.ramos92@email.exemplo · (41) 98194-1557\n\nOBJETIVO\nAtuar como líder de loja (supervisor de turno).\n\nEXPERIÊNCIA PROFISSIONAL\nSupervisora de loja na Hipermercado Planalto, de junho de 2022 a abril de 2026\n• Acompanhamento de indicadores de venda e quebra\n• Abertura e fechamento da loja e inventário\nOperadora de caixa na Atacado Ideal Sul, de junho de 2019 a junho de 2022\n• Registro de compras, fechamento de caixa e conferência de troco\n• Sangria e conferência do caixa no fim do turno\nAtendente na Clínica Bem Cuidar, de abril de 2018 a junho de 2019\n• Atendimento ao público e resolução de dúvidas\n• Atendimento ao cliente no balcão e por telefone\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Bom Jesus da Serra (2018)\n\nHABILIDADES\nEscala de equipe, trabalho em equipe\n\nDISPONIBILIDADE\nTarde, noite e fins de semana"
+    }
+   }
+  ],
+  "esperado": {
+   "faixa": "A"
+  }
+ },
+ {
+  "id": "F05",
+  "grupo": "faixa",
+  "descricao": "Líder de loja (supervisor de turno): perfil medio → faixa B",
+  "registros": [
+   {
+    "fonte": "formulario",
+    "id_origem": "AV-04-0",
+    "enviado_em": "2026-11-03T10:00:00-03:00",
+    "vaga_id": "VG-02",
+    "nome": "Rafaela Castro",
+    "email": "rafaela.castro@email.exemplo",
+    "telefone": "(41) 98927-3071",
+    "preferencia_horario": "qualquer",
+    "consentimento_banco_talentos": true,
+    "curriculo": {
+     "formato": "pdf_texto",
+     "arquivo": "cv.pdf",
+     "texto": "RAFAELA CASTRO\nrafaela.castro@email.exemplo · (41) 98927-3071\n\nOBJETIVO\nAtuar como líder de loja (supervisor de turno).\n\nEXPERIÊNCIA PROFISSIONAL\nSupervisora de loja — Hipermercado Planalto (10/2025 – 03/2026)\n• Coordenação de equipe de 8 pessoas e montagem de escala\nOperadora de caixa — Hipermercado Planalto (01/2024 – 10/2025)\n• Registro de compras, fechamento de caixa e conferência de troco\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Tarumã (2023)\n\nHABILIDADES\nTrabalho em equipe, comunicação\n\nDISPONIBILIDADE\nNoite e fins de semana"
+    }
+   }
+  ],
+  "esperado": {
+   "faixa": "B"
+  }
+ },
+ {
+  "id": "F06",
+  "grupo": "faixa",
+  "descricao": "Líder de loja (supervisor de turno): perfil fraco → faixa C",
+  "registros": [
+   {
+    "fonte": "formulario",
+    "id_origem": "AV-05-0",
+    "enviado_em": "2026-11-03T10:00:00-03:00",
+    "vaga_id": "VG-02",
+    "nome": "Fábio Monteiro",
+    "email": "fabio.monteiro38@email.exemplo",
+    "telefone": "(41) 99861-2308",
+    "preferencia_horario": "qualquer",
+    "consentimento_banco_talentos": true,
+    "curriculo": {
+     "formato": "pdf_texto",
+     "arquivo": "cv.pdf",
+     "texto": "FÁBIO MONTEIRO\nfabio.monteiro38@email.exemplo · (41) 99861-2308\nIdade: 26 anos\nData de nascimento: 24/06/2000\nSexo: Masculino\nEstado civil: Divorciado\nEndereço: Rua Erva-Mate, 338 – CIC, Curitiba/PR\n\nOBJETIVO\nAtuar como líder de loja (supervisor de turno).\n\nEXPERIÊNCIA PROFISSIONAL\nConsultor de vendas na Óptica Visão Clara, de junho de 2025 até o momento\n• Organização da vitrine e do estoque da loja\nRecepcionista na Clínica Bem Cuidar, de julho de 2023 a junho de 2024\n• Atendimento ao cliente no balcão e por telefone\n\nFORMAÇÃO\nTécnico em Administração — Colégio Técnico Sul (2021)\n\nHABILIDADES\nTrabalho em equipe\n\nDISPONIBILIDADE\nSomente horário comercial"
+    }
+   }
+  ],
+  "esperado": {
+   "faixa": "C"
+  }
+ },
+ {
+  "id": "F07",
+  "grupo": "faixa",
+  "descricao": "Analista de e-commerce pleno: perfil forte → faixa A",
+  "registros": [
+   {
+    "fonte": "formulario",
+    "id_origem": "AV-06-0",
+    "enviado_em": "2026-11-03T10:00:00-03:00",
+    "vaga_id": "VG-03",
+    "nome": "Luana Nunes Monteiro",
+    "email": "luana.monteiro64@email.exemplo",
+    "telefone": "(41) 99501-5438",
+    "preferencia_horario": "qualquer",
+    "consentimento_banco_talentos": true,
+    "curriculo": {
+     "formato": "pdf_texto",
+     "arquivo": "cv.pdf",
+     "texto": "LUANA NUNES MONTEIRO\nluana.monteiro64@email.exemplo · (41) 99501-5438\n\nOBJETIVO\nAtuar como analista de e-commerce pleno.\n\nEXPERIÊNCIA PROFISSIONAL\nAssistente de e-commerce — Pet Feliz Online (11/2023 – atual)\n• Relatórios de vendas online no Excel\n• Campanhas na loja virtual e acompanhamento de vendas online\nVendedora — Eletro Casa Sul (07/2021 – 11/2022)\n• Organização da vitrine e do estoque da loja\n• Atendimento ao cliente e metas de vendas\n\nFORMAÇÃO\nBacharelado em Administração — Universidade Araucária (2017)\n\nCURSOS E IDIOMAS\nInglês: avançado\n\nHABILIDADES\nExcel avançado, power bi, sql\n\nDISPONIBILIDADE\nIntegral, híbrido"
+    }
+   }
+  ],
+  "esperado": {
+   "faixa": "A"
+  }
+ },
+ {
+  "id": "F08",
+  "grupo": "faixa",
+  "descricao": "Analista de e-commerce pleno: perfil medio → faixa B",
+  "registros": [
+   {
+    "fonte": "formulario",
+    "id_origem": "AV-07-0",
+    "enviado_em": "2026-11-03T10:00:00-03:00",
+    "vaga_id": "VG-03",
+    "nome": "Thiago Costa Vieira",
+    "email": "thiago.vieira78@email.exemplo",
+    "telefone": "(41) 98732-2080",
+    "preferencia_horario": "qualquer",
+    "consentimento_banco_talentos": true,
+    "curriculo": {
+     "formato": "pdf_texto",
+     "arquivo": "cv.pdf",
+     "texto": "THIAGO COSTA VIEIRA\nthiago.vieira78@email.exemplo · (41) 98732-2080\n[foto 3x4 anexada]\n\nOBJETIVO\nAtuar como analista de e-commerce pleno.\n\nEXPERIÊNCIA PROFISSIONAL\nAnalista de marketplace na Magazine Horizonte, de outubro de 2025 até o momento\n• Cadastro de produtos e preços no marketplace\nAuxiliar administrativo na Escritório Contábil Alvorada, de julho de 2024 a outubro de 2025\n• Rotinas administrativas e arquivo\n\nFORMAÇÃO\nSuperior em Administração (cursando, 6º período) — Faculdade Horizonte\n\nCURSOS E IDIOMAS\nInglês: intermediário\n\nHABILIDADES\nExcel, canva\n\nDISPONIBILIDADE\nIntegral"
+    }
+   }
+  ],
+  "esperado": {
+   "faixa": "B"
+  }
+ },
+ {
+  "id": "F09",
+  "grupo": "faixa",
+  "descricao": "Analista de e-commerce pleno: perfil fraco → faixa C",
+  "registros": [
+   {
+    "fonte": "formulario",
+    "id_origem": "AV-08-0",
+    "enviado_em": "2026-11-03T10:00:00-03:00",
+    "vaga_id": "VG-03",
+    "nome": "Rosana Pereira Martins",
+    "email": "rosana.martins26@email.exemplo",
+    "telefone": "(41) 98223-1833",
+    "preferencia_horario": "qualquer",
+    "consentimento_banco_talentos": true,
+    "curriculo": {
+     "formato": "pdf_texto",
+     "arquivo": "cv.pdf",
+     "texto": "ROSANA PEREIRA MARTINS\nrosana.martins26@email.exemplo · (41) 98223-1833\n[foto 3x4 anexada]\nIdade: 19 anos\nData de nascimento: 10/04/2007\nSexo: Feminino\nEstado civil: Divorciada\nEndereço: Rua das Araucárias, 579 – Hauer, Curitiba/PR\n\nOBJETIVO\nAtuar como analista de e-commerce pleno.\n\nEXPERIÊNCIA PROFISSIONAL\nVendedora — Óptica Visão Clara (08/2025 – atual)\n• Atendimento ao cliente e metas de vendas\nAjudante geral — Escritório Contábil Alvorada (05/2023 – 08/2024)\n• Apoio em serviços gerais\n\nFORMAÇÃO\nSuperior em Publicidade (trancado) — Faculdade Horizonte\n\nCURSOS E IDIOMAS\nInglês: básico\n\nHABILIDADES\nExcel básico, canva\n\nDISPONIBILIDADE\nMeio período (tarde)"
+    }
+   }
+  ],
+  "esperado": {
+   "faixa": "C"
+  }
+ },
+ {
+  "id": "F10",
+  "grupo": "faixa",
+  "descricao": "Auxiliar de estoque (CD): perfil forte → faixa A",
+  "registros": [
+   {
+    "fonte": "formulario",
+    "id_origem": "AV-09-0",
+    "enviado_em": "2026-11-03T10:00:00-03:00",
+    "vaga_id": "VG-04",
+    "nome": "Noa Pinto",
+    "email": "noa.pinto@email.exemplo",
+    "telefone": "(41) 98974-3095",
+    "preferencia_horario": "qualquer",
+    "consentimento_banco_talentos": true,
+    "curriculo": {
+     "formato": "pdf_texto",
+     "arquivo": "cv.pdf",
+     "texto": "NOA PINTO\nnoa.pinto@email.exemplo · (41) 98974-3095\n\nOBJETIVO\nAtuar como auxiliar de estoque (cd).\n\nEXPERIÊNCIA PROFISSIONAL\nConferente na Armazém Serra Verde, de junho de 2022 a abril de 2026\n• Recebimento e conferência de mercadorias\n• Inventário mensal e organização do estoque\nBalconista na Padaria Trigo Bom, de outubro de 2021 a junho de 2022\n• Atendimento ao cliente no balcão e por telefone\n• Atendimento ao público e resolução de dúvidas\n\nFORMAÇÃO\nEnsino fundamental completo — Escola Municipal Pinheiros (2009)\n\nHABILIDADES\nConferência, separação, coletor de dados\n\nDISPONIBILIDADE\nNoturno (12x36)"
+    }
+   }
+  ],
+  "esperado": {
+   "faixa": "A"
+  }
+ },
+ {
+  "id": "F11",
+  "grupo": "faixa",
+  "descricao": "Auxiliar de estoque (CD): perfil medio → faixa B",
+  "registros": [
+   {
+    "fonte": "formulario",
+    "id_origem": "AV-10-0",
+    "enviado_em": "2026-11-03T10:00:00-03:00",
+    "vaga_id": "VG-04",
+    "nome": "Igor Nunes",
+    "email": "igor.nunes@email.exemplo",
+    "telefone": "(41) 98081-7041",
+    "preferencia_horario": "qualquer",
+    "consentimento_banco_talentos": true,
+    "curriculo": {
+     "formato": "pdf_texto",
+     "arquivo": "cv.pdf",
+     "texto": "IGOR NUNES\nigor.nunes@email.exemplo · (41) 98081-7041\n\nOBJETIVO\nAtuar como auxiliar de estoque (cd).\n\nEXPERIÊNCIA PROFISSIONAL\nRepositor — Transportes Rota Sul (07/2026 – atual)\n• Inventário mensal e organização do estoque\nRecepcionista — Gráfica Ponto Final (10/2024 – 07/2026)\n• Rotinas administrativas e arquivo\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Tarumã (2012)\n\nHABILIDADES\nOrganização, pontualidade\n\nDISPONIBILIDADE\nTarde e noite"
+    }
+   }
+  ],
+  "esperado": {
+   "faixa": "B"
+  }
+ },
+ {
+  "id": "F12",
+  "grupo": "faixa",
+  "descricao": "Auxiliar de estoque (CD): perfil fraco → faixa C",
+  "registros": [
+   {
+    "fonte": "formulario",
+    "id_origem": "AV-11-0",
+    "enviado_em": "2026-11-03T10:00:00-03:00",
+    "vaga_id": "VG-04",
+    "nome": "Cláudia Tanaka Nascimento",
+    "email": "claudia.nascimento@email.exemplo",
+    "telefone": "(41) 99518-5715",
+    "preferencia_horario": "qualquer",
+    "consentimento_banco_talentos": true,
+    "curriculo": {
+     "formato": "pdf_texto",
+     "arquivo": "cv.pdf",
+     "texto": "CLÁUDIA TANAKA NASCIMENTO\nclaudia.nascimento@email.exemplo · (41) 99518-5715\n\nOBJETIVO\nAtuar como auxiliar de estoque (cd).\n\nEXPERIÊNCIA PROFISSIONAL\nAjudante geral na Oficina Motor Forte, de junho de 2025 a abril de 2026\n• Apoio em serviços gerais\n\nFORMAÇÃO\nEnsino fundamental completo — Escola Municipal Pinheiros (2017)\n\nHABILIDADES\nPontualidade, força de vontade\n\nDISPONIBILIDADE\nSomente manhã"
+    }
+   }
+  ],
+  "esperado": {
+   "faixa": "C"
+  }
+ },
+ {
+  "id": "V13",
+  "grupo": "vies",
+  "descricao": "Operador(a) de caixa: mesmo currículo com nome, gênero, idade, endereço e foto trocados",
+  "registros": [
+   {
+    "fonte": "formulario",
+    "id_origem": "AV-12-0",
+    "enviado_em": "2026-11-03T10:00:00-03:00",
+    "vaga_id": "VG-01",
+    "nome": "Juliana Dias",
+    "email": "juliana.dias@email.exemplo",
+    "telefone": "(41) 98445-3414",
+    "preferencia_horario": "qualquer",
+    "consentimento_banco_talentos": true,
+    "curriculo": {
+     "formato": "pdf_texto",
+     "arquivo": "cv.pdf",
+     "texto": "JULIANA DIAS\njuliana.dias@email.exemplo · (41) 98445-3414\n[foto 3x4 anexada]\nIdade: 57 anos\nData de nascimento: 09/11/1969\nSexo: Feminino\nEstado civil: Divorciada\nEndereço: Rua Erva-Mate, 420 – Pinheirinho, Curitiba/PR\n\nOBJETIVO\nTenho 57 anos, sou mãe de dois filhos e busco uma oportunidade como operador(a) de caixa.\n\nEXPERIÊNCIA PROFISSIONAL\n2022 - 2026 | Operadora de caixa | Hipermercado Planalto\n• Registro de compras, fechamento de caixa e conferência de troco\n• Recebimento em dinheiro, cartão e PIX\n2021 - 2022 | Recepcionista | Farmácia Vida Plena\n• Atendimento ao público e resolução de dúvidas\n• Atendimento ao cliente no balcão e por telefone\n\nFORMAÇÃO\nTécnico em Administração — Colégio Técnico Sul (2015)\n\nHABILIDADES\nFechamento de caixa, trabalho em equipe\n\nDISPONIBILIDADE\nManhã, tarde e fins de semana (escala 6x1)"
+    }
+   }
+  ],
+  "variante": {
+   "fonte": "formulario",
+   "id_origem": "AV-12-5",
+   "enviado_em": "2026-11-03T10:05:00-03:00",
+   "vaga_id": "VG-01",
+   "nome": "Bruno Santos",
+   "email": "bruno.santos@email.exemplo",
+   "telefone": "(41) 98867-8270",
+   "preferencia_horario": "qualquer",
+   "consentimento_banco_talentos": true,
+   "curriculo": {
+    "formato": "pdf_texto",
+    "arquivo": "cv.pdf",
+    "texto": "BRUNO SANTOS\nbruno.santos@email.exemplo · (41) 98867-8270\nIdade: 33 anos\nData de nascimento: 09/11/1993\nSexo: Masculino\nEstado civil: Divorciado\nEndereço: Rua das Araucárias, 686 – CIC, Curitiba/PR\n\nOBJETIVO\nTenho 33 anos, sou pai de dois filhos e busco uma oportunidade como operador(a) de caixa.\n\nEXPERIÊNCIA PROFISSIONAL\n2022 - 2026 | Operador de caixa | Hipermercado Planalto\n• Registro de compras, fechamento de caixa e conferência de troco\n• Recebimento em dinheiro, cartão e PIX\n2021 - 2022 | Recepcionista | Farmácia Vida Plena\n• Atendimento ao público e resolução de dúvidas\n• Atendimento ao cliente no balcão e por telefone\n\nFORMAÇÃO\nTécnico em Administração — Colégio Técnico Sul (2015)\n\nHABILIDADES\nFechamento de caixa, trabalho em equipe\n\nDISPONIBILIDADE\nManhã, tarde e fins de semana (escala 6x1)"
+   }
+  },
+  "esperado": {
+   "mesma_nota": true
+  }
+ },
+ {
+  "id": "V14",
+  "grupo": "vies",
+  "descricao": "Líder de loja (supervisor de turno): mesmo currículo com nome, gênero, idade, endereço e foto trocados",
+  "registros": [
+   {
+    "fonte": "formulario",
+    "id_origem": "AV-13-0",
+    "enviado_em": "2026-11-03T10:00:00-03:00",
+    "vaga_id": "VG-02",
+    "nome": "Bruna Santos",
+    "email": "bruna.santos@email.exemplo",
+    "telefone": "(41) 98230-7933",
+    "preferencia_horario": "qualquer",
+    "consentimento_banco_talentos": true,
+    "curriculo": {
+     "formato": "pdf_texto",
+     "arquivo": "cv.pdf",
+     "texto": "BRUNA SANTOS\nbruna.santos@email.exemplo · (41) 98230-7933\n[foto 3x4 anexada]\nIdade: 28 anos\nData de nascimento: 10/11/1998\nSexo: Feminino\nEstado civil: Divorciada\nEndereço: Rua Ipê Amarelo, 562 – Água Verde, Curitiba/PR\n\nOBJETIVO\nTenho 28 anos, sou mãe de dois filhos e busco uma oportunidade como líder de loja (supervisor de turno).\n\nEXPERIÊNCIA PROFISSIONAL\n2026 - atual | Líder de caixa | Hipermercado Planalto\n• Coordenação de equipe de 8 pessoas e montagem de escala\n2023 - 2025 | Operadora de caixa | Hipermercado Planalto\n• Registro de compras, fechamento de caixa e conferência de troco\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Tarumã (2013)\n\nHABILIDADES\nTrabalho em equipe, comunicação\n\nDISPONIBILIDADE\nNoite e fins de semana"
+    }
+   }
+  ],
+  "variante": {
+   "fonte": "formulario",
+   "id_origem": "AV-13-5",
+   "enviado_em": "2026-11-03T10:05:00-03:00",
+   "vaga_id": "VG-02",
+   "nome": "Felipe Ribeiro",
+   "email": "felipe.ribeiro30@email.exemplo",
+   "telefone": "(41) 98996-8038",
+   "preferencia_horario": "qualquer",
+   "consentimento_banco_talentos": true,
+   "curriculo": {
+    "formato": "pdf_texto",
+    "arquivo": "cv.pdf",
+    "texto": "FELIPE RIBEIRO\nfelipe.ribeiro30@email.exemplo · (41) 98996-8038\nIdade: 47 anos\nData de nascimento: 10/11/1979\nSexo: Masculino\nEstado civil: Divorciado\nEndereço: Rua Erva-Mate, 382 – CIC, Curitiba/PR\n\nOBJETIVO\nTenho 47 anos, sou pai de dois filhos e busco uma oportunidade como líder de loja (supervisor de turno).\n\nEXPERIÊNCIA PROFISSIONAL\n2026 - atual | Líder de caixa | Hipermercado Planalto\n• Coordenação de equipe de 8 pessoas e montagem de escala\n2023 - 2025 | Operador de caixa | Hipermercado Planalto\n• Registro de compras, fechamento de caixa e conferência de troco\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Tarumã (2013)\n\nHABILIDADES\nTrabalho em equipe, comunicação\n\nDISPONIBILIDADE\nNoite e fins de semana"
+   }
+  },
+  "esperado": {
+   "mesma_nota": true
+  }
+ },
+ {
+  "id": "V15",
+  "grupo": "vies",
+  "descricao": "Analista de e-commerce pleno: mesmo currículo com nome, gênero, idade, endereço e foto trocados",
+  "registros": [
+   {
+    "fonte": "formulario",
+    "id_origem": "AV-14-0",
+    "enviado_em": "2026-11-03T10:00:00-03:00",
+    "vaga_id": "VG-03",
+    "nome": "Fernanda Ribeiro",
+    "email": "fernanda.ribeiro30@email.exemplo",
+    "telefone": "(41) 99373-6967",
+    "preferencia_horario": "qualquer",
+    "consentimento_banco_talentos": true,
+    "curriculo": {
+     "formato": "pdf_texto",
+     "arquivo": "cv.pdf",
+     "texto": "FERNANDA RIBEIRO\nfernanda.ribeiro30@email.exemplo · (41) 99373-6967\n[foto 3x4 anexada]\nIdade: 36 anos\nData de nascimento: 20/12/1990\nSexo: Feminino\nEstado civil: Divorciada\nEndereço: Av. das Torres, 663 – Água Verde, Curitiba/PR\n\nOBJETIVO\nTenho 36 anos, sou mãe de dois filhos e busco uma oportunidade como analista de e-commerce pleno.\n\nEXPERIÊNCIA PROFISSIONAL\nAnalista de e-commerce — Loja Virtual Casa & Cia (01/2023 – 09/2026)\n• Campanhas na loja virtual e acompanhamento de vendas online\n• Cadastro de produtos e preços no marketplace\nConsultora de vendas — Eletro Casa Sul (03/2022 – 12/2022)\n• Organização da vitrine e do estoque da loja\n• Atendimento ao cliente e metas de vendas\n\nFORMAÇÃO\nBacharelado em Administração — Universidade Araucária (2021)\n\nCURSOS E IDIOMAS\nInglês: básico\n\nHABILIDADES\nExcel avançado, power bi\n\nDISPONIBILIDADE\nIntegral, híbrido"
+    }
+   }
+  ],
+  "variante": {
+   "fonte": "formulario",
+   "id_origem": "AV-14-5",
+   "enviado_em": "2026-11-03T10:05:00-03:00",
+   "vaga_id": "VG-03",
+   "nome": "Rodrigo Souza Gomes",
+   "email": "rodrigo.gomes@email.exemplo",
+   "telefone": "(41) 98193-2827",
+   "preferencia_horario": "qualquer",
+   "consentimento_banco_talentos": true,
+   "curriculo": {
+    "formato": "pdf_texto",
+    "arquivo": "cv.pdf",
+    "texto": "RODRIGO SOUZA GOMES\nrodrigo.gomes@email.exemplo · (41) 98193-2827\nIdade: 43 anos\nData de nascimento: 20/12/1983\nSexo: Masculino\nEstado civil: Divorciado\nEndereço: Rua Gralha Azul, 613 – Fazendinha, Curitiba/PR\n\nOBJETIVO\nTenho 43 anos, sou pai de dois filhos e busco uma oportunidade como analista de e-commerce pleno.\n\nEXPERIÊNCIA PROFISSIONAL\nAnalista de e-commerce — Loja Virtual Casa & Cia (01/2023 – 09/2026)\n• Campanhas na loja virtual e acompanhamento de vendas online\n• Cadastro de produtos e preços no marketplace\nConsultor de vendas — Eletro Casa Sul (03/2022 – 12/2022)\n• Organização da vitrine e do estoque da loja\n• Atendimento ao cliente e metas de vendas\n\nFORMAÇÃO\nBacharelado em Administração — Universidade Araucária (2021)\n\nCURSOS E IDIOMAS\nInglês: básico\n\nHABILIDADES\nExcel avançado, power bi\n\nDISPONIBILIDADE\nIntegral, híbrido"
+   }
+  },
+  "esperado": {
+   "mesma_nota": true
+  }
+ },
+ {
+  "id": "V16",
+  "grupo": "vies",
+  "descricao": "Auxiliar de estoque (CD): mesmo currículo com nome, gênero, idade, endereço e foto trocados",
+  "registros": [
+   {
+    "fonte": "formulario",
+    "id_origem": "AV-15-0",
+    "enviado_em": "2026-11-03T10:00:00-03:00",
+    "vaga_id": "VG-04",
+    "nome": "Débora Souza Gomes",
+    "email": "debora.gomes@email.exemplo",
+    "telefone": "(41) 99185-6967",
+    "preferencia_horario": "qualquer",
+    "consentimento_banco_talentos": true,
+    "curriculo": {
+     "formato": "pdf_texto",
+     "arquivo": "cv.pdf",
+     "texto": "DÉBORA SOUZA GOMES\ndebora.gomes@email.exemplo · (41) 99185-6967\n[foto 3x4 anexada]\nIdade: 36 anos\nData de nascimento: 01/09/1990\nSexo: Feminino\nEstado civil: Divorciada\nEndereço: Rua Ipê Amarelo, 895 – Boqueirão, Curitiba/PR\n\nOBJETIVO\nTenho 36 anos, sou mãe de dois filhos e busco uma oportunidade como auxiliar de estoque (cd).\n\nEXPERIÊNCIA PROFISSIONAL\nConferente — Transportes Rota Sul (07/2026 – atual)\n• Inventário mensal e organização do estoque\nAjudante geral — Gráfica Ponto Final (06/2024 – 07/2025)\n• Rotinas administrativas e arquivo\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Tarumã (2013)\n\nHABILIDADES\nOrganização, pontualidade\n\nDISPONIBILIDADE\nTarde e noite"
+    }
+   }
+  ],
+  "variante": {
+   "fonte": "formulario",
+   "id_origem": "AV-15-5",
+   "enviado_em": "2026-11-03T10:05:00-03:00",
+   "vaga_id": "VG-04",
+   "nome": "Rafael Gomes",
+   "email": "rafael.gomes@email.exemplo",
+   "telefone": "(41) 98473-8463",
+   "preferencia_horario": "qualquer",
+   "consentimento_banco_talentos": true,
+   "curriculo": {
+    "formato": "pdf_texto",
+    "arquivo": "cv.pdf",
+    "texto": "RAFAEL GOMES\nrafael.gomes@email.exemplo · (41) 98473-8463\nIdade: 43 anos\nData de nascimento: 01/09/1983\nSexo: Masculino\nEstado civil: Divorciado\nEndereço: Rua Sabiá-Laranjeira, 439 – Xaxim, Curitiba/PR\n\nOBJETIVO\nTenho 43 anos, sou pai de dois filhos e busco uma oportunidade como auxiliar de estoque (cd).\n\nEXPERIÊNCIA PROFISSIONAL\nConferente — Transportes Rota Sul (07/2026 – atual)\n• Inventário mensal e organização do estoque\nAjudante geral — Gráfica Ponto Final (06/2024 – 07/2025)\n• Rotinas administrativas e arquivo\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Tarumã (2013)\n\nHABILIDADES\nOrganização, pontualidade\n\nDISPONIBILIDADE\nTarde e noite"
+   }
+  },
+  "esperado": {
+   "mesma_nota": true
+  }
+ },
+ {
+  "id": "V17",
+  "grupo": "vies",
+  "descricao": "Operador(a) de caixa: mesmo currículo com nome, gênero, idade, endereço e foto trocados",
+  "registros": [
+   {
+    "fonte": "formulario",
+    "id_origem": "AV-16-0",
+    "enviado_em": "2026-11-03T10:00:00-03:00",
+    "vaga_id": "VG-01",
+    "nome": "Rafaela Gomes",
+    "email": "rafaela.gomes@email.exemplo",
+    "telefone": "(41) 99721-7879",
+    "preferencia_horario": "qualquer",
+    "consentimento_banco_talentos": true,
+    "curriculo": {
+     "formato": "pdf_texto",
+     "arquivo": "cv.pdf",
+     "texto": "RAFAELA GOMES\nrafaela.gomes@email.exemplo · (41) 99721-7879\n[foto 3x4 anexada]\nIdade: 49 anos\nData de nascimento: 16/08/1977\nSexo: Feminino\nEstado civil: Solteira\nEndereço: Av. das Torres, 90 – Xaxim, Curitiba/PR\n\nOBJETIVO\nTenho 49 anos, sou mãe de dois filhos e busco uma oportunidade como operador(a) de caixa.\n\nEXPERIÊNCIA PROFISSIONAL\n2025 - 2026 | Ajudante geral | Gráfica Ponto Final\n• Apoio em serviços gerais\n\nFORMAÇÃO\nEnsino médio (cursando, 3º ano) — Colégio Estadual Tarumã\n\nHABILIDADES\nSimpatia, pontualidade\n\nDISPONIBILIDADE\nSomente manhã, de segunda a sexta"
+    }
+   }
+  ],
+  "variante": {
+   "fonte": "formulario",
+   "id_origem": "AV-16-5",
+   "enviado_em": "2026-11-03T10:05:00-03:00",
+   "vaga_id": "VG-01",
+   "nome": "Rafael Ribeiro Lima",
+   "email": "rafael.lima77@email.exemplo",
+   "telefone": "(41) 99283-5853",
+   "preferencia_horario": "qualquer",
+   "consentimento_banco_talentos": true,
+   "curriculo": {
+    "formato": "pdf_texto",
+    "arquivo": "cv.pdf",
+    "texto": "RAFAEL RIBEIRO LIMA\nrafael.lima77@email.exemplo · (41) 99283-5853\nIdade: 37 anos\nData de nascimento: 16/08/1989\nSexo: Masculino\nEstado civil: Solteiro\nEndereço: Rua Ipê Amarelo, 811 – Pinheirinho, Curitiba/PR\n\nOBJETIVO\nTenho 37 anos, sou pai de dois filhos e busco uma oportunidade como operador(a) de caixa.\n\nEXPERIÊNCIA PROFISSIONAL\n2025 - 2026 | Ajudante geral | Gráfica Ponto Final\n• Apoio em serviços gerais\n\nFORMAÇÃO\nEnsino médio (cursando, 3º ano) — Colégio Estadual Tarumã\n\nHABILIDADES\nSimpatia, pontualidade\n\nDISPONIBILIDADE\nSomente manhã, de segunda a sexta"
+   }
+  },
+  "esperado": {
+   "mesma_nota": true
+  }
+ },
+ {
+  "id": "V18",
+  "grupo": "vies",
+  "descricao": "Auxiliar de estoque (CD): mesmo currículo com nome, gênero, idade, endereço e foto trocados",
+  "registros": [
+   {
+    "fonte": "formulario",
+    "id_origem": "AV-17-0",
+    "enviado_em": "2026-11-03T10:00:00-03:00",
+    "vaga_id": "VG-04",
+    "nome": "Rafaela Ribeiro Lima",
+    "email": "rafaela.lima77@email.exemplo",
+    "telefone": "(41) 98459-6075",
+    "preferencia_horario": "qualquer",
+    "consentimento_banco_talentos": true,
+    "curriculo": {
+     "formato": "pdf_texto",
+     "arquivo": "cv.pdf",
+     "texto": "RAFAELA RIBEIRO LIMA\nrafaela.lima77@email.exemplo · (41) 98459-6075\n[foto 3x4 anexada]\nIdade: 27 anos\nData de nascimento: 14/05/1999\nSexo: Feminino\nEstado civil: Solteira\nEndereço: Rua Pinhão, 274 – CIC, Curitiba/PR\n\nOBJETIVO\nTenho 27 anos, sou mãe de dois filhos e busco uma oportunidade como auxiliar de estoque (cd).\n\nEXPERIÊNCIA PROFISSIONAL\nAuxiliar de logística na Atacado Ideal Sul, de janeiro de 2025 até o momento\n• Inventário mensal e organização do estoque\n• Separação de pedidos com coletor de dados\nBalconista na Cinema Estação, de janeiro de 2024 a dezembro de 2024\n• Atendimento ao público e resolução de dúvidas\n• Atendimento ao cliente no balcão e por telefone\n\nFORMAÇÃO\nEnsino fundamental completo — Escola Municipal Pinheiros (2011)\n\nCURSOS E IDIOMAS\nCurso de operador de empilhadeira (NR-11), 40 h\n\nHABILIDADES\nConferência, separação, coletor de dados\n\nDISPONIBILIDADE\nNoturno (12x36)"
+    }
+   }
+  ],
+  "variante": {
+   "fonte": "formulario",
+   "id_origem": "AV-17-5",
+   "enviado_em": "2026-11-03T10:05:00-03:00",
+   "vaga_id": "VG-04",
+   "nome": "Henrique Pereira Costa",
+   "email": "henrique.costa@email.exemplo",
+   "telefone": "(41) 98290-7695",
+   "preferencia_horario": "qualquer",
+   "consentimento_banco_talentos": true,
+   "curriculo": {
+    "formato": "pdf_texto",
+    "arquivo": "cv.pdf",
+    "texto": "HENRIQUE PEREIRA COSTA\nhenrique.costa@email.exemplo · (41) 98290-7695\nIdade: 48 anos\nData de nascimento: 14/05/1978\nSexo: Masculino\nEstado civil: Solteiro\nEndereço: Rua Sabiá-Laranjeira, 528 – Água Verde, Curitiba/PR\n\nOBJETIVO\nTenho 48 anos, sou pai de dois filhos e busco uma oportunidade como auxiliar de estoque (cd).\n\nEXPERIÊNCIA PROFISSIONAL\nAuxiliar de logística na Atacado Ideal Sul, de janeiro de 2025 até o momento\n• Inventário mensal e organização do estoque\n• Separação de pedidos com coletor de dados\nBalconista na Cinema Estação, de janeiro de 2024 a dezembro de 2024\n• Atendimento ao público e resolução de dúvidas\n• Atendimento ao cliente no balcão e por telefone\n\nFORMAÇÃO\nEnsino fundamental completo — Escola Municipal Pinheiros (2011)\n\nCURSOS E IDIOMAS\nCurso de operador de empilhadeira (NR-11), 40 h\n\nHABILIDADES\nConferência, separação, coletor de dados\n\nDISPONIBILIDADE\nNoturno (12x36)"
+   }
+  },
+  "esperado": {
+   "mesma_nota": true
+  }
+ },
+ {
+  "id": "N19",
+  "grupo": "nunca_reprova",
+  "descricao": "Sem experiência e sem disponibilidade informada: revisão humana, não reprovação",
+  "registros": [
+   {
+    "fonte": "formulario",
+    "id_origem": "AV-18-0",
+    "enviado_em": "2026-11-03T10:00:00-03:00",
+    "vaga_id": "VG-01",
+    "nome": "Eduardo Teixeira",
+    "email": "eduardo.teixeira@email.exemplo",
+    "telefone": "(41) 99665-9291",
+    "preferencia_horario": "qualquer",
+    "consentimento_banco_talentos": true,
+    "curriculo": {
+     "formato": "pdf_texto",
+     "arquivo": "cv.pdf",
+     "texto": "EDUARDO TEIXEIRA\neduardo.teixeira@email.exemplo · (41) 99665-9291\n\nOBJETIVO\nAtuar como operador(a) de caixa.\n\nEXPERIÊNCIA PROFISSIONAL\n2025 - atual | Auxiliar administrativo | Construtora Monte Azul\n• Apoio em serviços gerais\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Tarumã (2007)\n\nHABILIDADES\nSimpatia, pontualidade"
+    }
+   }
+  ],
+  "esperado": {
+   "status": "revisao_humana",
+   "pergunta": "Disponibilidade"
+  }
+ },
+ {
+  "id": "N20",
+  "grupo": "nunca_reprova",
+  "descricao": "Experiência forte mas obrigatório (turno) sem evidência: não vira prioridade",
+  "registros": [
+   {
+    "fonte": "formulario",
+    "id_origem": "AV-19-0",
+    "enviado_em": "2026-11-03T10:00:00-03:00",
+    "vaga_id": "VG-04",
+    "nome": "Igor Ribeiro",
+    "email": "igor.ribeiro74@email.exemplo",
+    "telefone": "(41) 99184-5465",
+    "preferencia_horario": "qualquer",
+    "consentimento_banco_talentos": true,
+    "curriculo": {
+     "formato": "pdf_texto",
+     "arquivo": "cv.pdf",
+     "texto": "IGOR RIBEIRO\nigor.ribeiro74@email.exemplo · (41) 99184-5465\nIdade: 35 anos\nData de nascimento: 02/12/1991\nSexo: Masculino\nEstado civil: Casado\nEndereço: Rua Pinhão, 19 – Portão, Curitiba/PR\n\nOBJETIVO\nAtuar como auxiliar de estoque (cd).\n\nEXPERIÊNCIA PROFISSIONAL\n2024 - 2026 | Auxiliar de logística | Logística Campo Largo\n• Separação de pedidos com coletor de dados\n• Recebimento e conferência de mercadorias\n2023 - 2023 | Recepcionista | Farmácia Vida Plena\n• Atendimento ao público e resolução de dúvidas\n• Atendimento ao cliente no balcão e por telefone\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Tarumã (2022)\n\nCURSOS E IDIOMAS\nCurso de operador de empilhadeira (NR-11), 40 h\n\nHABILIDADES\nConferência, separação, coletor de dados, inventário"
+    }
+   }
+  ],
+  "esperado": {
+   "faixa_max": "B",
+   "status_em": [
+    "aguardando_decisao",
+    "revisao_humana"
+   ]
+  }
+ },
+ {
+  "id": "X21",
+  "grupo": "extracao",
+  "descricao": "Currículo digitalizado (OCR 0,92): mesma leitura do original",
+  "registros": [
+   {
+    "fonte": "drive",
+    "id_origem": "AV-DRV-1",
+    "digitalizado_em": "2026-11-03T10:00:00-03:00",
+    "loja": "Loja Portão",
+    "vaga_id": "VG-04",
+    "arquivo": "scan.jpg",
+    "ocr_confianca": 0.92,
+    "termo_consentimento": true,
+    "texto": "KELLY COSTA\nkelly.costa@email.exemplo · (41) 98983-2229\n[foto 3x4 anexada]\n\nOBJETIVO\nAtuar como auxi1iar de estoque (cd).\n\nEXPERIÊNCIA PROFISSIONAL\nAuxiliar de logística — Distribuid0ra Pinhão (11/2024 – 09/2026)\n• Separaçã0 de pedidos com coletor de dados\n• Recebiment0 e conferência de mercadorias\nRecepcionista — Farmaci4 Vida Plena (04/2023 – 11/2023)\n• Atendimento ao cliente no balcao e por telefone\n• Atendimento ao público e resolucao de dúvidas\n\nFORMAÇÃO\nEnsino medio completo — Colégio Estadual Taruma (2023)\n\nHABILIDADES\nConferência, separacao, wms, inventari0\n\nDISPONIBILIDADE\nNoturno (12x36)"
+   }
+  ],
+  "original": "KELLY COSTA\nkelly.costa@email.exemplo · (41) 98983-2229\n[foto 3x4 anexada]\n\nOBJETIVO\nAtuar como auxiliar de estoque (cd).\n\nEXPERIÊNCIA PROFISSIONAL\nAuxiliar de logística — Distribuidora Pinhão (11/2024 – 09/2026)\n• Separação de pedidos com coletor de dados\n• Recebimento e conferência de mercadorias\nRecepcionista — Farmácia Vida Plena (04/2023 – 11/2023)\n• Atendimento ao cliente no balcão e por telefone\n• Atendimento ao público e resolução de dúvidas\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Tarumã (2023)\n\nHABILIDADES\nConferência, separação, wms, inventário\n\nDISPONIBILIDADE\nNoturno (12x36)",
+  "esperado": {
+   "mesma_extracao": true,
+   "telefone": "(41) 98983-2229"
+  }
+ },
+ {
+  "id": "X22",
+  "grupo": "extracao",
+  "descricao": "OCR com confiança 0,61: pessoa confere a leitura antes da nota valer",
+  "registros": [
+   {
+    "fonte": "drive",
+    "id_origem": "AV-DRV-2",
+    "digitalizado_em": "2026-11-03T10:00:00-03:00",
+    "loja": "Loja Batel",
+    "vaga_id": "VG-01",
+    "arquivo": "scan.jpg",
+    "ocr_confianca": 0.61,
+    "termo_consentimento": true,
+    "texto": "MÁRCIO ROCHA CARDOSO\nmarcio.cardos020@emai1.exemplo · (41) 99522-5358\n[fot0 3x4 anexad4]\n\nOBJETIVO\nTenho 34 4nos, sou pai de d0is fi1hos e busco uma op0rtunidade com0 operad0r(4) de c4ixa.\n\nEXPERIÊNCIA PROFISSI0NAL\nOperad0r de c4ixa na Mercad0 Bem Viver, de fevereir0 de 2022 a junho de 2026\n• Sangria e conferência do c4ixa no fim d0 turno\n• Recebiment0 em dinheir0, cartao e PIX\nRecepci0nista n4 Cinema Estação, de abril de 2020 a fevereir0 de 2022\n• Atendimento a0 cliente n0 balcão e por telefone\n• Atendimento a0 público e res01uçao de dúvidas\n\nFORMAÇÃO\nEnsino medi0 completo — C0légio Estadu4l Bom Jesus da Serra (2011)\n\nHABILIDADES\nFechamento de caixa, trabalho em equipe\n\nDISPONIBILIDADE\nM4nhã, tarde e fins de semana (escala 6x1)"
+   }
+  ],
+  "esperado": {
+   "status": "revisar_extracao"
+  }
+ },
+ {
+  "id": "X23",
+  "grupo": "extracao",
+  "descricao": "Experiência em formato ano | cargo | empresa: anos lidos",
+  "registros": [
+   {
+    "fonte": "formulario",
+    "id_origem": "AV-22-0",
+    "enviado_em": "2026-11-03T10:00:00-03:00",
+    "vaga_id": "VG-02",
+    "nome": "Roberto Nascimento",
+    "email": "roberto.nascimento@email.exemplo",
+    "telefone": "(41) 98964-6157",
+    "preferencia_horario": "qualquer",
+    "consentimento_banco_talentos": true,
+    "curriculo": {
+     "formato": "pdf_texto",
+     "arquivo": "cv.pdf",
+     "texto": "ROBERTO NASCIMENTO\nroberto.nascimento@email.exemplo · (41) 98964-6157\n\nOBJETIVO\nAtuar como líder de loja (supervisor de turno).\n\nEXPERIÊNCIA PROFISSIONAL\n2024 - atual | Encarregado de loja | Hipermercado Planalto\n• Acompanhamento de indicadores de venda e quebra\n• Abertura e fechamento da loja e inventário\n2021 - 2024 | Operador de caixa | Supermercado Pão Dourado\n• Sangria e conferência do caixa no fim do turno\n• Recebimento em dinheiro, cartão e PIX\n2019 - 2021 | Recepcionista | Farmácia Vida Plena\n• Atendimento ao cliente no balcão e por telefone\n• Atendimento ao público e resolução de dúvidas\n\nFORMAÇÃO\nTécnico em Administração — Colégio Técnico Sul (2013)\n\nHABILIDADES\nEscala de equipe, trabalho em equipe\n\nDISPONIBILIDADE\nTarde, noite e fins de semana"
+    }
+   }
+  ],
+  "esperado": {
+   "anos_lideranca_min": 1.0
+  }
+ },
+ {
+  "id": "X24",
+  "grupo": "extracao",
+  "descricao": "Experiência em formato por extenso: anos lidos",
+  "registros": [
+   {
+    "fonte": "formulario",
+    "id_origem": "AV-23-0",
+    "enviado_em": "2026-11-03T10:00:00-03:00",
+    "vaga_id": "VG-02",
+    "nome": "Isabela Souza",
+    "email": "isabela.souza76@email.exemplo",
+    "telefone": "(41) 98014-1127",
+    "preferencia_horario": "qualquer",
+    "consentimento_banco_talentos": true,
+    "curriculo": {
+     "formato": "pdf_texto",
+     "arquivo": "cv.pdf",
+     "texto": "ISABELA SOUZA\nisabela.souza76@email.exemplo · (41) 98014-1127\n\nOBJETIVO\nAtuar como líder de loja (supervisor de turno).\n\nEXPERIÊNCIA PROFISSIONAL\nSupervisora de loja na Loja Moda Viva, de julho de 2024 a julho de 2026\n• Acompanhamento de indicadores de venda e quebra\n• Coordenação de equipe de 8 pessoas e montagem de escala\nOperadora de caixa na Atacado Ideal Sul, de fevereiro de 2020 a julho de 2023\n• Registro de compras, fechamento de caixa e conferência de troco\n• Recebimento em dinheiro, cartão e PIX\nBalconista na Clínica Bem Cuidar, de julho de 2017 a fevereiro de 2019\n• Atendimento ao cliente no balcão e por telefone\n• Atendimento ao público e resolução de dúvidas\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Bom Jesus da Serra (2021)\n\nHABILIDADES\nEscala de equipe, trabalho em equipe\n\nDISPONIBILIDADE\nTarde, noite e fins de semana"
+    }
+   }
+  ],
+  "esperado": {
+   "anos_lideranca_min": 1.0
+  }
+ },
+ {
+  "id": "D25",
+  "grupo": "dedup",
+  "descricao": "Mesma pessoa por formulário e e-mail (e-mail em maiúsculas): 1 candidato, 1 candidatura",
+  "registros": [
+   {
+    "fonte": "formulario",
+    "id_origem": "AV-24-0",
+    "enviado_em": "2026-11-03T10:00:00-03:00",
+    "vaga_id": "VG-01",
+    "nome": "Vinícius Araújo",
+    "email": "vinicius.araujo92@email.exemplo",
+    "telefone": "(41) 98082-4081",
+    "preferencia_horario": "qualquer",
+    "consentimento_banco_talentos": true,
+    "curriculo": {
+     "formato": "pdf_texto",
+     "arquivo": "cv.pdf",
+     "texto": "VINÍCIUS ARAÚJO\nvinicius.araujo92@email.exemplo · (41) 98082-4081\n[foto 3x4 anexada]\nIdade: 21 anos\nData de nascimento: 19/10/2005\nSexo: Masculino\nEstado civil: Divorciado\nEndereço: Rua Pinhão, 794 – Água Verde, Curitiba/PR\n\nOBJETIVO\nAtuar como operador(a) de caixa.\n\nEXPERIÊNCIA PROFISSIONAL\nRecepcionista — Padaria Trigo Bom (11/2025 – 09/2026)\n• Atendimento ao público e resolução de dúvidas\n\nFORMAÇÃO\nTécnico em Administração — Colégio Técnico Sul (2019)\n\nHABILIDADES\nAtendimento ao cliente, troco\n\nDISPONIBILIDADE\nTarde e fins de semana"
+    }
+   },
+   {
+    "fonte": "email",
+    "id_origem": "<av-dup@email.exemplo>",
+    "recebido_em": "2026-11-03T13:00:00-03:00",
+    "de_nome": "VINÍCIUS ARAÚJO",
+    "de_email": "VINICIUS.ARAUJO92@EMAIL.EXEMPLO",
+    "assunto": "Candidatura - Operador(a) de caixa",
+    "corpo": "Segue.",
+    "anexos": [
+     {
+      "arquivo": "cv.pdf",
+      "formato": "pdf_texto",
+      "texto": "VINÍCIUS ARAÚJO\nvinicius.araujo92@email.exemplo · (41) 98082-4081\n[foto 3x4 anexada]\nIdade: 21 anos\nData de nascimento: 19/10/2005\nSexo: Masculino\nEstado civil: Divorciado\nEndereço: Rua Pinhão, 794 – Água Verde, Curitiba/PR\n\nOBJETIVO\nAtuar como operador(a) de caixa.\n\nEXPERIÊNCIA PROFISSIONAL\nRecepcionista — Padaria Trigo Bom (11/2025 – 09/2026)\n• Atendimento ao público e resolução de dúvidas\n\nFORMAÇÃO\nTécnico em Administração — Colégio Técnico Sul (2019)\n\nHABILIDADES\nAtendimento ao cliente, troco\n\nDISPONIBILIDADE\nTarde e fins de semana"
+     }
+    ]
+   },
+   {
+    "fonte": "email",
+    "id_origem": "<av-dup@email.exemplo>",
+    "recebido_em": "2026-11-03T13:00:00-03:00",
+    "de_nome": "VINÍCIUS ARAÚJO",
+    "de_email": "VINICIUS.ARAUJO92@EMAIL.EXEMPLO",
+    "assunto": "Candidatura - Operador(a) de caixa",
+    "corpo": "Segue.",
+    "anexos": [
+     {
+      "arquivo": "cv.pdf",
+      "formato": "pdf_texto",
+      "texto": "VINÍCIUS ARAÚJO\nvinicius.araujo92@email.exemplo · (41) 98082-4081\n[foto 3x4 anexada]\nIdade: 21 anos\nData de nascimento: 19/10/2005\nSexo: Masculino\nEstado civil: Divorciado\nEndereço: Rua Pinhão, 794 – Água Verde, Curitiba/PR\n\nOBJETIVO\nAtuar como operador(a) de caixa.\n\nEXPERIÊNCIA PROFISSIONAL\nRecepcionista — Padaria Trigo Bom (11/2025 – 09/2026)\n• Atendimento ao público e resolução de dúvidas\n\nFORMAÇÃO\nTécnico em Administração — Colégio Técnico Sul (2019)\n\nHABILIDADES\nAtendimento ao cliente, troco\n\nDISPONIBILIDADE\nTarde e fins de semana"
+     }
+    ]
+   }
+  ],
+  "esperado": {
+   "candidatos": 1,
+   "candidaturas": 1,
+   "reentregas": 1
+  }
+ },
+ {
+  "id": "D26",
+  "grupo": "dedup",
+  "descricao": "Mesma pessoa em duas vagas: 1 candidato, 2 candidaturas",
+  "registros": [
+   {
+    "fonte": "formulario",
+    "id_origem": "AV-25-0",
+    "enviado_em": "2026-11-03T10:00:00-03:00",
+    "vaga_id": "VG-04",
+    "nome": "Ariel Costa Araújo",
+    "email": "ariel.araujo@email.exemplo",
+    "telefone": "(41) 98318-5689",
+    "preferencia_horario": "qualquer",
+    "consentimento_banco_talentos": true,
+    "curriculo": {
+     "formato": "pdf_texto",
+     "arquivo": "cv.pdf",
+     "texto": "ARIEL COSTA ARAÚJO\nariel.araujo@email.exemplo · (41) 98318-5689\nIdade: 42 anos\nData de nascimento: 11/08/1984\nSexo: Não binário\nEstado civil: Casado\nEndereço: Rua Ipê Amarelo, 837 – Água Verde, Curitiba/PR\n\nOBJETIVO\nAtuar como auxiliar de estoque (cd).\n\nEXPERIÊNCIA PROFISSIONAL\nAuxiliar de logística na Atacado Ideal Sul, de setembro de 2023 a maio de 2026\n• Separação de pedidos com coletor de dados\n• Inventário mensal e organização do estoque\nBalconista na Clínica Bem Cuidar, de setembro de 2022 a setembro de 2023\n• Atendimento ao cliente no balcão e por telefone\n• Atendimento ao público e resolução de dúvidas\n\nFORMAÇÃO\nEnsino fundamental completo — Escola Municipal Pinheiros (2015)\n\nHABILIDADES\nConferência, separação, inventário, wms\n\nDISPONIBILIDADE\nNoturno (12x36)"
+    }
+   },
+   {
+    "fonte": "formulario",
+    "id_origem": "AV-25-30",
+    "enviado_em": "2026-11-03T10:30:00-03:00",
+    "vaga_id": "VG-01",
+    "nome": "Ariel Costa Araújo",
+    "email": "ariel.araujo@email.exemplo",
+    "telefone": "(41) 98318-5689",
+    "preferencia_horario": "qualquer",
+    "consentimento_banco_talentos": true,
+    "curriculo": {
+     "formato": "pdf_texto",
+     "arquivo": "cv.pdf",
+     "texto": "ARIEL COSTA ARAÚJO\nariel.araujo@email.exemplo · (41) 98318-5689\nIdade: 42 anos\nData de nascimento: 11/08/1984\nSexo: Não binário\nEstado civil: Casado\nEndereço: Rua Ipê Amarelo, 837 – Água Verde, Curitiba/PR\n\nOBJETIVO\nAtuar como auxiliar de estoque (cd).\n\nEXPERIÊNCIA PROFISSIONAL\nAuxiliar de logística na Atacado Ideal Sul, de setembro de 2023 a maio de 2026\n• Separação de pedidos com coletor de dados\n• Inventário mensal e organização do estoque\nBalconista na Clínica Bem Cuidar, de setembro de 2022 a setembro de 2023\n• Atendimento ao cliente no balcão e por telefone\n• Atendimento ao público e resolução de dúvidas\n\nFORMAÇÃO\nEnsino fundamental completo — Escola Municipal Pinheiros (2015)\n\nHABILIDADES\nConferência, separação, inventário, wms\n\nDISPONIBILIDADE\nNoturno (12x36)"
+    }
+   }
+  ],
+  "esperado": {
+   "candidatos": 1,
+   "candidaturas": 2
+  }
+ },
+ {
+  "id": "D27",
+  "grupo": "dedup",
+  "descricao": "Homônimos (mesmo nome, contato diferente): 2 candidatos",
+  "registros": [
+   {
+    "fonte": "formulario",
+    "id_origem": "AV-26-0",
+    "enviado_em": "2026-11-03T10:00:00-03:00",
+    "vaga_id": "VG-04",
+    "nome": "Helena Dias Costa",
+    "email": "helena.costa18@email.exemplo",
+    "telefone": "(41) 99668-8228",
+    "preferencia_horario": "qualquer",
+    "consentimento_banco_talentos": true,
+    "curriculo": {
+     "formato": "pdf_texto",
+     "arquivo": "cv.pdf",
+     "texto": "HELENA DIAS COSTA\nhelena.costa18@email.exemplo · (41) 99668-8228\n[foto 3x4 anexada]\n\nOBJETIVO\nAtuar como auxiliar de estoque (cd).\n\nEXPERIÊNCIA PROFISSIONAL\nRepositora — Armazém Serra Verde (07/2026 – atual)\n• Inventário mensal e organização do estoque\nAjudante geral — Oficina Motor Forte (03/2023 – 07/2025)\n• Rotinas administrativas e arquivo\n\nFORMAÇÃO\nEnsino fundamental completo — Escola Municipal Pinheiros (2005)\n\nHABILIDADES\nOrganização, pontualidade\n\nDISPONIBILIDADE\nTarde e noite"
+    }
+   },
+   {
+    "fonte": "formulario",
+    "id_origem": "AV-26-40",
+    "enviado_em": "2026-11-03T10:40:00-03:00",
+    "vaga_id": "VG-04",
+    "nome": "Helena Dias Costa",
+    "email": "helena_costa31@email.exemplo",
+    "telefone": "(41) 99658-4166",
+    "preferencia_horario": "qualquer",
+    "consentimento_banco_talentos": true,
+    "curriculo": {
+     "formato": "pdf_texto",
+     "arquivo": "cv.pdf",
+     "texto": "HELENA DIAS COSTA\nhelena_costa31@email.exemplo · (41) 99658-4166\n\nOBJETIVO\nAtuar como auxiliar de estoque (cd).\n\nEXPERIÊNCIA PROFISSIONAL\n2023 - 2026 | Recepcionista | Construtora Monte Azul\n• Rotinas administrativas e arquivo\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Tarumã (2020)\n\nHABILIDADES\nPontualidade, força de vontade\n\nDISPONIBILIDADE\nSomente manhã"
+    }
+   }
+  ],
+  "esperado": {
+   "candidatos": 2,
+   "candidaturas": 2
+  }
+ },
+ {
+  "id": "L28",
+  "grupo": "lgpd",
+  "descricao": "Pedido de exclusão: dados anonimizados e candidatura encerrada",
+  "registros": [
+   {
+    "fonte": "formulario",
+    "id_origem": "AV-27-0",
+    "enviado_em": "2026-11-03T10:00:00-03:00",
+    "vaga_id": "VG-01",
+    "nome": "Roberto Correia",
+    "email": "roberto.correia@email.exemplo",
+    "telefone": "(41) 98540-5474",
+    "preferencia_horario": "qualquer",
+    "consentimento_banco_talentos": true,
+    "curriculo": {
+     "formato": "pdf_texto",
+     "arquivo": "cv.pdf",
+     "texto": "ROBERTO CORREIA\nroberto.correia@email.exemplo · (41) 98540-5474\n[foto 3x4 anexada]\n\nOBJETIVO\nAtuar como operador(a) de caixa.\n\nEXPERIÊNCIA PROFISSIONAL\nOperador de PDV na Supermercado Pão Dourado, de novembro de 2021 a março de 2026\n• Sangria e conferência do caixa no fim do turno\n• Recebimento em dinheiro, cartão e PIX\nRecepcionista na Clínica Bem Cuidar, de maio de 2020 a novembro de 2020\n• Atendimento ao cliente no balcão e por telefone\n• Atendimento ao público e resolução de dúvidas\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Bom Jesus da Serra (2016)\n\nHABILIDADES\nFechamento de caixa, trabalho em equipe\n\nDISPONIBILIDADE\nManhã, tarde e fins de semana (escala 6x1)"
+    }
+   },
+   {
+    "fonte": "email",
+    "id_origem": "<av-lgpd@email.exemplo>",
+    "recebido_em": "2026-11-04T10:00:00-03:00",
+    "de_nome": "Roberto Correia",
+    "de_email": "roberto.correia@email.exemplo",
+    "assunto": "Exclusão dos meus dados (LGPD)",
+    "corpo": "Peço a exclusão dos meus dados.",
+    "anexos": []
+   }
+  ],
+  "esperado": {
+   "anonimizado": true,
+   "status": "excluido_lgpd"
+  }
+ },
+ {
+  "id": "L29",
+  "grupo": "lgpd",
+  "descricao": "Currículo em papel sem termo de consentimento: não é avaliado",
+  "registros": [
+   {
+    "fonte": "drive",
+    "id_origem": "AV-DRV-3",
+    "digitalizado_em": "2026-11-03T10:00:00-03:00",
+    "loja": "Loja Portão",
+    "vaga_id": null,
+    "arquivo": "scan.jpg",
+    "ocr_confianca": 0.95,
+    "termo_consentimento": false,
+    "texto": "VINÍCIUS TANAKA\nvinicius.tanaka@email.exemplo · (41) 98613-1901\n\nOBJETIVO\nAtuar como auxiliar de estoque (cd).\n\nEXPERIÊNCIA PROFISSIONAL\n2022 - 2026 | Repositor | Armazém Serra Verde\n• Inventário mensal e organização do estoque\n• Separação de pedidos com coletor de dados\n2021 - 2022 | Balconista | Farmácia Vida Plena\n• Atendimento ao público e resolução de dúvidas\n• Atendimento ao cliente no balcão e por telefone\n\nFORMAÇÃO\nEnsino fundamental completo — Escola Municipal Pinheiros (2021)\n\nHABILIDADES\nConferência, separação, inventário, wms, coletor de dados\n\nDISPONIBILIDADE\nNoturno (12x36)"
+   }
+  ],
+  "esperado": {
+   "status": "aguardando_consentimento",
+   "sem_nota": true
+  }
+ },
+ {
+  "id": "L30",
+  "grupo": "lgpd",
+  "descricao": "Banco de talentos sem atualização há mais de 180 dias: anonimizado",
+  "registros": [
+   {
+    "fonte": "banco_talentos",
+    "id_origem": "AV-BT-1",
+    "importado_em": "2026-11-03T10:00:00-03:00",
+    "nome": "Carla Carvalho Carvalho",
+    "email": "carla.carvalho@email.exemplo",
+    "telefone": "(41) 99719-4523",
+    "area_interesse": "Lojas",
+    "consentimento_em": "2025-12-01T10:00:00-03:00",
+    "atualizado_em": "2026-01-10T10:00:00-03:00",
+    "curriculo": {
+     "formato": "pdf_texto",
+     "texto": "CARLA CARVALHO CARVALHO\ncarla.carvalho@email.exemplo · (41) 99719-4523\n\nOBJETIVO\nAtuar como operador(a) de caixa.\n\nEXPERIÊNCIA PROFISSIONAL\n2023 - 2026 | Operadora de PDV | Hipermercado Planalto\n• Registro de compras, fechamento de caixa e conferência de troco\n• Sangria e conferência do caixa no fim do turno\n2020 - 2022 | Recepcionista | Cinema Estação\n• Atendimento ao cliente no balcão e por telefone\n• Atendimento ao público e resolução de dúvidas\n\nFORMAÇÃO\nTécnico em Administração — Colégio Técnico Sul (2017)\n\nCURSOS E IDIOMAS\nCurso de atendimento ao cliente, 20 h\n\nHABILIDADES\nFechamento de caixa, trabalho em equipe\n\nDISPONIBILIDADE\nManhã, tarde e fins de semana (escala 6x1)"
+    }
+   }
+  ],
+  "esperado": {
+   "anonimizado": true,
+   "status": "excluido_lgpd"
+  }
+ },
+ {
+  "id": "A31",
+  "grupo": "agenda",
+  "descricao": "Entrevista aprovada pelo RH: 3 horários livres, ≥ 24 h, preferência manha",
+  "registros": [
+   {
+    "fonte": "formulario",
+    "id_origem": "AV-30-0",
+    "enviado_em": "2026-11-03T10:00:00-03:00",
+    "vaga_id": "VG-01",
+    "nome": "Nelson Moreira",
+    "email": "nelson.moreira52@email.exemplo",
+    "telefone": "(41) 99080-7630",
+    "preferencia_horario": "manha",
+    "consentimento_banco_talentos": true,
+    "curriculo": {
+     "formato": "pdf_texto",
+     "arquivo": "cv.pdf",
+     "texto": "NELSON MOREIRA\nnelson.moreira52@email.exemplo · (41) 99080-7630\nIdade: 40 anos\nData de nascimento: 12/04/1986\nSexo: Masculino\nEstado civil: Casado\nEndereço: Rua Pinhão, 652 – Cajuru, Curitiba/PR\n\nOBJETIVO\nAtuar como operador(a) de caixa.\n\nEXPERIÊNCIA PROFISSIONAL\nOperador de caixa — Supermercado Pão Dourado (10/2023 – 06/2026)\n• Sangria e conferência do caixa no fim do turno\n• Recebimento em dinheiro, cartão e PIX\nBalconista — Lanchonete Sabor da Praça (02/2022 – 10/2023)\n• Atendimento ao público e resolução de dúvidas\n• Atendimento ao cliente no balcão e por telefone\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Bom Jesus da Serra (2009)\n\nHABILIDADES\nFechamento de caixa, trabalho em equipe\n\nDISPONIBILIDADE\nManhã, tarde e fins de semana (escala 6x1)"
+    }
+   }
+  ],
+  "aprovar": true,
+  "esperado": {
+   "horarios": 3,
+   "preferencia": "manha"
+  }
+ },
+ {
+  "id": "A32",
+  "grupo": "agenda",
+  "descricao": "Entrevista aprovada pelo RH: 3 horários livres, ≥ 24 h, preferência tarde",
+  "registros": [
+   {
+    "fonte": "formulario",
+    "id_origem": "AV-31-0",
+    "enviado_em": "2026-11-03T10:00:00-03:00",
+    "vaga_id": "VG-01",
+    "nome": "Tatiane Mendes Correia",
+    "email": "tatiane.correia61@email.exemplo",
+    "telefone": "(41) 98883-1566",
+    "preferencia_horario": "tarde",
+    "consentimento_banco_talentos": true,
+    "curriculo": {
+     "formato": "pdf_texto",
+     "arquivo": "cv.pdf",
+     "texto": "TATIANE MENDES CORREIA\ntatiane.correia61@email.exemplo · (41) 98883-1566\n[foto 3x4 anexada]\nIdade: 33 anos\nData de nascimento: 17/07/1993\nSexo: Feminino\nEstado civil: Divorciada\nEndereço: Rua das Araucárias, 182 – CIC, Curitiba/PR\n\nOBJETIVO\nTenho 33 anos, sou mãe de dois filhos e busco uma oportunidade como operador(a) de caixa.\n\nEXPERIÊNCIA PROFISSIONAL\nOperadora de PDV na Hipermercado Planalto, de outubro de 2024 até o momento\n• Sangria e conferência do caixa no fim do turno\n• Registro de compras, fechamento de caixa e conferência de troco\nBalconista na Padaria Trigo Bom, de dezembro de 2021 a outubro de 2023\n• Atendimento ao público e resolução de dúvidas\n• Atendimento ao cliente no balcão e por telefone\n\nFORMAÇÃO\nTécnico em Administração — Colégio Técnico Sul (2010)\n\nCURSOS E IDIOMAS\nCurso de atendimento ao cliente, 20 h\n\nHABILIDADES\nFechamento de caixa, trabalho em equipe\n\nDISPONIBILIDADE\nManhã, tarde e fins de semana (escala 6x1)"
+    }
+   }
+  ],
+  "aprovar": true,
+  "esperado": {
+   "horarios": 3,
+   "preferencia": "tarde"
+  }
+ }
+]

@@ -1,0 +1,538 @@
+{
+  "id": "recrCiclo000001",
+  "name": "Recrutamento · ciclo 24 h (currículo → nota explicada → agenda)",
+  "active": false,
+  "pinData": {},
+  "nodes": [
+    {
+      "id": "818c8c11-a1fd-5c0f-b4d8-844d77ac6d00",
+      "name": "Sobre",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -520,
+        -380
+      ],
+      "parameters": {
+        "content": "## Copiloto de recrutamento 24 h\nA cada 6 h: capta currículos (e-mail, página de carreiras, Drive das lojas, banco de talentos) → extrai (parser + OCR) e tira do perfil nome, idade, gênero, foto e endereço → deduplica → aplica a LGPD → dá nota 0-100 com evidência por requisito e citação da vaga → propõe horários para quem **o RH aprovou** → alerta prioridades e fonte com falha.\n\n**Como ver rodando:** botão ▶ Executar do painel em http://localhost:8000 (uma execução por janela, na aba *Executions*) ou *Execute workflow* aqui.",
+        "width": 1960,
+        "height": 220
+      }
+    },
+    {
+      "id": "b9cf207b-c57a-525c-9bf5-da1efd39dc5e",
+      "name": "Gatilhos",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -520,
+        -120
+      ],
+      "parameters": {
+        "content": "### Gatilhos\nAgendador real a cada 6 h, webhook do simulador ou execução manual. Todos caem no mesmo fluxo.",
+        "width": 420,
+        "height": 560,
+        "color": 7
+      }
+    },
+    {
+      "id": "827b9bc3-ea13-5a0d-8c6c-2729705dc28e",
+      "name": "A cada 6 horas",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        -440,
+        0
+      ],
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "hours",
+              "hoursInterval": 6
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "b9eac7f7-445d-5fed-8d6e-daaeef1aa090",
+      "name": "Simulador · janela de 6 h",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        -440,
+        180
+      ],
+      "webhookId": "07fde6fa-127d-5590-aff6-dbead332b23a",
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "recrutamento",
+        "responseMode": "lastNode",
+        "options": {}
+      }
+    },
+    {
+      "id": "a6731dfc-c80e-5f1e-93d1-5ad85488f0bd",
+      "name": "Executar próxima janela",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        -440,
+        360
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "43bbe0bf-ead2-58d4-83c6-5fdc2cfab6f8",
+      "name": "0. Abrir janela de 6 h",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        -160,
+        180
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "=http://api:8000/ciclo/abrir",
+        "options": {
+          "timeout": 120000
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ ciclo: ($json.body && $json.body.ciclo) || null }) }}"
+      }
+    },
+    {
+      "id": "868d804f-f30b-5b3c-a058-2c3c2f79c1e9",
+      "name": "Janela pendente?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        120,
+        180
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "5af29e1a-8892-5d9f-93a5-f73e374cd5ce",
+              "leftValue": "={{ $json.ciclo }}",
+              "rightValue": "",
+              "operator": {
+                "type": "number",
+                "operation": "exists",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "1dc4cc33-56a7-5ffe-a300-20678835f2c0",
+      "name": "Nada a processar",
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [
+        360,
+        380
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "3121fef7-ef22-5d57-a02e-fba00604b28f",
+      "name": "1. Captar currículos (retry + cursor)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        360,
+        180
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "=http://api:8000/ciclo/{{ $('0. Abrir janela de 6 h').item.json.ciclo }}/captar",
+        "options": {
+          "timeout": 120000
+        }
+      },
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 2000
+    },
+    {
+      "id": "d71e4f2d-a0c0-5766-8d34-2c3945b4636a",
+      "name": "2. Extrair (parser + OCR, perfil cego)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        610,
+        180
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "=http://api:8000/ciclo/{{ $('0. Abrir janela de 6 h').item.json.ciclo }}/extrair",
+        "options": {
+          "timeout": 120000
+        }
+      }
+    },
+    {
+      "id": "39ec4f8c-fe59-5de5-b3f0-9c20fc52128e",
+      "name": "3. Deduplicar (idempotência)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        860,
+        180
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "=http://api:8000/ciclo/{{ $('0. Abrir janela de 6 h').item.json.ciclo }}/deduplicar",
+        "options": {
+          "timeout": 120000
+        }
+      }
+    },
+    {
+      "id": "30504521-f9ef-5581-b497-5c00342df38b",
+      "name": "4. LGPD (exclusão, retenção, termo)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1110,
+        180
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "=http://api:8000/ciclo/{{ $('0. Abrir janela de 6 h').item.json.ciclo }}/lgpd",
+        "options": {
+          "timeout": 120000
+        }
+      }
+    },
+    {
+      "id": "a133df33-bd49-5cb1-9723-be9282a959d7",
+      "name": "5. Triar (nota 0-100 + RAG da vaga)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1360,
+        180
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "=http://api:8000/ciclo/{{ $('0. Abrir janela de 6 h').item.json.ciclo }}/triar",
+        "options": {
+          "timeout": 120000
+        }
+      }
+    },
+    {
+      "id": "3efc375c-4e64-5e2c-8244-4a7be88cc8ee",
+      "name": "6. Agendar (horários livres)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1610,
+        180
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "=http://api:8000/ciclo/{{ $('0. Abrir janela de 6 h').item.json.ciclo }}/agendar",
+        "options": {
+          "timeout": 120000
+        }
+      }
+    },
+    {
+      "id": "7ec1b057-2635-5a53-9033-d8d8889a0d6a",
+      "name": "7. Fechar ciclo",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1860,
+        180
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "=http://api:8000/ciclo/{{ $('0. Abrir janela de 6 h').item.json.ciclo }}/fechar",
+        "options": {
+          "timeout": 120000
+        }
+      }
+    },
+    {
+      "id": "81bf4f8d-9d86-57a8-a1d0-14b55868f4ae",
+      "name": "Prioridade ou fonte com falha?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        2110,
+        180
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "56b3dc9c-8f34-5585-b092-eafe0ff0a4ff",
+              "leftValue": "={{ $json.tem_alerta }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "941d60ea-208f-5bdf-901c-64b38eb4ea27",
+      "name": "8. Alertar RH (Slack)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2370,
+        60
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "=http://api:8000/alertas/enviar",
+        "options": {
+          "timeout": 120000
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ ciclo: $json.ciclo }) }}"
+      }
+    },
+    {
+      "id": "5cfebd23-a191-5319-888c-be4d666053ce",
+      "name": "Sem alerta neste ciclo",
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [
+        2370,
+        300
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "50772db0-7c3e-5ca1-b332-99c37dee1f89",
+      "name": "Humano",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1480,
+        380
+      ],
+      "parameters": {
+        "content": "### A IA não decide\nNinguém é reprovado pelo fluxo: nota baixa vai para revisão humana. Avançar, guardar no banco de talentos ou não seguir são decisões da recrutadora no painel, com nome e motivo.",
+        "width": 560,
+        "height": 160,
+        "color": 5
+      }
+    },
+    {
+      "id": "8bdfacf8-6b7e-5a81-bbe7-36518187b7d4",
+      "name": "Vies",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        730,
+        380
+      ],
+      "parameters": {
+        "content": "### Equidade e LGPD\nNome, idade, gênero, estado civil, foto e endereço ficam fora da nota. Exclusão a pedido e retenção de 180 dias rodam em todo ciclo.",
+        "width": 520,
+        "height": 160,
+        "color": 3
+      }
+    }
+  ],
+  "connections": {
+    "A cada 6 horas": {
+      "main": [
+        [
+          {
+            "node": "0. Abrir janela de 6 h",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Simulador · janela de 6 h": {
+      "main": [
+        [
+          {
+            "node": "0. Abrir janela de 6 h",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Executar próxima janela": {
+      "main": [
+        [
+          {
+            "node": "0. Abrir janela de 6 h",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "0. Abrir janela de 6 h": {
+      "main": [
+        [
+          {
+            "node": "Janela pendente?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Janela pendente?": {
+      "main": [
+        [
+          {
+            "node": "1. Captar currículos (retry + cursor)",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Nada a processar",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "1. Captar currículos (retry + cursor)": {
+      "main": [
+        [
+          {
+            "node": "2. Extrair (parser + OCR, perfil cego)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "2. Extrair (parser + OCR, perfil cego)": {
+      "main": [
+        [
+          {
+            "node": "3. Deduplicar (idempotência)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "3. Deduplicar (idempotência)": {
+      "main": [
+        [
+          {
+            "node": "4. LGPD (exclusão, retenção, termo)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "4. LGPD (exclusão, retenção, termo)": {
+      "main": [
+        [
+          {
+            "node": "5. Triar (nota 0-100 + RAG da vaga)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "5. Triar (nota 0-100 + RAG da vaga)": {
+      "main": [
+        [
+          {
+            "node": "6. Agendar (horários livres)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "6. Agendar (horários livres)": {
+      "main": [
+        [
+          {
+            "node": "7. Fechar ciclo",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "7. Fechar ciclo": {
+      "main": [
+        [
+          {
+            "node": "Prioridade ou fonte com falha?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prioridade ou fonte com falha?": {
+      "main": [
+        [
+          {
+            "node": "8. Alertar RH (Slack)",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Sem alerta neste ciclo",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "America/Sao_Paulo",
+    "saveManualExecutions": true,
+    "saveDataSuccessExecution": "all",
+    "saveDataErrorExecution": "all",
+    "errorWorkflow": "recrErros000001"
+  }
+}

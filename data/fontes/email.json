@@ -1,0 +1,978 @@
+[
+ {
+  "id_origem": "<cv-0027@email.exemplo>",
+  "recebido_em": "2026-12-01T05:48:40-03:00",
+  "de_nome": "Juliana Rocha",
+  "de_email": "juliana.rocha@email.exemplo",
+  "assunto": "Currículo para a vaga de auxiliar de estoque",
+  "corpo": "Olá, segue meu currículo. Obrigado(a)!\nJuliana",
+  "anexos": [
+   {
+    "arquivo": "curriculo_juliana.docx",
+    "formato": "docx",
+    "texto": "JULIANA ROCHA\njuliana.rocha@email.exemplo · (41) 99376-1624\n[foto 3x4 anexada]\n\nOBJETIVO\nAtuar como auxiliar de estoque (cd).\n\nEXPERIÊNCIA PROFISSIONAL\nConferente — Atacado Ideal Sul (02/2026 – 07/2026)\n• Inventário mensal e organização do estoque\nAjudante geral — Oficina Motor Forte (06/2024 – 02/2026)\n• Rotinas administrativas e arquivo\n\nFORMAÇÃO\nEnsino fundamental completo — Escola Municipal Pinheiros (2008)\n\nHABILIDADES\nOrganização, pontualidade\n\nDISPONIBILIDADE\nTarde e noite"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0061@email.exemplo>",
+  "recebido_em": "2026-12-01T05:50:55-03:00",
+  "de_nome": "André Lima Gomes",
+  "de_email": "andre.gomes73@email.exemplo",
+  "assunto": "Currículo",
+  "corpo": "Bom dia, envio meu currículo para o banco de talentos.",
+  "anexos": [
+   {
+    "arquivo": "curriculo_andre.pdf",
+    "formato": "pdf_texto",
+    "texto": "ANDRÉ LIMA GOMES\nandre.gomes73@email.exemplo · (41) 98899-9509\n[foto 3x4 anexada]\n\nOBJETIVO\nAtuar como operador(a) de caixa.\n\nEXPERIÊNCIA PROFISSIONAL\nOperador de PDV na Atacado Ideal Sul, de novembro de 2022 até o momento\n• Recebimento em dinheiro, cartão e PIX\n• Sangria e conferência do caixa no fim do turno\nRecepcionista na Farmácia Vida Plena, de fevereiro de 2022 a novembro de 2022\n• Atendimento ao cliente no balcão e por telefone\n• Atendimento ao público e resolução de dúvidas\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Tarumã (2013)\n\nHABILIDADES\nFechamento de caixa, trabalho em equipe\n\nDISPONIBILIDADE\nManhã, tarde e fins de semana (escala 6x1)"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0004@email.exemplo>",
+  "recebido_em": "2026-12-01T05:53:01-03:00",
+  "de_nome": "Valter Batista",
+  "de_email": "valter.batista93@email.exemplo",
+  "assunto": "Vaga auxiliar de estoque",
+  "corpo": "Olá, segue meu currículo. Obrigado(a)!\nValter",
+  "anexos": [
+   {
+    "arquivo": "curriculo_valter.pdf",
+    "formato": "pdf_texto",
+    "texto": "VALTER BATISTA\nvalter.batista93@email.exemplo · (41) 98478-6042\n\nOBJETIVO\nAtuar como auxiliar de estoque (cd).\n\nEXPERIÊNCIA PROFISSIONAL\n2023 - 2026 | Auxiliar administrativo | Escritório Contábil Alvorada\n• Apoio em serviços gerais\n\nFORMAÇÃO\nEnsino fundamental incompleto (até a 7ª série)\n\nHABILIDADES\nPontualidade, força de vontade\n\nDISPONIBILIDADE\nSomente manhã"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0038@email.exemplo>",
+  "recebido_em": "2026-12-01T09:11:45-03:00",
+  "de_nome": "Eduarda Moreira",
+  "de_email": "eduarda.moreira@email.exemplo",
+  "assunto": "Vaga analista de e-commerce",
+  "corpo": "Olá, segue meu currículo. Obrigado(a)!\nEduarda",
+  "anexos": [
+   {
+    "arquivo": "curriculo_eduarda.pdf",
+    "formato": "pdf_texto",
+    "texto": "EDUARDA MOREIRA\neduarda.moreira@email.exemplo · (41) 99412-6185\n[foto 3x4 anexada]\nIdade: 39 anos\nData de nascimento: 05/05/1987\nSexo: Feminino\nEstado civil: Solteira\nEndereço: Rua Pinhão, 314 – Portão, Curitiba/PR\n\nOBJETIVO\nAtuar como analista de e-commerce pleno.\n\nEXPERIÊNCIA PROFISSIONAL\nAnalista de marketplace — Loja Virtual Casa & Cia (08/2025 – 10/2026)\n• Cadastro de produtos e preços no marketplace\nRecepcionista — Escritório Contábil Alvorada (04/2024 – 08/2025)\n• Rotinas administrativas e arquivo\n\nFORMAÇÃO\nGraduação em Marketing em andamento — Universidade Araucária\n\nCURSOS E IDIOMAS\nInglês: básico\n\nHABILIDADES\nExcel, canva\n\nDISPONIBILIDADE\nIntegral"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0059@email.exemplo>",
+  "recebido_em": "2026-12-01T10:28:28-03:00",
+  "de_nome": "Caio Castro",
+  "de_email": "caio.castro@email.exemplo",
+  "assunto": "Vaga de emprego",
+  "corpo": "Olá, vi que vocês estão contratando. Tenho interesse. Aguardo retorno.",
+  "anexos": []
+ },
+ {
+  "id_origem": "<cv-0008@email.exemplo>",
+  "recebido_em": "2026-12-01T10:33:31-03:00",
+  "de_nome": "Lucas Rocha Carvalho",
+  "de_email": "lucas.carvalho@email.exemplo",
+  "assunto": "Interesse na vaga de auxiliar de estoque",
+  "corpo": "Olá, segue meu currículo. Obrigado(a)!\nLucas",
+  "anexos": [
+   {
+    "arquivo": "curriculo_lucas.docx",
+    "formato": "docx",
+    "texto": "LUCAS ROCHA CARVALHO\nlucas.carvalho@email.exemplo · (41) 98208-4201\n[foto 3x4 anexada]\n\nOBJETIVO\nAtuar como auxiliar de estoque (cd).\n\nEXPERIÊNCIA PROFISSIONAL\nRecepcionista na Construtora Monte Azul, de dezembro de 2024 até o momento\n• Rotinas administrativas e arquivo\n\nFORMAÇÃO\nEnsino fundamental completo — Escola Municipal Pinheiros (2008)\n\nHABILIDADES\nPontualidade, força de vontade\n\nDISPONIBILIDADE\nSomente manhã"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0024@email.exemplo>",
+  "recebido_em": "2026-12-01T12:05:04-03:00",
+  "de_nome": "Isabela Souza Rodrigues",
+  "de_email": "isabela.rodrigues25@email.exemplo",
+  "assunto": "Vaga operador de caixa",
+  "corpo": "Olá, segue meu currículo. Obrigado(a)!\nIsabela",
+  "anexos": [
+   {
+    "arquivo": "curriculo_isabela.docx",
+    "formato": "docx",
+    "texto": "ISABELA SOUZA RODRIGUES\nisabela.rodrigues25@email.exemplo · (41) 99691-4457\n[foto 3x4 anexada]\n\nOBJETIVO\nTenho 26 anos, sou mãe de dois filhos e busco uma oportunidade como operador(a) de caixa.\n\nEXPERIÊNCIA PROFISSIONAL\nRecepcionista na Cinema Estação, de setembro de 2025 até o momento\n• Atendimento ao público e resolução de dúvidas\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Bom Jesus da Serra (2013)\n\nCURSOS E IDIOMAS\nCurso de atendimento ao cliente, 20 h\n\nHABILIDADES\nAtendimento ao cliente, troco\n\nDISPONIBILIDADE\nTarde e fins de semana"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0032@email.exemplo>",
+  "recebido_em": "2026-12-01T14:05:02-03:00",
+  "de_nome": "Luana Pereira",
+  "de_email": "luana.pereira@email.exemplo",
+  "assunto": "Vaga líder de loja",
+  "corpo": "Olá, segue meu currículo. Obrigado(a)!\nLuana",
+  "anexos": [
+   {
+    "arquivo": "curriculo_luana.docx",
+    "formato": "docx",
+    "texto": "LUANA PEREIRA\nluana.pereira@email.exemplo · (41) 99749-1790\n\nOBJETIVO\nAtuar como líder de loja (supervisor de turno).\n\nEXPERIÊNCIA PROFISSIONAL\nEncarregada de loja na Mercado Bem Viver, de janeiro de 2026 a julho de 2026\n• Coordenação de equipe de 8 pessoas e montagem de escala\nOperadora de caixa na Atacado Ideal Sul, de janeiro de 2024 a dezembro de 2025\n• Registro de compras, fechamento de caixa e conferência de troco\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Tarumã (2013)\n\nHABILIDADES\nTrabalho em equipe, comunicação\n\nDISPONIBILIDADE\nNoite e fins de semana"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0020@email.exemplo>",
+  "recebido_em": "2026-12-01T18:53:26-03:00",
+  "de_nome": "Roberto Barbosa",
+  "de_email": "roberto.barbosa@email.exemplo",
+  "assunto": "Candidatura - Analista de e-commerce pleno",
+  "corpo": "Olá, segue meu currículo. Obrigado(a)!\nRoberto",
+  "anexos": [
+   {
+    "arquivo": "curriculo_roberto.docx",
+    "formato": "docx",
+    "texto": "ROBERTO BARBOSA\nroberto.barbosa@email.exemplo · (41) 98639-6852\nIdade: 40 anos\nData de nascimento: 22/09/1986\nSexo: Masculino\nEstado civil: Divorciado\nEndereço: Av. das Torres, 436 – Portão, Curitiba/PR\n\nOBJETIVO\nAtuar como analista de e-commerce pleno.\n\nEXPERIÊNCIA PROFISSIONAL\n2024 - 2026 | Consultor de vendas | Óptica Visão Clara\n• Atendimento ao cliente e metas de vendas\n2022 - 2023 | Recepcionista | Gráfica Ponto Final\n• Apoio em serviços gerais\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Tarumã (2016)\n\nCURSOS E IDIOMAS\nInglês: básico\n\nHABILIDADES\nExcel básico, canva\n\nDISPONIBILIDADE\nMeio período (tarde)"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0005@email.exemplo>",
+  "recebido_em": "2026-12-01T19:33:26-03:00",
+  "de_nome": "Eduardo Almeida",
+  "de_email": "eduardo.almeida@email.exemplo",
+  "assunto": "Vaga operador de caixa",
+  "corpo": "Olá, segue meu currículo. Obrigado(a)!\nEduardo",
+  "anexos": [
+   {
+    "arquivo": "curriculo_eduardo.pdf",
+    "formato": "pdf_texto",
+    "texto": "EDUARDO ALMEIDA\neduardo.almeida@email.exemplo · (41) 98863-1642\n\nOBJETIVO\nAtuar como operador(a) de caixa.\n\nEXPERIÊNCIA PROFISSIONAL\nAtendente — Farmácia Vida Plena (04/2024 – 07/2026)\n• Atendimento ao público e resolução de dúvidas\n\nFORMAÇÃO\nTécnico em Administração — Colégio Técnico Sul (2011)\n\nCURSOS E IDIOMAS\nCurso de atendimento ao cliente, 20 h\n\nHABILIDADES\nAtendimento ao cliente, troco\n\nDISPONIBILIDADE\nTarde e fins de semana"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0003@email.exemplo>",
+  "recebido_em": "2026-12-01T23:37:52-03:00",
+  "de_nome": "Fernanda Ferreira Costa",
+  "de_email": "fernanda.costa@email.exemplo",
+  "assunto": "Vaga líder de loja",
+  "corpo": "Olá, segue meu currículo. Obrigado(a)!\nFernanda",
+  "anexos": [
+   {
+    "arquivo": "curriculo_fernanda.pdf",
+    "formato": "pdf_texto",
+    "texto": "FERNANDA FERREIRA COSTA\nfernanda.costa@email.exemplo · (41) 98413-1329\nIdade: 33 anos\nData de nascimento: 28/02/1993\nSexo: Feminino\nEstado civil: Solteira\nEndereço: Rua Erva-Mate, 901 – CIC, Curitiba/PR\n\nOBJETIVO\nAtuar como líder de loja (supervisor de turno).\n\nEXPERIÊNCIA PROFISSIONAL\nSupervisora de loja — Loja Moda Viva (05/2026 – atual)\n• Coordenação de equipe de 8 pessoas e montagem de escala\nOperadora de caixa — Mercearia Dois Irmãos (09/2024 – 05/2026)\n• Registro de compras, fechamento de caixa e conferência de troco\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Bom Jesus da Serra (2013)\n\nHABILIDADES\nTrabalho em equipe, comunicação\n\nDISPONIBILIDADE\nNoite e fins de semana"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0056@email.exemplo>",
+  "recebido_em": "2026-12-01T23:53:01-03:00",
+  "de_nome": "Valter Batista",
+  "de_email": "valter.batista93@email.exemplo",
+  "assunto": "Re: Vaga auxiliar de estoque",
+  "corpo": "Segue o currículo atualizado, desconsiderem o anterior.",
+  "anexos": [
+   {
+    "arquivo": "curriculo_valter.pdf",
+    "formato": "pdf_texto",
+    "texto": "VALTER BATISTA\nvalter.batista93@email.exemplo · (41) 98478-6042\n\nOBJETIVO\nAtuar como auxiliar de estoque (cd).\n\nEXPERIÊNCIA PROFISSIONAL\n2023 - 2026 | Auxiliar administrativo | Escritório Contábil Alvorada\n• Apoio em serviços gerais\n\nFORMAÇÃO\nEnsino fundamental incompleto (até a 7ª série)\n\nHABILIDADES (atualizado)\nPontualidade, força de vontade\n\nDISPONIBILIDADE\nSomente manhã"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0019@email.exemplo>",
+  "recebido_em": "2026-12-02T05:52:03-03:00",
+  "de_nome": "Eduardo Souza",
+  "de_email": "eduardo.souza@email.exemplo",
+  "assunto": "Currículo para a vaga de analista de e-commerce",
+  "corpo": "Olá, segue meu currículo. Obrigado(a)!\nEduardo",
+  "anexos": [
+   {
+    "arquivo": "curriculo_eduardo.pdf",
+    "formato": "pdf_texto",
+    "texto": "EDUARDO SOUZA\neduardo.souza@email.exemplo · (41) 98791-5113\n\nOBJETIVO\nAtuar como analista de e-commerce pleno.\n\nEXPERIÊNCIA PROFISSIONAL\nAnalista de e-commerce na Moda Viva Online, de novembro de 2023 a março de 2026\n• Relatórios de vendas online no Excel\n• Campanhas na loja virtual e acompanhamento de vendas online\nVendedor na Eletro Casa Sul, de janeiro de 2023 a novembro de 2023\n• Atendimento ao cliente e metas de vendas\n• Organização da vitrine e do estoque da loja\n\nFORMAÇÃO\nTecnólogo em Gestão Comercial — Faculdade Horizonte (2018)\n\nCURSOS E IDIOMAS\nInglês: básico\n\nHABILIDADES\nExcel avançado, power bi, mercado livre, vtex\n\nDISPONIBILIDADE\nIntegral, híbrido"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0050@email.exemplo>",
+  "recebido_em": "2026-12-02T06:06:22-03:00",
+  "de_nome": "Jéssica Araújo",
+  "de_email": "jessica.araujo@correio.exemplo",
+  "assunto": "Currículo para a vaga de analista de e-commerce",
+  "corpo": "Bom dia! Também me inscrevi pelo site, mas mando o currículo por aqui. Telefone 41 99622-4233.",
+  "anexos": [
+   {
+    "arquivo": "curriculo_jessica.docx",
+    "formato": "docx",
+    "texto": "JÉSSICA ARAÚJO\njessica.araujo@email.exemplo · (41) 99622-4233\n\nOBJETIVO\nAtuar como analista de e-commerce pleno.\n\nEXPERIÊNCIA PROFISSIONAL\n2025 - atual | Consultora de vendas | Calçados Passo Firme\n• Atendimento ao cliente e metas de vendas\n2024 - 2025 | Ajudante geral | Gráfica Ponto Final\n• Apoio em serviços gerais\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Tarumã (2021)\n\nCURSOS E IDIOMAS\nInglês: básico\n\nHABILIDADES\nExcel básico, canva\n\nDISPONIBILIDADE\nMeio período (tarde)"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0047@email.exemplo>",
+  "recebido_em": "2026-12-02T08:18:11-03:00",
+  "de_nome": "Ana Costa Costa",
+  "de_email": "ana.costa39@email.exemplo",
+  "assunto": "Interesse na vaga de operador de caixa",
+  "corpo": "Bom dia! Também me inscrevi pelo site, mas mando o currículo por aqui. Telefone 41 98623-4814.",
+  "anexos": [
+   {
+    "arquivo": "curriculo_ana.pdf",
+    "formato": "pdf_texto",
+    "texto": "ANA COSTA COSTA\nana.costa39@email.exemplo · (41) 98623-4814\nIdade: 20 anos\nData de nascimento: 26/11/2006\nSexo: Feminino\nEstado civil: Casada\nEndereço: Rua das Araucárias, 609 – Bairro Alto, Curitiba/PR\n\nOBJETIVO\nTenho 20 anos, sou mãe de dois filhos e busco uma oportunidade como operador(a) de caixa.\n\nEXPERIÊNCIA PROFISSIONAL\n2023 - 2026 | Operadora de PDV | Mercado Bem Viver\n• Registro de compras, fechamento de caixa e conferência de troco\n• Sangria e conferência do caixa no fim do turno\n2021 - 2023 | Recepcionista | Farmácia Vida Plena\n• Atendimento ao público e resolução de dúvidas\n• Atendimento ao cliente no balcão e por telefone\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Bom Jesus da Serra (2005)\n\nCURSOS E IDIOMAS\nCurso de atendimento ao cliente, 20 h\n\nHABILIDADES\nFechamento de caixa, troco, sangria\n\nDISPONIBILIDADE\nManhã, tarde e fins de semana (escala 6x1)"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0002@email.exemplo>",
+  "recebido_em": "2026-12-02T09:11:51-03:00",
+  "de_nome": "Caio Tanaka",
+  "de_email": "caio.tanaka@email.exemplo",
+  "assunto": "Vaga auxiliar de estoque",
+  "corpo": "Olá, segue meu currículo. Obrigado(a)!\nCaio",
+  "anexos": [
+   {
+    "arquivo": "curriculo_caio.pdf",
+    "formato": "pdf_texto",
+    "texto": "CAIO TANAKA\ncaio.tanaka@email.exemplo · (41) 99186-4785\n[foto 3x4 anexada]\n\nOBJETIVO\nAtuar como auxiliar de estoque (cd).\n\nEXPERIÊNCIA PROFISSIONAL\nPrimeiro emprego.\n\nFORMAÇÃO\nEnsino fundamental completo — Escola Municipal Pinheiros (2021)\n\nHABILIDADES\nPontualidade, força de vontade\n\nDISPONIBILIDADE\nSomente manhã"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0052@email.exemplo>",
+  "recebido_em": "2026-12-02T11:24:21-03:00",
+  "de_nome": "Sabrina Ferreira",
+  "de_email": "sabrina.ferreira@email.exemplo",
+  "assunto": "Vaga operador de caixa",
+  "corpo": "Bom dia! Também me inscrevi pelo site, mas mando o currículo por aqui. Telefone 41 99792-6627.",
+  "anexos": [
+   {
+    "arquivo": "curriculo_sabrina.docx",
+    "formato": "docx",
+    "texto": "SABRINA FERREIRA\nsabrina.ferreira@email.exemplo · (41) 99792-6627\n[foto 3x4 anexada]\n\nOBJETIVO\nAtuar como operador(a) de caixa.\n\nEXPERIÊNCIA PROFISSIONAL\nAtendente na Lanchonete Sabor da Praça, de setembro de 2024 até o momento\n• Atendimento ao público e resolução de dúvidas\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Bom Jesus da Serra (2014)\n\nHABILIDADES\nAtendimento ao cliente, troco\n\nDISPONIBILIDADE\nTarde e fins de semana"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0014@email.exemplo>",
+  "recebido_em": "2026-12-02T12:49:57-03:00",
+  "de_nome": "Gustavo Mendes",
+  "de_email": "gustavo.mendes83@email.exemplo",
+  "assunto": "Vaga auxiliar de estoque",
+  "corpo": "Olá, segue meu currículo. Obrigado(a)!\nGustavo",
+  "anexos": [
+   {
+    "arquivo": "curriculo_gustavo.pdf",
+    "formato": "pdf_texto",
+    "texto": "GUSTAVO MENDES\ngustavo.mendes83@email.exemplo · (41) 98051-7094\n[foto 3x4 anexada]\n\nOBJETIVO\nAtuar como auxiliar de estoque (cd).\n\nEXPERIÊNCIA PROFISSIONAL\nAuxiliar de logística na Distribuidora Pinhão, de junho de 2026 até o momento\n• Inventário mensal e organização do estoque\nAjudante geral na Gráfica Ponto Final, de maio de 2023 a junho de 2025\n• Rotinas administrativas e arquivo\n\nFORMAÇÃO\nEnsino fundamental completo — Escola Municipal Pinheiros (2022)\n\nHABILIDADES\nOrganização, pontualidade\n\nDISPONIBILIDADE\nTarde e noite"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0007@email.exemplo>",
+  "recebido_em": "2026-12-02T13:32:25-03:00",
+  "de_nome": "Larissa Araújo Dias",
+  "de_email": "larissa.dias@email.exemplo",
+  "assunto": "Currículo para a vaga de líder de loja",
+  "corpo": "Olá, segue meu currículo. Obrigado(a)!\nLarissa",
+  "anexos": [
+   {
+    "arquivo": "curriculo_larissa.docx",
+    "formato": "docx",
+    "texto": "LARISSA ARAÚJO DIAS\nlarissa.dias@email.exemplo · (41) 99554-8372\nIdade: 38 anos\nData de nascimento: 27/10/1988\nSexo: Feminino\nEstado civil: Casada\nEndereço: Av. das Torres, 152 – Bairro Alto, Curitiba/PR\n\nOBJETIVO\nAtuar como líder de loja (supervisor de turno).\n\nEXPERIÊNCIA PROFISSIONAL\nConsultora de vendas — Óptica Visão Clara (06/2025 – 07/2026)\n• Organização da vitrine e do estoque da loja\nAtendente — Clínica Bem Cuidar (09/2024 – 06/2025)\n• Atendimento ao cliente no balcão e por telefone\n\nFORMAÇÃO\nTécnico em Administração — Colégio Técnico Sul (2005)\n\nHABILIDADES\nTrabalho em equipe\n\nDISPONIBILIDADE\nSomente horário comercial"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0064@email.exemplo>",
+  "recebido_em": "2026-12-02T17:26:49-03:00",
+  "de_nome": "Gabriela Batista",
+  "de_email": "gabriela.batista@email.exemplo",
+  "assunto": "Currículo",
+  "corpo": "Bom dia, envio meu currículo para o banco de talentos.",
+  "anexos": [
+   {
+    "arquivo": "curriculo_gabriela.docx",
+    "formato": "docx",
+    "texto": "GABRIELA BATISTA\ngabriela.batista@email.exemplo · (41) 99415-2408\nIdade: 25 anos\nData de nascimento: 02/06/2001\nSexo: Feminino\nEstado civil: Solteira\nEndereço: Rua das Araucárias, 419 – Boqueirão, Curitiba/PR\n\nOBJETIVO\nAtuar como analista de e-commerce pleno.\n\nEXPERIÊNCIA PROFISSIONAL\n2024 - atual | Assistente de e-commerce | Moda Viva Online\n• Cadastro de produtos e preços no marketplace\n• Relatórios de vendas online no Excel\n2022 - 2024 | Vendedora | Loja Moda Viva\n• Atendimento ao cliente e metas de vendas\n• Organização da vitrine e do estoque da loja\n\nFORMAÇÃO\nBacharelado em Administração — Universidade Araucária (2013)\n\nCURSOS E IDIOMAS\nInglês: avançado\n\nHABILIDADES\nExcel avançado, power bi\n\nDISPONIBILIDADE\nIntegral, híbrido"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0055@email.exemplo>",
+  "recebido_em": "2026-12-02T17:37:52-03:00",
+  "de_nome": "Fernanda Ferreira Costa",
+  "de_email": "fernanda.costa@email.exemplo",
+  "assunto": "Re: Interesse na vaga de líder de loja",
+  "corpo": "Segue o currículo atualizado, desconsiderem o anterior.",
+  "anexos": [
+   {
+    "arquivo": "curriculo_fernanda.pdf",
+    "formato": "pdf_texto",
+    "texto": "FERNANDA FERREIRA COSTA\nfernanda.costa@email.exemplo · (41) 98413-1329\nIdade: 33 anos\nData de nascimento: 28/02/1993\nSexo: Feminino\nEstado civil: Solteira\nEndereço: Rua Erva-Mate, 901 – CIC, Curitiba/PR\n\nOBJETIVO\nAtuar como líder de loja (supervisor de turno).\n\nEXPERIÊNCIA PROFISSIONAL\nSupervisora de loja — Loja Moda Viva (05/2026 – atual)\n• Coordenação de equipe de 8 pessoas e montagem de escala\nOperadora de caixa — Mercearia Dois Irmãos (09/2024 – 05/2026)\n• Registro de compras, fechamento de caixa e conferência de troco\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Bom Jesus da Serra (2013)\n\nHABILIDADES (atualizado)\nTrabalho em equipe, comunicação\n\nDISPONIBILIDADE\nNoite e fins de semana"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0021@email.exemplo>",
+  "recebido_em": "2026-12-02T17:43:10-03:00",
+  "de_nome": "Eduardo Araújo Souza",
+  "de_email": "eduardo.souza19@email.exemplo",
+  "assunto": "Vaga auxiliar de estoque",
+  "corpo": "Olá, segue meu currículo. Obrigado(a)!\nEduardo",
+  "anexos": [
+   {
+    "arquivo": "curriculo_eduardo.docx",
+    "formato": "docx",
+    "texto": "EDUARDO ARAÚJO SOUZA\neduardo.souza19@email.exemplo · (41) 99435-1470\n\nOBJETIVO\nAtuar como auxiliar de estoque (cd).\n\nEXPERIÊNCIA PROFISSIONAL\nEstoquista — Logística Campo Largo (01/2025 – 05/2026)\n• Recebimento e conferência de mercadorias\n• Inventário mensal e organização do estoque\nRecepcionista — Clínica Bem Cuidar (01/2024 – 12/2024)\n• Atendimento ao público e resolução de dúvidas\n• Atendimento ao cliente no balcão e por telefone\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Tarumã (2005)\n\nHABILIDADES\nConferência, separação\n\nDISPONIBILIDADE\nNoturno (12x36)"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0016@email.exemplo>",
+  "recebido_em": "2026-12-02T19:04:00-03:00",
+  "de_nome": "Rosana Pinto Oliveira",
+  "de_email": "rosana.oliveira51@email.exemplo",
+  "assunto": "Candidatura - Analista de e-commerce pleno",
+  "corpo": "Olá, segue meu currículo. Obrigado(a)!\nRosana",
+  "anexos": [
+   {
+    "arquivo": "curriculo_rosana.pdf",
+    "formato": "pdf_texto",
+    "texto": "ROSANA PINTO OLIVEIRA\nrosana.oliveira51@email.exemplo · (41) 98405-1110\n\nOBJETIVO\nTenho 35 anos, sou mãe de dois filhos e busco uma oportunidade como analista de e-commerce pleno.\n\nEXPERIÊNCIA PROFISSIONAL\nAnalista de e-commerce na Pet Feliz Online, de setembro de 2023 até o momento\n• Cadastro de produtos e preços no marketplace\n• Relatórios de vendas online no Excel\nConsultora de vendas na Óptica Visão Clara, de fevereiro de 2023 a setembro de 2023\n• Atendimento ao cliente e metas de vendas\n• Organização da vitrine e do estoque da loja\n\nFORMAÇÃO\nTecnólogo em Gestão Comercial — Faculdade Horizonte (2009)\n\nCURSOS E IDIOMAS\nInglês: avançado\n\nHABILIDADES\nExcel avançado, power bi, vtex\n\nDISPONIBILIDADE\nIntegral, híbrido"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0039@email.exemplo>",
+  "recebido_em": "2026-12-02T20:09:10-03:00",
+  "de_nome": "Sam Costa Kowalski",
+  "de_email": "sam.kowalski54@email.exemplo",
+  "assunto": "Interesse na vaga de analista de e-commerce",
+  "corpo": "Olá, segue meu currículo. Obrigado(a)!\nSam",
+  "anexos": [
+   {
+    "arquivo": "curriculo_sam.docx",
+    "formato": "docx",
+    "texto": "SAM COSTA KOWALSKI\nsam.kowalski54@email.exemplo · (41) 98943-4849\n\nOBJETIVO\nAtuar como analista de e-commerce pleno.\n\nEXPERIÊNCIA PROFISSIONAL\nAnalista de marketplace — Agência Pixel Norte (07/2025 – atual)\n• Cadastro de produtos e preços no marketplace\nRecepcionista — Escritório Contábil Alvorada (06/2024 – 07/2025)\n• Rotinas administrativas e arquivo\n\nFORMAÇÃO\nSuperior em Administração (cursando, 6º período) — Faculdade Horizonte\n\nCURSOS E IDIOMAS\nInglês: básico\n\nHABILIDADES\nExcel, canva\n\nDISPONIBILIDADE\nIntegral"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0062@email.exemplo>",
+  "recebido_em": "2026-12-02T20:34:22-03:00",
+  "de_nome": "Sam Pereira Rodrigues",
+  "de_email": "sam.rodrigues62@email.exemplo",
+  "assunto": "Currículo",
+  "corpo": "Bom dia, envio meu currículo para o banco de talentos.",
+  "anexos": [
+   {
+    "arquivo": "curriculo_sam.pdf",
+    "formato": "pdf_texto",
+    "texto": "SAM PEREIRA RODRIGUES\nsam.rodrigues62@email.exemplo · (41) 98754-5223\n[foto 3x4 anexada]\nIdade: 23 anos\nData de nascimento: 19/08/2003\nSexo: Não binário\nEstado civil: Divorciado\nEndereço: Rua Sabiá-Laranjeira, 164 – Xaxim, Curitiba/PR\n\nOBJETIVO\nAtuar como auxiliar de estoque (cd).\n\nEXPERIÊNCIA PROFISSIONAL\nRepositor — Atacado Ideal Sul (02/2025 – 07/2026)\n• Inventário mensal e organização do estoque\n• Recebimento e conferência de mercadorias\nBalconista — Farmácia Vida Plena (05/2023 – 02/2024)\n• Atendimento ao público e resolução de dúvidas\n• Atendimento ao cliente no balcão e por telefone\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Tarumã (2023)\n\nHABILIDADES\nConferência, separação\n\nDISPONIBILIDADE\nNoturno (12x36)"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0045@email.exemplo>",
+  "recebido_em": "2026-12-02T20:47:19-03:00",
+  "de_nome": "Caio Ribeiro",
+  "de_email": "caio.ribeiro@correio.exemplo",
+  "assunto": "Currículo para a vaga de analista de e-commerce",
+  "corpo": "Bom dia! Também me inscrevi pelo site, mas mando o currículo por aqui. Telefone 41 99269-6729.",
+  "anexos": [
+   {
+    "arquivo": "curriculo_caio.pdf",
+    "formato": "pdf_texto",
+    "texto": "CAIO RIBEIRO\ncaio.ribeiro@email.exemplo · (41) 99269-6729\n[foto 3x4 anexada]\n\nOBJETIVO\nAtuar como analista de e-commerce pleno.\n\nEXPERIÊNCIA PROFISSIONAL\nAnalista de marketplace na Loja Virtual Casa & Cia, de junho de 2025 até o momento\n• Cadastro de produtos e preços no marketplace\nAuxiliar administrativo na Gráfica Ponto Final, de abril de 2024 a junho de 2025\n• Rotinas administrativas e arquivo\n\nFORMAÇÃO\nSuperior em Administração (cursando, 6º período) — Faculdade Horizonte\n\nCURSOS E IDIOMAS\nInglês: intermediário\n\nHABILIDADES\nExcel, canva\n\nDISPONIBILIDADE\nIntegral"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0028@email.exemplo>",
+  "recebido_em": "2026-12-02T22:25:19-03:00",
+  "de_nome": "Rafael Rodrigues",
+  "de_email": "rafael.rodrigues56@email.exemplo",
+  "assunto": "Vaga operador de caixa",
+  "corpo": "Olá, segue meu currículo. Obrigado(a)!\nRafael",
+  "anexos": [
+   {
+    "arquivo": "curriculo_rafael.pdf",
+    "formato": "pdf_texto",
+    "texto": "RAFAEL RODRIGUES\nrafael.rodrigues56@email.exemplo · (41) 99055-7616\n\nOBJETIVO\nAtuar como operador(a) de caixa.\n\nEXPERIÊNCIA PROFISSIONAL\n2024 - 2026 | Atendente | Padaria Trigo Bom\n• Atendimento ao público e resolução de dúvidas\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Bom Jesus da Serra (2007)\n\nHABILIDADES\nAtendimento ao cliente, troco\n\nDISPONIBILIDADE\nTarde e fins de semana"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0015@email.exemplo>",
+  "recebido_em": "2026-12-03T09:05:42-03:00",
+  "de_nome": "Rosana Mendes Rodrigues",
+  "de_email": "rosana.rodrigues@email.exemplo",
+  "assunto": "Currículo para a vaga de auxiliar de estoque",
+  "corpo": "Olá, segue meu currículo. Obrigado(a)!\nRosana",
+  "anexos": [
+   {
+    "arquivo": "curriculo_rosana.pdf",
+    "formato": "pdf_texto",
+    "texto": "ROSANA MENDES RODRIGUES\nrosana.rodrigues@email.exemplo · (41) 99289-3563\n\nOBJETIVO\nAtuar como auxiliar de estoque (cd).\n\nEXPERIÊNCIA PROFISSIONAL\nEstoquista — Transportes Rota Sul (12/2025 – 04/2026)\n• Inventário mensal e organização do estoque\nAuxiliar administrativa — Oficina Motor Forte (05/2023 – 12/2025)\n• Rotinas administrativas e arquivo\n\nFORMAÇÃO\nEnsino fundamental completo — Escola Municipal Pinheiros (2021)\n\nHABILIDADES\nOrganização, pontualidade\n\nDISPONIBILIDADE\nTarde e noite"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0066@email.exemplo>",
+  "recebido_em": "2026-12-03T12:11:45-03:00",
+  "de_nome": "Eduarda Moreira",
+  "de_email": "eduarda.moreira@email.exemplo",
+  "assunto": "Exclusão dos meus dados (LGPD)",
+  "corpo": "Consegui outro emprego. Peço a exclusão dos meus dados do processo seletivo, conforme a LGPD.",
+  "anexos": []
+ },
+ {
+  "id_origem": "<cv-0057@email.exemplo>",
+  "recebido_em": "2026-12-03T13:33:26-03:00",
+  "de_nome": "Eduardo Almeida",
+  "de_email": "eduardo.almeida@email.exemplo",
+  "assunto": "Re: Candidatura - Operador(a) de caixa",
+  "corpo": "Segue o currículo atualizado, desconsiderem o anterior.",
+  "anexos": [
+   {
+    "arquivo": "curriculo_eduardo.docx",
+    "formato": "docx",
+    "texto": "EDUARDO ALMEIDA\neduardo.almeida@email.exemplo · (41) 98863-1642\n\nOBJETIVO\nAtuar como operador(a) de caixa.\n\nEXPERIÊNCIA PROFISSIONAL\nAtendente — Farmácia Vida Plena (04/2024 – 07/2026)\n• Atendimento ao público e resolução de dúvidas\n\nFORMAÇÃO\nTécnico em Administração — Colégio Técnico Sul (2011)\n\nCURSOS E IDIOMAS\nCurso de atendimento ao cliente, 20 h\n\nHABILIDADES (atualizado)\nAtendimento ao cliente, troco\n\nDISPONIBILIDADE\nTarde e fins de semana"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0046@email.exemplo>",
+  "recebido_em": "2026-12-03T14:53:18-03:00",
+  "de_nome": "Luiz Martins",
+  "de_email": "luiz.martins@correio.exemplo",
+  "assunto": "Interesse na vaga de auxiliar de estoque",
+  "corpo": "Bom dia! Também me inscrevi pelo site, mas mando o currículo por aqui. Telefone 41 99745-4745.",
+  "anexos": [
+   {
+    "arquivo": "curriculo_luiz.docx",
+    "formato": "docx",
+    "texto": "LUIZ MARTINS\nluiz.martins@email.exemplo · (41) 99745-4745\n[foto 3x4 anexada]\n\nOBJETIVO\nAtuar como auxiliar de estoque (cd).\n\nEXPERIÊNCIA PROFISSIONAL\nPrimeiro emprego.\n\nFORMAÇÃO\nEnsino fundamental completo — Escola Municipal Pinheiros (2013)\n\nHABILIDADES\nPontualidade, força de vontade\n\nDISPONIBILIDADE\nSomente manhã"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0030@email.exemplo>",
+  "recebido_em": "2026-12-03T16:39:50-03:00",
+  "de_nome": "Daniela Castro Rodrigues",
+  "de_email": "daniela.rodrigues67@email.exemplo",
+  "assunto": "Currículo para a vaga de líder de loja",
+  "corpo": "Olá, segue meu currículo. Obrigado(a)!\nDaniela",
+  "anexos": [
+   {
+    "arquivo": "curriculo_daniela.docx",
+    "formato": "docx",
+    "texto": "DANIELA CASTRO RODRIGUES\ndaniela.rodrigues67@email.exemplo · (41) 98584-8613\n\nOBJETIVO\nAtuar como líder de loja (supervisor de turno).\n\nEXPERIÊNCIA PROFISSIONAL\nSupervisora de loja na Mercado Bem Viver, de fevereiro de 2023 a junho de 2026\n• Coordenação de equipe de 8 pessoas e montagem de escala\n• Abertura e fechamento da loja e inventário\nOperadora de PDV na Hipermercado Planalto, de janeiro de 2021 a fevereiro de 2023\n• Registro de compras, fechamento de caixa e conferência de troco\n• Sangria e conferência do caixa no fim do turno\nRecepcionista na Padaria Trigo Bom, de setembro de 2019 a dezembro de 2020\n• Atendimento ao público e resolução de dúvidas\n• Atendimento ao cliente no balcão e por telefone\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Tarumã (2008)\n\nHABILIDADES\nEscala de equipe, trabalho em equipe\n\nDISPONIBILIDADE\nTarde, noite e fins de semana"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0036@email.exemplo>",
+  "recebido_em": "2026-12-03T18:44:58-03:00",
+  "de_nome": "Rosana Vieira Ramos",
+  "de_email": "rosana.ramos5@email.exemplo",
+  "assunto": "Candidatura - Auxiliar de estoque (CD)",
+  "corpo": "Olá, segue meu currículo. Obrigado(a)!\nRosana",
+  "anexos": [
+   {
+    "arquivo": "curriculo_rosana.pdf",
+    "formato": "pdf_texto",
+    "texto": "ROSANA VIEIRA RAMOS\nrosana.ramos5@email.exemplo · (41) 98252-6497\n[foto 3x4 anexada]\n\nOBJETIVO\nAtuar como auxiliar de estoque (cd).\n\nEXPERIÊNCIA PROFISSIONAL\nAjudante geral — Construtora Monte Azul (05/2025 – 04/2026)\n• Rotinas administrativas e arquivo\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Tarumã (2021)\n\nHABILIDADES\nPontualidade, força de vontade\n\nDISPONIBILIDADE\nSomente manhã"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0054@email.exemplo>",
+  "recebido_em": "2026-12-03T19:11:51-03:00",
+  "de_nome": "Caio Tanaka",
+  "de_email": "caio.tanaka@email.exemplo",
+  "assunto": "Re: Vaga auxiliar de estoque",
+  "corpo": "Segue o currículo atualizado, desconsiderem o anterior.",
+  "anexos": [
+   {
+    "arquivo": "curriculo_caio.pdf",
+    "formato": "pdf_texto",
+    "texto": "CAIO TANAKA\ncaio.tanaka@email.exemplo · (41) 99186-4785\n[foto 3x4 anexada]\n\nOBJETIVO\nAtuar como auxiliar de estoque (cd).\n\nEXPERIÊNCIA PROFISSIONAL\nPrimeiro emprego.\n\nFORMAÇÃO\nEnsino fundamental completo — Escola Municipal Pinheiros (2021)\n\nHABILIDADES (atualizado)\nPontualidade, força de vontade\n\nDISPONIBILIDADE\nSomente manhã"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0026@email.exemplo>",
+  "recebido_em": "2026-12-03T19:54:21-03:00",
+  "de_nome": "Paulo Machado",
+  "de_email": "paulo.machado91@email.exemplo",
+  "assunto": "Interesse na vaga de analista de e-commerce",
+  "corpo": "Olá, segue meu currículo. Obrigado(a)!\nPaulo",
+  "anexos": [
+   {
+    "arquivo": "curriculo_paulo.docx",
+    "formato": "docx",
+    "texto": "PAULO MACHADO\npaulo.machado91@email.exemplo · (41) 98969-4206\n\nOBJETIVO\nAtuar como analista de e-commerce pleno.\n\nEXPERIÊNCIA PROFISSIONAL\n2023 - atual | Assistente de e-commerce | Moda Viva Online\n• Relatórios de vendas online no Excel\n• Campanhas na loja virtual e acompanhamento de vendas online\n2022 - 2023 | Consultor de vendas | Calçados Passo Firme\n• Atendimento ao cliente e metas de vendas\n• Organização da vitrine e do estoque da loja\n\nFORMAÇÃO\nBacharelado em Administração — Universidade Araucária (2020)\n\nCURSOS E IDIOMAS\nInglês: básico\n\nHABILIDADES\nExcel avançado, power bi, mercado livre\n\nDISPONIBILIDADE\nIntegral, híbrido"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0058@email.exemplo>",
+  "recebido_em": "2026-12-03T21:31:44-03:00",
+  "de_nome": "Cláudia Martins",
+  "de_email": "claudia.martins35@email.exemplo",
+  "assunto": "Vaga de emprego",
+  "corpo": "Olá, vi que vocês estão contratando. Tenho interesse. Aguardo retorno.",
+  "anexos": []
+ },
+ {
+  "id_origem": "<cv-0043@email.exemplo>",
+  "recebido_em": "2026-12-04T04:07:21-03:00",
+  "de_nome": "Lucas Martins",
+  "de_email": "lucas.martins28@email.exemplo",
+  "assunto": "Vaga auxiliar de estoque",
+  "corpo": "Bom dia! Também me inscrevi pelo site, mas mando o currículo por aqui. Telefone 41 98085-7549.",
+  "anexos": [
+   {
+    "arquivo": "curriculo_lucas.pdf",
+    "formato": "pdf_texto",
+    "texto": "LUCAS MARTINS\nlucas.martins28@email.exemplo · (41) 98085-7549\n\nOBJETIVO\nAtuar como auxiliar de estoque (cd).\n\nEXPERIÊNCIA PROFISSIONAL\n2025 - 2026 | Conferente | Atacado Ideal Sul\n• Inventário mensal e organização do estoque\n2023 - 2025 | Ajudante geral | Oficina Motor Forte\n• Rotinas administrativas e arquivo\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Tarumã (2013)\n\nHABILIDADES\nOrganização, pontualidade\n\nDISPONIBILIDADE\nTarde e noite"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0018@email.exemplo>",
+  "recebido_em": "2026-12-04T08:03:56-03:00",
+  "de_nome": "Diego Tanaka",
+  "de_email": "diego.tanaka@email.exemplo",
+  "assunto": "Candidatura - Auxiliar de estoque (CD)",
+  "corpo": "Olá, segue meu currículo. Obrigado(a)!\nDiego",
+  "anexos": [
+   {
+    "arquivo": "curriculo_diego.docx",
+    "formato": "docx",
+    "texto": "DIEGO TANAKA\ndiego.tanaka@email.exemplo · (41) 99060-9074\n[foto 3x4 anexada]\n\nOBJETIVO\nAtuar como auxiliar de estoque (cd).\n\nEXPERIÊNCIA PROFISSIONAL\n2022 - 2026 | Estoquista | Atacado Ideal Sul\n• Inventário mensal e organização do estoque\n• Separação de pedidos com coletor de dados\n2021 - 2021 | Balconista | Padaria Trigo Bom\n• Atendimento ao cliente no balcão e por telefone\n• Atendimento ao público e resolução de dúvidas\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Tarumã (2016)\n\nCURSOS E IDIOMAS\nCurso de operador de empilhadeira (NR-11), 40 h\n\nHABILIDADES\nConferência, separação, wms, inventário, coletor de dados\n\nDISPONIBILIDADE\nNoturno (12x36)"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0022@email.exemplo>",
+  "recebido_em": "2026-12-04T08:24:16-03:00",
+  "de_nome": "Alex Teixeira",
+  "de_email": "alex.teixeira65@email.exemplo",
+  "assunto": "Currículo para a vaga de líder de loja",
+  "corpo": "Olá, segue meu currículo. Obrigado(a)!\nAlex",
+  "anexos": [
+   {
+    "arquivo": "curriculo_alex.docx",
+    "formato": "docx",
+    "texto": "ALEX TEIXEIRA\nalex.teixeira65@email.exemplo · (41) 99982-8363\n\nOBJETIVO\nTenho 30 anos, sou pai de dois filhos e busco uma oportunidade como líder de loja (supervisor de turno).\n\nEXPERIÊNCIA PROFISSIONAL\nConsultor de vendas — Loja Moda Viva (04/2025 – 08/2026)\n• Atendimento ao cliente e metas de vendas\nAtendente — Farmácia Vida Plena (05/2023 – 04/2024)\n• Atendimento ao cliente no balcão e por telefone\n\nFORMAÇÃO\nEnsino médio (cursando, 3º ano) — Colégio Estadual Tarumã\n\nHABILIDADES\nTrabalho em equipe\n\nDISPONIBILIDADE\nSomente horário comercial"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0033@email.exemplo>",
+  "recebido_em": "2026-12-04T12:35:17-03:00",
+  "de_nome": "Marcelo Souza Castro",
+  "de_email": "marcelo.castro@email.exemplo",
+  "assunto": "Candidatura - Auxiliar de estoque (CD)",
+  "corpo": "Olá, segue meu currículo. Obrigado(a)!\nMarcelo",
+  "anexos": [
+   {
+    "arquivo": "curriculo_marcelo.docx",
+    "formato": "docx",
+    "texto": "MARCELO SOUZA CASTRO\nmarcelo.castro@email.exemplo · (41) 98938-3942\n[foto 3x4 anexada]\nIdade: 52 anos\nData de nascimento: 02/10/1974\nSexo: Masculino\nEstado civil: Divorciado\nEndereço: Rua Sabiá-Laranjeira, 494 – CIC, Curitiba/PR\n\nOBJETIVO\nAtuar como auxiliar de estoque (cd).\n\nEXPERIÊNCIA PROFISSIONAL\n2025 - 2026 | Recepcionista | Gráfica Ponto Final\n• Apoio em serviços gerais\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Tarumã (2023)\n\nHABILIDADES\nPontualidade, força de vontade\n\nDISPONIBILIDADE\nSomente manhã"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0010@email.exemplo>",
+  "recebido_em": "2026-12-04T12:59:10-03:00",
+  "de_nome": "Mariana Nunes",
+  "de_email": "mariana.nunes52@email.exemplo",
+  "assunto": "Vaga operador de caixa",
+  "corpo": "Olá, segue meu currículo. Obrigado(a)!\nMariana",
+  "anexos": [
+   {
+    "arquivo": "curriculo_mariana.pdf",
+    "formato": "pdf_texto",
+    "texto": "MARIANA NUNES\nmariana.nunes52@email.exemplo · (41) 99522-2391\nIdade: 57 anos\nData de nascimento: 12/04/1969\nSexo: Feminino\nEstado civil: Casada\nEndereço: Rua Erva-Mate, 172 – Cajuru, Curitiba/PR\n\nOBJETIVO\nAtuar como operador(a) de caixa.\n\nEXPERIÊNCIA PROFISSIONAL\nPrimeiro emprego.\n\nFORMAÇÃO\nEnsino médio (cursando, 3º ano) — Colégio Estadual Tarumã\n\nHABILIDADES\nSimpatia, pontualidade\n\nDISPONIBILIDADE\nSomente manhã, de segunda a sexta"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0025@email.exemplo>",
+  "recebido_em": "2026-12-04T13:34:28-03:00",
+  "de_nome": "Juliana Cardoso",
+  "de_email": "juliana.cardoso@email.exemplo",
+  "assunto": "Vaga auxiliar de estoque",
+  "corpo": "Olá, segue meu currículo. Obrigado(a)!\nJuliana",
+  "anexos": [
+   {
+    "arquivo": "curriculo_juliana.docx",
+    "formato": "docx",
+    "texto": "JULIANA CARDOSO\njuliana.cardoso@email.exemplo · (41) 98270-9001\n[foto 3x4 anexada]\nIdade: 36 anos\nData de nascimento: 17/06/1990\nSexo: Feminino\nEstado civil: Divorciada\nEndereço: Rua Ipê Amarelo, 637 – Fazendinha, Curitiba/PR\n\nOBJETIVO\nAtuar como auxiliar de estoque (cd).\n\nEXPERIÊNCIA PROFISSIONAL\nRecepcionista — Construtora Monte Azul (01/2025 – 07/2026)\n• Apoio em serviços gerais\n\nFORMAÇÃO\nEnsino fundamental incompleto (até a 7ª série)\n\nHABILIDADES\nPontualidade, força de vontade\n\nDISPONIBILIDADE\nSomente manhã"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0065@email.exemplo>",
+  "recebido_em": "2026-12-04T20:20:03-03:00",
+  "de_nome": "Henrique Rodrigues Santos",
+  "de_email": "henrique.santos49@email.exemplo",
+  "assunto": "Interesse na vaga de auxiliar de estoque",
+  "corpo": "Mando a foto do meu currículo, não tenho computador.",
+  "anexos": [
+   {
+    "arquivo": "curriculo_henrique.jpg",
+    "formato": "foto",
+    "texto": "HENRIQUE RODRIGUES SANTOS\nhenrique.santos49@email.exemplo · (41) 99119-7536\n[foto 3x4 anexada]\n\n0BJETIVO\nAtu4r como auxiliar de estoque (cd).\n\nEXPERIÊNCIA PROFISSIONAL\nConferente na Logística Camp0 Largo, de setembro de 2025 até o momento\n• Separacao de pedidos com coletor de dad0s\n• Recebiment0 e conferência de mercadori4s\nAtendente na Clínica Bem Cuidar, de novembro de 2024 a setembro de 2025\n• Atendimento ao cliente no balcão e por telefone\n• Atendiment0 ao público e resoluçao de dúvidas\n\nFORMAÇÃ0\nEnsino médio comp1eto — Colegi0 Estadual Tarumã (2020)\n\nCURSOS E IDIOMAS\nCurso de operador de empilhadeira (NR-11), 40 h\n\nHABILIDADES\nConferência, separacão\n\nDISPONIBILIDADE\nNoturn0 (12x36)",
+    "ocr_confianca": 0.9
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0041@email.exemplo>",
+  "recebido_em": "2026-12-04T22:44:31-03:00",
+  "de_nome": "Marta Tanaka",
+  "de_email": "marta.tanaka@email.exemplo",
+  "assunto": "Currículo para a vaga de auxiliar de estoque",
+  "corpo": "Bom dia! Também me inscrevi pelo site, mas mando o currículo por aqui. Telefone 41 98871-7376.",
+  "anexos": [
+   {
+    "arquivo": "curriculo_marta.pdf",
+    "formato": "pdf_texto",
+    "texto": "MARTA TANAKA\nmarta.tanaka@email.exemplo · (41) 98871-7376\n[foto 3x4 anexada]\nIdade: 40 anos\nData de nascimento: 12/03/1986\nSexo: Feminino\nEstado civil: Casada\nEndereço: Rua Erva-Mate, 386 – Xaxim, Curitiba/PR\n\nOBJETIVO\nAtuar como auxiliar de estoque (cd).\n\nEXPERIÊNCIA PROFISSIONAL\nEstoquista na Armazém Serra Verde, de outubro de 2022 a julho de 2026\n• Inventário mensal e organização do estoque\n• Recebimento e conferência de mercadorias\nBalconista na Cinema Estação, de novembro de 2021 a outubro de 2022\n• Atendimento ao público e resolução de dúvidas\n• Atendimento ao cliente no balcão e por telefone\n\nFORMAÇÃO\nEnsino fundamental completo — Escola Municipal Pinheiros (2012)\n\nHABILIDADES\nConferência, separação\n\nDISPONIBILIDADE\nNoturno (12x36)"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0017@email.exemplo>",
+  "recebido_em": "2026-12-05T11:56:31-03:00",
+  "de_nome": "Carla Rocha",
+  "de_email": "carla.rocha@email.exemplo",
+  "assunto": "Candidatura - Líder de loja (supervisor de turno)",
+  "corpo": "Olá, segue meu currículo. Obrigado(a)!\nCarla",
+  "anexos": [
+   {
+    "arquivo": "curriculo_carla.docx",
+    "formato": "docx",
+    "texto": "CARLA ROCHA\ncarla.rocha@email.exemplo · (41) 99443-6036\n\nOBJETIVO\nAtuar como líder de loja (supervisor de turno).\n\nEXPERIÊNCIA PROFISSIONAL\nLíder de caixa — Hipermercado Planalto (09/2023 – 10/2026)\n• Abertura e fechamento da loja e inventário\n• Acompanhamento de indicadores de venda e quebra\nOperadora de PDV — Hipermercado Planalto (01/2020 – 09/2023)\n• Registro de compras, fechamento de caixa e conferência de troco\n• Recebimento em dinheiro, cartão e PIX\nBalconista — Clínica Bem Cuidar (03/2018 – 12/2019)\n• Atendimento ao cliente no balcão e por telefone\n• Atendimento ao público e resolução de dúvidas\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Tarumã (2013)\n\nHABILIDADES\nEscala de equipe, trabalho em equipe\n\nDISPONIBILIDADE\nTarde, noite e fins de semana"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0037@email.exemplo>",
+  "recebido_em": "2026-12-05T14:15:32-03:00",
+  "de_nome": "Daniela Ferreira",
+  "de_email": "daniela.ferreira11@email.exemplo",
+  "assunto": "Candidatura - Analista de e-commerce pleno",
+  "corpo": "Olá, segue meu currículo. Obrigado(a)!\nDaniela",
+  "anexos": [
+   {
+    "arquivo": "curriculo_daniela.docx",
+    "formato": "docx",
+    "texto": "DANIELA FERREIRA\ndaniela.ferreira11@email.exemplo · (41) 99907-3713\nIdade: 50 anos\nData de nascimento: 26/08/1976\nSexo: Feminino\nEstado civil: Solteira\nEndereço: Rua Pinhão, 205 – Cajuru, Curitiba/PR\n\nOBJETIVO\nAtuar como analista de e-commerce pleno.\n\nEXPERIÊNCIA PROFISSIONAL\nAssistente de e-commerce na Loja Virtual Casa & Cia, de abril de 2025 a outubro de 2026\n• Cadastro de produtos e preços no marketplace\nAuxiliar administrativa na Escritório Contábil Alvorada, de junho de 2023 a abril de 2025\n• Rotinas administrativas e arquivo\n\nFORMAÇÃO\nGraduação em Marketing em andamento — Universidade Araucária\n\nCURSOS E IDIOMAS\nInglês: intermediário\n\nHABILIDADES\nExcel, canva\n\nDISPONIBILIDADE\nIntegral"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0023@email.exemplo>",
+  "recebido_em": "2026-12-05T19:13:36-03:00",
+  "de_nome": "Mateus Dias Monteiro",
+  "de_email": "mateus.monteiro@email.exemplo",
+  "assunto": "Candidatura - Operador(a) de caixa",
+  "corpo": "Olá, segue meu currículo. Obrigado(a)!\nMateus",
+  "anexos": [
+   {
+    "arquivo": "curriculo_mateus.pdf",
+    "formato": "pdf_texto",
+    "texto": "MATEUS DIAS MONTEIRO\nmateus.monteiro@email.exemplo · (41) 99196-4767\n\nOBJETIVO\nAtuar como operador(a) de caixa.\n\nEXPERIÊNCIA PROFISSIONAL\nAjudante geral na Oficina Motor Forte, de fevereiro de 2026 até o momento\n• Rotinas administrativas e arquivo\n\nFORMAÇÃO\nEnsino médio (cursando, 3º ano) — Colégio Estadual Tarumã\n\nHABILIDADES\nSimpatia, pontualidade\n\nDISPONIBILIDADE\nSomente manhã, de segunda a sexta"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0013@email.exemplo>",
+  "recebido_em": "2026-12-05T19:34:32-03:00",
+  "de_nome": "Luana Batista Kowalski",
+  "de_email": "luana.kowalski5@email.exemplo",
+  "assunto": "Vaga analista de e-commerce",
+  "corpo": "Olá, segue meu currículo. Obrigado(a)!\nLuana",
+  "anexos": [
+   {
+    "arquivo": "curriculo_luana.docx",
+    "formato": "docx",
+    "texto": "LUANA BATISTA KOWALSKI\nluana.kowalski5@email.exemplo · (41) 98950-2025\n\nOBJETIVO\nAtuar como analista de e-commerce pleno.\n\nEXPERIÊNCIA PROFISSIONAL\nVendedora na Loja Moda Viva, de janeiro de 2025 a abril de 2026\n• Organização da vitrine e do estoque da loja\nAuxiliar administrativa na Escritório Contábil Alvorada, de novembro de 2022 a dezembro de 2023\n• Apoio em serviços gerais\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Tarumã (2021)\n\nCURSOS E IDIOMAS\nInglês: básico\n\nHABILIDADES\nExcel básico, canva\n\nDISPONIBILIDADE\nMeio período (tarde)"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0063@email.exemplo>",
+  "recebido_em": "2026-12-05T19:44:02-03:00",
+  "de_nome": "Eduarda Martins",
+  "de_email": "eduarda.martins@email.exemplo",
+  "assunto": "Currículo",
+  "corpo": "Bom dia, envio meu currículo para o banco de talentos.",
+  "anexos": [
+   {
+    "arquivo": "curriculo_eduarda.docx",
+    "formato": "docx",
+    "texto": "EDUARDA MARTINS\neduarda.martins@email.exemplo · (41) 98232-3270\nIdade: 49 anos\nData de nascimento: 13/03/1977\nSexo: Feminino\nEstado civil: Casada\nEndereço: Rua Ipê Amarelo, 528 – Sítio Cercado, Curitiba/PR\n\nOBJETIVO\nAtuar como líder de loja (supervisor de turno).\n\nEXPERIÊNCIA PROFISSIONAL\n2025 - 2026 | Líder de caixa | Supermercado Pão Dourado\n• Coordenação de equipe de 8 pessoas e montagem de escala\n2023 - 2024 | Operadora de caixa | Mercearia Dois Irmãos\n• Registro de compras, fechamento de caixa e conferência de troco\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Bom Jesus da Serra (2007)\n\nHABILIDADES\nTrabalho em equipe, comunicação\n\nDISPONIBILIDADE\nNoite e fins de semana"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0044@email.exemplo>",
+  "recebido_em": "2026-12-05T20:05:16-03:00",
+  "de_nome": "Natália Pinto Pereira",
+  "de_email": "natalia.pereira69@email.exemplo",
+  "assunto": "Interesse na vaga de operador de caixa",
+  "corpo": "Bom dia! Também me inscrevi pelo site, mas mando o currículo por aqui. Telefone 41 98875-6146.",
+  "anexos": [
+   {
+    "arquivo": "curriculo_natalia.pdf",
+    "formato": "pdf_texto",
+    "texto": "NATÁLIA PINTO PEREIRA\nnatalia.pereira69@email.exemplo · (41) 98875-6146\n[foto 3x4 anexada]\n\nOBJETIVO\nTenho 27 anos, sou mãe de dois filhos e busco uma oportunidade como operador(a) de caixa.\n\nEXPERIÊNCIA PROFISSIONAL\nPrimeiro emprego.\n\nFORMAÇÃO\nTécnico em Administração — Colégio Técnico Sul (2007)\n\nHABILIDADES\nSimpatia, pontualidade\n\nDISPONIBILIDADE\nSomente manhã, de segunda a sexta"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0031@email.exemplo>",
+  "recebido_em": "2026-12-05T20:51:29-03:00",
+  "de_nome": "Thiago Monteiro",
+  "de_email": "thiago.monteiro@email.exemplo",
+  "assunto": "Vaga operador de caixa",
+  "corpo": "Olá, segue meu currículo. Obrigado(a)!\nThiago",
+  "anexos": [
+   {
+    "arquivo": "curriculo_thiago.pdf",
+    "formato": "pdf_texto",
+    "texto": "THIAGO MONTEIRO\nthiago.monteiro@email.exemplo · (41) 99595-9236\nIdade: 20 anos\nData de nascimento: 03/04/2006\nSexo: Masculino\nEstado civil: Solteiro\nEndereço: Rua Pinhão, 661 – Sítio Cercado, Curitiba/PR\n\nOBJETIVO\nAtuar como operador(a) de caixa.\n\nEXPERIÊNCIA PROFISSIONAL\nAjudante geral na Escritório Contábil Alvorada, de abril de 2026 até o momento\n• Apoio em serviços gerais\n\nFORMAÇÃO\nEnsino médio (cursando, 3º ano) — Colégio Estadual Tarumã\n\nHABILIDADES\nSimpatia, pontualidade\n\nDISPONIBILIDADE\nSomente manhã, de segunda a sexta"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0048@email.exemplo>",
+  "recebido_em": "2026-12-05T23:18:55-03:00",
+  "de_nome": "Márcio Araújo",
+  "de_email": "marcio.araujo47@email.exemplo",
+  "assunto": "Currículo para a vaga de auxiliar de estoque",
+  "corpo": "Bom dia! Também me inscrevi pelo site, mas mando o currículo por aqui. Telefone 41 99978-8422.",
+  "anexos": [
+   {
+    "arquivo": "curriculo_marcio.pdf",
+    "formato": "pdf_texto",
+    "texto": "MÁRCIO ARAÚJO\nmarcio.araujo47@email.exemplo · (41) 99978-8422\nIdade: 57 anos\nData de nascimento: 05/11/1969\nSexo: Masculino\nEstado civil: Solteiro\nEndereço: Rua Gralha Azul, 543 – Uberaba, Curitiba/PR\n\nOBJETIVO\nAtuar como auxiliar de estoque (cd).\n\nEXPERIÊNCIA PROFISSIONAL\n2026 - 2026 | Auxiliar de logística | Logística Campo Largo\n• Inventário mensal e organização do estoque\n2024 - 2025 | Ajudante geral | Construtora Monte Azul\n• Rotinas administrativas e arquivo\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Tarumã (2015)\n\nHABILIDADES\nOrganização, pontualidade\n\nDISPONIBILIDADE\nTarde e noite"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0067@email.exemplo>",
+  "recebido_em": "2026-12-06T10:24:35-03:00",
+  "de_nome": "Patrícia Monteiro",
+  "de_email": "patricia.monteiro@email.exemplo",
+  "assunto": "Remover meus dados",
+  "corpo": "Por favor, excluam meus dados pessoais da base de vocês.",
+  "anexos": []
+ },
+ {
+  "id_origem": "<cv-0035@email.exemplo>",
+  "recebido_em": "2026-12-06T18:48:28-03:00",
+  "de_nome": "Paulo Pereira",
+  "de_email": "paulo.pereira@email.exemplo",
+  "assunto": "Currículo para a vaga de líder de loja",
+  "corpo": "Olá, segue meu currículo. Obrigado(a)!\nPaulo",
+  "anexos": [
+   {
+    "arquivo": "curriculo_paulo.docx",
+    "formato": "docx",
+    "texto": "PAULO PEREIRA\npaulo.pereira@email.exemplo · (41) 98271-9335\n\nOBJETIVO\nAtuar como líder de loja (supervisor de turno).\n\nEXPERIÊNCIA PROFISSIONAL\nVendedor na Óptica Visão Clara, de setembro de 2024 até o momento\n• Atendimento ao cliente e metas de vendas\nAtendente na Padaria Trigo Bom, de janeiro de 2024 a setembro de 2024\n• Atendimento ao cliente no balcão e por telefone\n\nFORMAÇÃO\nEnsino médio (cursando, 3º ano) — Colégio Estadual Tarumã\n\nHABILIDADES\nTrabalho em equipe\n\nDISPONIBILIDADE\nSomente horário comercial"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0040@email.exemplo>",
+  "recebido_em": "2026-12-06T19:45:31-03:00",
+  "de_nome": "Patrícia Cardoso Nunes",
+  "de_email": "patricia.nunes@email.exemplo",
+  "assunto": "Currículo para a vaga de auxiliar de estoque",
+  "corpo": "Olá, segue meu currículo. Obrigado(a)!\nPatrícia",
+  "anexos": [
+   {
+    "arquivo": "curriculo_patricia.docx",
+    "formato": "docx",
+    "texto": "PATRÍCIA CARDOSO NUNES\npatricia.nunes@email.exemplo · (41) 98099-7029\nIdade: 30 anos\nData de nascimento: 11/05/1996\nSexo: Feminino\nEstado civil: Divorciada\nEndereço: Rua Pinhão, 797 – Uberaba, Curitiba/PR\n\nOBJETIVO\nAtuar como auxiliar de estoque (cd).\n\nEXPERIÊNCIA PROFISSIONAL\nPrimeiro emprego.\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Tarumã (2019)\n\nHABILIDADES\nPontualidade, força de vontade\n\nDISPONIBILIDADE\nSomente manhã"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0034@email.exemplo>",
+  "recebido_em": "2026-12-06T20:07:15-03:00",
+  "de_nome": "Larissa Machado",
+  "de_email": "larissa.machado@email.exemplo",
+  "assunto": "Currículo para a vaga de auxiliar de estoque",
+  "corpo": "Olá, segue meu currículo. Obrigado(a)!\nLarissa",
+  "anexos": [
+   {
+    "arquivo": "curriculo_larissa.docx",
+    "formato": "docx",
+    "texto": "LARISSA MACHADO\nlarissa.machado@email.exemplo · (41) 99545-1555\n\nOBJETIVO\nAtuar como auxiliar de estoque (cd).\n\nEXPERIÊNCIA PROFISSIONAL\n2026 - 2026 | Auxiliar de logística | Logística Campo Largo\n• Inventário mensal e organização do estoque\n2023 - 2026 | Ajudante geral | Oficina Motor Forte\n• Rotinas administrativas e arquivo\n\nFORMAÇÃO\nEnsino fundamental completo — Escola Municipal Pinheiros (2015)\n\nHABILIDADES\nOrganização, pontualidade\n\nDISPONIBILIDADE\nTarde e noite"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0012@email.exemplo>",
+  "recebido_em": "2026-12-06T20:10:29-03:00",
+  "de_nome": "Renato Tanaka",
+  "de_email": "renato.tanaka@email.exemplo",
+  "assunto": "Interesse na vaga de operador de caixa",
+  "corpo": "Olá, segue meu currículo. Obrigado(a)!\nRenato",
+  "anexos": [
+   {
+    "arquivo": "curriculo_renato.pdf",
+    "formato": "pdf_texto",
+    "texto": "RENATO TANAKA\nrenato.tanaka@email.exemplo · (41) 98127-4122\n[foto 3x4 anexada]\nIdade: 36 anos\nData de nascimento: 28/12/1990\nSexo: Masculino\nEstado civil: Solteiro\nEndereço: Rua das Araucárias, 223 – Xaxim, Curitiba/PR\n\nOBJETIVO\nAtuar como operador(a) de caixa.\n\nEXPERIÊNCIA PROFISSIONAL\n2025 - 2026 | Auxiliar administrativo | Construtora Monte Azul\n• Rotinas administrativas e arquivo\n\nFORMAÇÃO\nEnsino médio (cursando, 3º ano) — Colégio Estadual Tarumã\n\nHABILIDADES\nSimpatia, pontualidade\n\nDISPONIBILIDADE\nSomente manhã, de segunda a sexta"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0001@email.exemplo>",
+  "recebido_em": "2026-12-06T21:52:08-03:00",
+  "de_nome": "Regina Ferreira Teixeira",
+  "de_email": "regina.teixeira41@email.exemplo",
+  "assunto": "Vaga analista de e-commerce",
+  "corpo": "Olá, segue meu currículo. Obrigado(a)!\nRegina",
+  "anexos": [
+   {
+    "arquivo": "curriculo_regina.docx",
+    "formato": "docx",
+    "texto": "REGINA FERREIRA TEIXEIRA\nregina.teixeira41@email.exemplo · (41) 98943-6928\n[foto 3x4 anexada]\n\nOBJETIVO\nAtuar como analista de e-commerce pleno.\n\nEXPERIÊNCIA PROFISSIONAL\nConsultora de vendas — Calçados Passo Firme (03/2025 – 03/2026)\n• Atendimento ao cliente e metas de vendas\nRecepcionista — Oficina Motor Forte (07/2023 – 03/2024)\n• Rotinas administrativas e arquivo\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Tarumã (2010)\n\nCURSOS E IDIOMAS\nInglês: básico\n\nHABILIDADES\nExcel básico, canva\n\nDISPONIBILIDADE\nMeio período (tarde)"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0042@email.exemplo>",
+  "recebido_em": "2026-12-07T07:51:06-03:00",
+  "de_nome": "Fábio Moreira",
+  "de_email": "fabio.moreira12@correio.exemplo",
+  "assunto": "Interesse na vaga de operador de caixa",
+  "corpo": "Bom dia! Também me inscrevi pelo site, mas mando o currículo por aqui. Telefone 41 99934-5422.",
+  "anexos": [
+   {
+    "arquivo": "curriculo_fabio.pdf",
+    "formato": "pdf_texto",
+    "texto": "FÁBIO MOREIRA\nfabio.moreira12@email.exemplo · (41) 99934-5422\n\nOBJETIVO\nAtuar como operador(a) de caixa.\n\nEXPERIÊNCIA PROFISSIONAL\n2025 - atual | Balconista | Padaria Trigo Bom\n• Atendimento ao público e resolução de dúvidas\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Tarumã (2005)\n\nHABILIDADES\nAtendimento ao cliente, troco\n\nDISPONIBILIDADE\nTarde e fins de semana"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0053@email.exemplo>",
+  "recebido_em": "2026-12-07T07:52:08-03:00",
+  "de_nome": "Regina Ferreira Teixeira",
+  "de_email": "regina.teixeira41@email.exemplo",
+  "assunto": "Re: Candidatura - Analista de e-commerce pleno",
+  "corpo": "Segue o currículo atualizado, desconsiderem o anterior.",
+  "anexos": [
+   {
+    "arquivo": "curriculo_regina.pdf",
+    "formato": "pdf_texto",
+    "texto": "REGINA FERREIRA TEIXEIRA\nregina.teixeira41@email.exemplo · (41) 98943-6928\n[foto 3x4 anexada]\n\nOBJETIVO\nAtuar como analista de e-commerce pleno.\n\nEXPERIÊNCIA PROFISSIONAL\nConsultora de vendas — Calçados Passo Firme (03/2025 – 03/2026)\n• Atendimento ao cliente e metas de vendas\nRecepcionista — Oficina Motor Forte (07/2023 – 03/2024)\n• Rotinas administrativas e arquivo\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Tarumã (2010)\n\nCURSOS E IDIOMAS\nInglês: básico\n\nHABILIDADES (atualizado)\nExcel básico, canva\n\nDISPONIBILIDADE\nMeio período (tarde)"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0011@email.exemplo>",
+  "recebido_em": "2026-12-07T09:12:15-03:00",
+  "de_nome": "Gustavo Ribeiro",
+  "de_email": "gustavo.ribeiro@email.exemplo",
+  "assunto": "Candidatura - Auxiliar de estoque (CD)",
+  "corpo": "Olá, segue meu currículo. Obrigado(a)!\nGustavo",
+  "anexos": [
+   {
+    "arquivo": "curriculo_gustavo.pdf",
+    "formato": "pdf_texto",
+    "texto": "GUSTAVO RIBEIRO\ngustavo.ribeiro@email.exemplo · (41) 98542-7156\n\nOBJETIVO\nAtuar como auxiliar de estoque (cd).\n\nEXPERIÊNCIA PROFISSIONAL\nAuxiliar de logística na Distribuidora Pinhão, de fevereiro de 2023 até o momento\n• Separação de pedidos com coletor de dados\n• Inventário mensal e organização do estoque\nRecepcionista na Padaria Trigo Bom, de abril de 2022 a fevereiro de 2023\n• Atendimento ao público e resolução de dúvidas\n• Atendimento ao cliente no balcão e por telefone\n\nFORMAÇÃO\nEnsino fundamental completo — Escola Municipal Pinheiros (2012)\n\nHABILIDADES\nConferência, separação, coletor de dados, inventário, wms\n\nDISPONIBILIDADE\nNoturno (12x36)"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0009@email.exemplo>",
+  "recebido_em": "2026-12-07T13:32:54-03:00",
+  "de_nome": "Jéssica Silva Zanetti",
+  "de_email": "jessica.zanetti@email.exemplo",
+  "assunto": "Interesse na vaga de operador de caixa",
+  "corpo": "Olá, segue meu currículo. Obrigado(a)!\nJéssica",
+  "anexos": [
+   {
+    "arquivo": "curriculo_jessica.pdf",
+    "formato": "pdf_texto",
+    "texto": "JÉSSICA SILVA ZANETTI\njessica.zanetti@email.exemplo · (41) 99414-9445\n\nOBJETIVO\nAtuar como operador(a) de caixa.\n\nEXPERIÊNCIA PROFISSIONAL\nPrimeiro emprego.\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Bom Jesus da Serra (2009)\n\nHABILIDADES\nSimpatia, pontualidade\n\nDISPONIBILIDADE\nSomente manhã, de segunda a sexta"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0006@email.exemplo>",
+  "recebido_em": "2026-12-07T18:36:29-03:00",
+  "de_nome": "Marcelo Teixeira Oliveira",
+  "de_email": "marcelo.oliveira51@email.exemplo",
+  "assunto": "Candidatura - Analista de e-commerce pleno",
+  "corpo": "Olá, segue meu currículo. Obrigado(a)!\nMarcelo",
+  "anexos": [
+   {
+    "arquivo": "curriculo_marcelo.pdf",
+    "formato": "pdf_texto",
+    "texto": "MARCELO TEIXEIRA OLIVEIRA\nmarcelo.oliveira51@email.exemplo · (41) 99359-3532\nIdade: 25 anos\nData de nascimento: 06/03/2001\nSexo: Masculino\nEstado civil: Casado\nEndereço: Rua Erva-Mate, 556 – Boqueirão, Curitiba/PR\n\nOBJETIVO\nAtuar como analista de e-commerce pleno.\n\nEXPERIÊNCIA PROFISSIONAL\nAnalista de marketplace — Pet Feliz Online (10/2023 – atual)\n• Campanhas na loja virtual e acompanhamento de vendas online\n• Cadastro de produtos e preços no marketplace\nVendedor — Eletro Casa Sul (09/2022 – 10/2023)\n• Atendimento ao cliente e metas de vendas\n• Organização da vitrine e do estoque da loja\n\nFORMAÇÃO\nSuperior completo em Marketing — Faculdade Horizonte (2008)\n\nCURSOS E IDIOMAS\nInglês: básico\n\nHABILIDADES\nExcel avançado, power bi, vtex\n\nDISPONIBILIDADE\nIntegral, híbrido"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0060@email.exemplo>",
+  "recebido_em": "2026-12-07T19:26:31-03:00",
+  "de_nome": "Noa Dias Moreira",
+  "de_email": "noa.moreira72@email.exemplo",
+  "assunto": "Vaga de emprego",
+  "corpo": "Olá, vi que vocês estão contratando. Tenho interesse. Aguardo retorno.",
+  "anexos": []
+ },
+ {
+  "id_origem": "<cv-0029@email.exemplo>",
+  "recebido_em": "2026-12-07T20:27:41-03:00",
+  "de_nome": "Bruna Costa",
+  "de_email": "bruna.costa16@email.exemplo",
+  "assunto": "Vaga operador de caixa",
+  "corpo": "Olá, segue meu currículo. Obrigado(a)!\nBruna",
+  "anexos": [
+   {
+    "arquivo": "curriculo_bruna.pdf",
+    "formato": "pdf_texto",
+    "texto": "BRUNA COSTA\nbruna.costa16@email.exemplo · (41) 98929-1189\n\nOBJETIVO\nAtuar como operador(a) de caixa.\n\nEXPERIÊNCIA PROFISSIONAL\nRecepcionista na Gráfica Ponto Final, de fevereiro de 2025 a agosto de 2026\n• Apoio em serviços gerais\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Tarumã (2016)\n\nHABILIDADES\nSimpatia, pontualidade\n\nDISPONIBILIDADE\nSomente manhã, de segunda a sexta"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0049@email.exemplo>",
+  "recebido_em": "2026-12-07T23:00:00-03:00",
+  "de_nome": "Daniela Silva",
+  "de_email": "daniela.silva@correio.exemplo",
+  "assunto": "Candidatura - Auxiliar de estoque (CD)",
+  "corpo": "Bom dia! Também me inscrevi pelo site, mas mando o currículo por aqui. Telefone 41 98846-5934.",
+  "anexos": [
+   {
+    "arquivo": "curriculo_daniela.pdf",
+    "formato": "pdf_texto",
+    "texto": "DANIELA SILVA\ndaniela.silva@email.exemplo · (41) 98846-5934\n\nOBJETIVO\nAtuar como auxiliar de estoque (cd).\n\nEXPERIÊNCIA PROFISSIONAL\n2026 - 2026 | Auxiliar de logística | Logística Campo Largo\n• Inventário mensal e organização do estoque\n2023 - 2025 | Recepcionista | Construtora Monte Azul\n• Rotinas administrativas e arquivo\n\nFORMAÇÃO\nEnsino fundamental completo — Escola Municipal Pinheiros (2016)\n\nHABILIDADES\nOrganização, pontualidade\n\nDISPONIBILIDADE\nTarde e noite"
+   }
+  ]
+ },
+ {
+  "id_origem": "<cv-0051@email.exemplo>",
+  "recebido_em": "2026-12-07T23:00:00-03:00",
+  "de_nome": "Sueli Nunes",
+  "de_email": "sueli.nunes@email.exemplo",
+  "assunto": "Candidatura - Líder de loja (supervisor de turno)",
+  "corpo": "Bom dia! Também me inscrevi pelo site, mas mando o currículo por aqui. Telefone 41 99834-8754.",
+  "anexos": [
+   {
+    "arquivo": "curriculo_sueli.docx",
+    "formato": "docx",
+    "texto": "SUELI NUNES\nsueli.nunes@email.exemplo · (41) 99834-8754\n\nOBJETIVO\nAtuar como líder de loja (supervisor de turno).\n\nEXPERIÊNCIA PROFISSIONAL\nSupervisora de loja — Loja Moda Viva (10/2024 – atual)\n• Coordenação de equipe de 8 pessoas e montagem de escala\n• Abertura e fechamento da loja e inventário\nOperadora de PDV — Hipermercado Planalto (03/2021 – 10/2023)\n• Registro de compras, fechamento de caixa e conferência de troco\n• Recebimento em dinheiro, cartão e PIX\nAtendente — Farmácia Vida Plena (03/2019 – 03/2020)\n• Atendimento ao público e resolução de dúvidas\n• Atendimento ao cliente no balcão e por telefone\n\nFORMAÇÃO\nEnsino médio completo — Colégio Estadual Tarumã (2023)\n\nHABILIDADES\nEscala de equipe, trabalho em equipe\n\nDISPONIBILIDADE\nTarde, noite e fins de semana"
+   }
+  ]
+ }
+]
