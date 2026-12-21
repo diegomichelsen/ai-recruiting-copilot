@@ -1,10 +1,10 @@
 {
  "meta": {
-  "gerado_em": "2026-12-20T15:29:09+00:00",
+  "gerado_em": "2026-12-21T19:37:28+00:00",
   "versao": "1.0.0",
   "ambiente": "github-actions",
   "python": "3.12.16",
-  "duracao_ms": 4299,
+  "duracao_ms": 3257,
   "resumidor": "explicação determinística",
   "hoje": "2026-12-07",
   "empresa": "Rede Sabiá Supermercados",
@@ -126,8 +126,8 @@
   "ciclos": 28,
   "ciclos_com_falha": 1,
   "retries": 3,
-  "ciclo_ms_medio": 118.7,
-  "ciclo_ms_max": 410.4,
+  "ciclo_ms_medio": 84.5,
+  "ciclo_ms_max": 296.0,
   "minutos_manual": 1398,
   "minutos_copiloto": 250,
   "horas_economizadas": 19.1,
@@ -640,7 +640,7 @@
      "modo": "simulado"
     }
    ],
-   "ms": 410.4
+   "ms": 296.0
   },
   {
    "n": 2,
@@ -700,7 +700,7 @@
      "modo": "simulado"
     }
    ],
-   "ms": 148.9
+   "ms": 126.2
   },
   {
    "n": 3,
@@ -759,7 +759,7 @@
      "modo": "simulado"
     }
    ],
-   "ms": 150.5
+   "ms": 119.6
   },
   {
    "n": 4,
@@ -821,7 +821,7 @@
      "modo": "simulado"
     }
    ],
-   "ms": 177.7
+   "ms": 124.8
   },
   {
    "n": 5,
@@ -880,7 +880,7 @@
      "modo": "simulado"
     }
    ],
-   "ms": 19.6
+   "ms": 17.6
   },
   {
    "n": 6,
@@ -930,7 +930,7 @@
    "falhas": [],
    "prioridades": [],
    "alertas": [],
-   "ms": 74.8
+   "ms": 64.5
   },
   {
    "n": 7,
@@ -991,7 +991,7 @@
      "modo": "simulado"
     }
    ],
-   "ms": 205.0
+   "ms": 186.9
   },
   {
    "n": 8,
@@ -1052,7 +1052,7 @@
      "modo": "simulado"
     }
    ],
-   "ms": 147.4
+   "ms": 132.8
   },
   {
    "n": 9,
@@ -1102,7 +1102,7 @@
    "falhas": [],
    "prioridades": [],
    "alertas": [],
-   "ms": 36.7
+   "ms": 16.6
   },
   {
    "n": 10,
@@ -1162,7 +1162,7 @@
      "modo": "simulado"
     }
    ],
-   "ms": 100.0
+   "ms": 102.1
   },
   {
    "n": 11,
@@ -1223,7 +1223,7 @@
      "modo": "simulado"
     }
    ],
-   "ms": 263.1
+   "ms": 163.8
   },
   {
    "n": 12,
@@ -1282,7 +1282,7 @@
      "modo": "simulado"
     }
    ],
-   "ms": 118.1
+   "ms": 63.4
   },
   {
    "n": 13,
@@ -1332,7 +1332,7 @@
    "falhas": [],
    "prioridades": [],
    "alertas": [],
-   "ms": 24.7
+   "ms": 17.8
   },
   {
    "n": 14,
@@ -1392,7 +1392,7 @@
      "modo": "simulado"
     }
    ],
-   "ms": 57.1
+   "ms": 40.2
   },
   {
    "n": 15,
@@ -1451,7 +1451,7 @@
      "modo": "simulado"
     }
    ],
-   "ms": 312.2
+   "ms": 219.4
   },
   {
    "n": 16,
@@ -1510,7 +1510,7 @@
      "modo": "simulado"
     }
    ],
-   "ms": 122.9
+   "ms": 75.1
   },
   {
    "n": 17,
@@ -1560,7 +1560,7 @@
    "falhas": [],
    "prioridades": [],
    "alertas": [],
-   "ms": 17.3
+   "ms": 13.0
   },
   {
    "n": 18,
@@ -1634,7 +1634,7 @@
      "modo": "simulado"
     }
    ],
-   "ms": 45.0
+   "ms": 33.7
   },
   {
    "n": 19,
@@ -1694,7 +1694,7 @@
      "modo": "simulado"
     }
    ],
-   "ms": 100.2
+   "ms": 67.0
   },
   {
    "n": 20,
@@ -1754,7 +1754,7 @@
      "modo": "simulado"
     }
    ],
-   "ms": 169.2
+   "ms": 104.2
   },
   {
    "n": 21,
@@ -1804,7 +1804,7 @@
    "falhas": [],
    "prioridades": [],
    "alertas": [],
-   "ms": 18.4
+   "ms": 12.4
   },
   {
    "n": 22,
@@ -1864,7 +1864,7 @@
      "modo": "simulado"
     }
    ],
-   "ms": 109.0
+   "ms": 69.8
   },
   {
    "n": 23,
@@ -1923,7 +1923,7 @@
      "modo": "simulado"
     }
    ],
-   "ms": 79.7
+   "ms": 53.2
   },
   {
    "n": 24,
@@ -1982,7 +1982,7 @@
      "modo": "simulado"
     }
    ],
-   "ms": 122.6
+   "ms": 73.2
   },
   {
    "n": 25,
@@ -2041,7 +2041,7 @@
      "modo": "simulado"
     }
    ],
-   "ms": 47.7
+   "ms": 30.1
   },
   {
    "n": 26,
@@ -2101,7 +2101,7 @@
      "modo": "simulado"
     }
    ],
-   "ms": 99.3
+   "ms": 54.1
   },
   {
    "n": 27,
@@ -2160,7 +2160,7 @@
      "modo": "simulado"
     }
    ],
-   "ms": 42.4
+   "ms": 32.6
   },
   {
    "n": 28,
@@ -2219,7 +2219,7 @@
      "modo": "simulado"
     }
    ],
-   "ms": 104.2
+   "ms": 56.5
   }
  ],
  "fila_hoje": [
@@ -38120,1866 +38120,1866 @@
  "etapas": [
   {
    "etapa": "captar",
-   "ms": 172.1,
+   "ms": 101.3,
    "chamadas": 28
   },
   {
    "etapa": "extrair",
-   "ms": 132.1,
+   "ms": 146.4,
    "chamadas": 28
   },
   {
    "etapa": "deduplicar",
-   "ms": 1538.4,
+   "ms": 990.2,
    "chamadas": 28
   },
   {
    "etapa": "lgpd",
-   "ms": 75.6,
+   "ms": 59.7,
    "chamadas": 28
   },
   {
    "etapa": "triar",
-   "ms": 716.1,
+   "ms": 529.8,
    "chamadas": 28
   },
   {
    "etapa": "agendar",
-   "ms": 689.7,
+   "ms": 539.1,
    "chamadas": 28
   },
   {
    "etapa": "fechar",
-   "ms": 51.9,
+   "ms": 37.4,
    "chamadas": 28
   },
   {
    "etapa": "relatorios",
-   "ms": 319.0,
+   "ms": 333.4,
    "chamadas": 1
   },
   {
    "etapa": "avaliacao",
-   "ms": 128.4,
+   "ms": 144.5,
    "chamadas": 1
   }
  ],
  "eventos": [
   {
-   "t": 27,
+   "t": 22,
    "etapa": "início",
    "ciclo": null,
    "nivel": "INFO",
    "msg": "Copiloto de recrutamento · Rede Sabiá Supermercados (fictícia) · 4 vagas · 28 ciclos de 6 h · fontes: E-mail vagas@, Página de carreiras, Drive das lojas, Banco de talentos · explicação: determinística"
   },
   {
-   "t": 28,
+   "t": 22,
    "etapa": "início",
    "ciclo": 1,
    "nivel": "INFO",
    "msg": "Ciclo 1/28 aberto · janela 01/12 · 00h–06h"
   },
   {
-   "t": 34,
+   "t": 27,
    "etapa": "captar",
    "ciclo": 1,
    "nivel": "INFO",
    "msg": "Captação: 24 registros (E-mail vagas@ 3, Página de carreiras 1, Banco de talentos 20)"
   },
   {
-   "t": 51,
+   "t": 47,
    "etapa": "extrair",
    "ciclo": 1,
    "nivel": "INFO",
    "msg": "Extração: 24 currículos lidos (0 por OCR) · perfil cego: 44 dado(s) pessoal(is) fora da nota (idade, gênero, estado civil, endereço, foto)"
   },
   {
-   "t": 268,
+   "t": 196,
    "etapa": "deduplicar",
    "ciclo": 1,
    "nivel": "INFO",
    "msg": "Deduplicação: 24 candidatos novos, 0 mesclados (mesma pessoa por outro canal), 0 reentregas ignoradas"
   },
   {
-   "t": 307,
+   "t": 226,
    "etapa": "lgpd",
    "ciclo": 1,
    "nivel": "INFO",
    "msg": "LGPD: 0 pedido(s) de exclusão, 7 cadastro(s) vencido(s) anonimizado(s), 0 currículo(s) aguardando consentimento"
   },
   {
-   "t": 438,
+   "t": 318,
    "etapa": "triar",
    "ciclo": 1,
    "nivel": "INFO",
    "msg": "Triagem: A 6 · B 6 · C 5 (nota 0-100 com evidência por requisito e citação da vaga) · 14 vaga(s) sugerida(s) para currículo sem vaga · C vai para revisão humana, ninguém é reprovado pela IA"
   },
   {
-   "t": 439,
+   "t": 319,
    "etapa": "fechar",
    "ciclo": 1,
    "nivel": "INFO",
    "msg": "Alerta (simulado): 6 candidatura(s) prioridade para o RH decidir: Jéssica Pereira · Operador(a) de caixa (100), Luiz Moreira Vieira · Operador(a) de caixa (100), Priscila Santos · Operador(a) de caixa (100), Marcelo Kowalski Lima · Operador(a) de caixa (100)"
   },
   {
-   "t": 443,
+   "t": 320,
    "etapa": "fechar",
    "ciclo": 1,
    "nivel": "INFO",
-   "msg": "Ciclo 1 fechado · 24 candidaturas novas, 6 prioridade(s), 410.4 ms"
+   "msg": "Ciclo 1 fechado · 24 candidaturas novas, 6 prioridade(s), 296.0 ms"
   },
   {
-   "t": 443,
+   "t": 321,
    "etapa": "início",
    "ciclo": 2,
    "nivel": "INFO",
    "msg": "Ciclo 2/28 aberto · janela 01/12 · 06h–12h"
   },
   {
-   "t": 458,
+   "t": 326,
    "etapa": "captar",
    "ciclo": 2,
    "nivel": "INFO",
    "msg": "Captação: 11 registros (E-mail vagas@ 6, Página de carreiras 5)"
   },
   {
-   "t": 468,
+   "t": 333,
    "etapa": "extrair",
    "ciclo": 2,
    "nivel": "INFO",
    "msg": "Extração: 10 currículos lidos (0 por OCR) · perfil cego: 15 dado(s) pessoal(is) fora da nota (idade, gênero, estado civil, endereço, foto)"
   },
   {
-   "t": 543,
+   "t": 422,
    "etapa": "deduplicar",
    "ciclo": 2,
    "nivel": "INFO",
    "msg": "Deduplicação: 8 candidatos novos, 0 mesclados (mesma pessoa por outro canal), 3 reentregas ignoradas · 1 e-mail(s) sem currículo: pedido enviado"
   },
   {
-   "t": 592,
+   "t": 447,
    "etapa": "triar",
    "ciclo": 2,
    "nivel": "INFO",
    "msg": "Triagem: A 2 · B 3 · C 2 (nota 0-100 com evidência por requisito e citação da vaga) · C vai para revisão humana, ninguém é reprovado pela IA"
   },
   {
-   "t": 593,
+   "t": 448,
    "etapa": "fechar",
    "ciclo": 2,
    "nivel": "INFO",
    "msg": "Alerta (simulado): 2 candidatura(s) prioridade para o RH decidir: Jefferson Vieira · Analista de e-commerce pleno (91), Thiago Freitas Dias · Operador(a) de caixa (100)"
   },
   {
-   "t": 594,
+   "t": 449,
    "etapa": "fechar",
    "ciclo": 2,
    "nivel": "INFO",
-   "msg": "Ciclo 2 fechado · 7 candidaturas novas, 2 prioridade(s), 148.9 ms"
+   "msg": "Ciclo 2 fechado · 7 candidaturas novas, 2 prioridade(s), 126.2 ms"
   },
   {
-   "t": 641,
+   "t": 481,
    "etapa": "início",
    "ciclo": 2,
    "nivel": "INFO",
    "msg": "RH (simulado) trabalhou a fila de 01/12: 7 para entrevista, 6 para o banco de talentos, 0 não seguir (com motivo)"
   },
   {
-   "t": 642,
+   "t": 482,
    "etapa": "início",
    "ciclo": 3,
    "nivel": "INFO",
    "msg": "Ciclo 3/28 aberto · janela 01/12 · 12h–18h"
   },
   {
-   "t": 648,
+   "t": 485,
    "etapa": "captar",
    "ciclo": 3,
    "nivel": "INFO",
    "msg": "Captação: 7 registros (E-mail vagas@ 2, Página de carreiras 4, Drive das lojas 1)"
   },
   {
-   "t": 653,
+   "t": 492,
    "etapa": "extrair",
    "ciclo": 3,
    "nivel": "INFO",
    "msg": "Extração: 7 currículos lidos (1 por OCR, 1 com leitura a conferir) · perfil cego: 18 dado(s) pessoal(is) fora da nota (idade, gênero, estado civil, endereço, foto)"
   },
   {
-   "t": 692,
+   "t": 521,
    "etapa": "deduplicar",
    "ciclo": 3,
    "nivel": "INFO",
    "msg": "Deduplicação: 5 candidatos novos, 0 mesclados (mesma pessoa por outro canal), 2 reentregas ignoradas"
   },
   {
-   "t": 712,
+   "t": 540,
    "etapa": "triar",
    "ciclo": 3,
    "nivel": "INFO",
    "msg": "Triagem: A 2 · B 2 · C 1 (nota 0-100 com evidência por requisito e citação da vaga) · C vai para revisão humana, ninguém é reprovado pela IA"
   },
   {
-   "t": 792,
+   "t": 601,
    "etapa": "agendar",
    "ciclo": 3,
    "nivel": "INFO",
    "msg": "Agenda: 7 convite(s) com 3 horários livres (recrutadora + gestor, ≥ 24 h, preferência do candidato) · 0 entrevista(s) marcada(s)"
   },
   {
-   "t": 793,
+   "t": 602,
    "etapa": "fechar",
    "ciclo": 3,
    "nivel": "INFO",
    "msg": "Alerta (simulado): 1 candidatura(s) prioridade para o RH decidir: Ana Costa Costa · Operador(a) de caixa (100)"
   },
   {
-   "t": 794,
+   "t": 603,
    "etapa": "fechar",
    "ciclo": 3,
    "nivel": "INFO",
-   "msg": "Ciclo 3 fechado · 5 candidaturas novas, 1 prioridade(s), 150.5 ms"
+   "msg": "Ciclo 3 fechado · 5 candidaturas novas, 1 prioridade(s), 119.6 ms"
   },
   {
-   "t": 794,
+   "t": 603,
    "etapa": "início",
    "ciclo": 4,
    "nivel": "INFO",
    "msg": "Ciclo 4/28 aberto · janela 01/12 · 18h–24h"
   },
   {
-   "t": 800,
+   "t": 607,
    "etapa": "captar",
    "ciclo": 4,
    "nivel": "INFO",
    "msg": "Captação: 11 registros (E-mail vagas@ 4, Página de carreiras 7)"
   },
   {
-   "t": 807,
+   "t": 615,
    "etapa": "extrair",
    "ciclo": 4,
    "nivel": "INFO",
    "msg": "Extração: 11 currículos lidos (0 por OCR) · perfil cego: 19 dado(s) pessoal(is) fora da nota (idade, gênero, estado civil, endereço, foto)"
   },
   {
-   "t": 887,
+   "t": 673,
    "etapa": "deduplicar",
    "ciclo": 4,
    "nivel": "INFO",
    "msg": "Deduplicação: 9 candidatos novos, 1 mesclados (mesma pessoa por outro canal), 1 reentregas ignoradas, 1 currículo(s) atualizado(s)"
   },
   {
-   "t": 925,
+   "t": 705,
    "etapa": "triar",
    "ciclo": 4,
    "nivel": "INFO",
    "msg": "Triagem: A 4 · B 4 · C 2 (nota 0-100 com evidência por requisito e citação da vaga) · C vai para revisão humana, ninguém é reprovado pela IA"
   },
   {
-   "t": 929,
+   "t": 709,
    "etapa": "agendar",
    "ciclo": 4,
    "nivel": "INFO",
    "msg": "Agenda: André Lima Gomes escolheu 04/12 09:30 (Operador(a) de caixa) · convite enviado"
   },
   {
-   "t": 934,
+   "t": 712,
    "etapa": "agendar",
    "ciclo": 4,
    "nivel": "INFO",
    "msg": "Agenda: Wesley Vieira escolheu 04/12 11:00 (Operador(a) de caixa) · convite enviado"
   },
   {
-   "t": 955,
+   "t": 715,
    "etapa": "agendar",
    "ciclo": 4,
    "nivel": "INFO",
    "msg": "Agenda: Jéssica Pereira escolheu 04/12 10:00 (Operador(a) de caixa) · convite enviado"
   },
   {
-   "t": 959,
+   "t": 717,
    "etapa": "agendar",
    "ciclo": 4,
    "nivel": "INFO",
    "msg": "Agenda: Nelson Rocha escolheu 07/12 13:30 (Operador(a) de caixa) · convite enviado"
   },
   {
-   "t": 964,
+   "t": 722,
    "etapa": "agendar",
    "ciclo": 4,
    "nivel": "INFO",
    "msg": "Agenda: Daniela Mendes escolheu 07/12 13:00 (Operador(a) de caixa) · convite enviado"
   },
   {
-   "t": 968,
+   "t": 725,
    "etapa": "agendar",
    "ciclo": 4,
    "nivel": "INFO",
    "msg": "Agenda: Marcelo Kowalski Lima escolheu 03/12 09:00 (Operador(a) de caixa) · convite enviado"
   },
   {
-   "t": 972,
+   "t": 728,
    "etapa": "agendar",
    "ciclo": 4,
    "nivel": "INFO",
    "msg": "Agenda: Jefferson Vieira escolheu 07/12 09:00 (Analista de e-commerce pleno) · convite enviado"
   },
   {
-   "t": 972,
+   "t": 728,
    "etapa": "agendar",
    "ciclo": 4,
    "nivel": "INFO",
    "msg": "Agenda: 0 convite(s) com 3 horários livres (recrutadora + gestor, ≥ 24 h, preferência do candidato) · 7 entrevista(s) marcada(s)"
   },
   {
-   "t": 973,
+   "t": 728,
    "etapa": "fechar",
    "ciclo": 4,
    "nivel": "INFO",
    "msg": "Alerta (simulado): 4 candidatura(s) prioridade para o RH decidir: Thiago Santos Tanaka · Auxiliar de estoque (CD) (90), Sabrina Freitas · Operador(a) de caixa (100), Cláudia Araújo Rocha · Auxiliar de estoque (CD) (90), André Batista · Operador(a) de caixa (100)"
   },
   {
-   "t": 974,
+   "t": 729,
    "etapa": "fechar",
    "ciclo": 4,
    "nivel": "INFO",
-   "msg": "Ciclo 4 fechado · 9 candidaturas novas, 4 prioridade(s), 177.7 ms"
+   "msg": "Ciclo 4 fechado · 9 candidaturas novas, 4 prioridade(s), 124.8 ms"
   },
   {
-   "t": 975,
+   "t": 730,
    "etapa": "início",
    "ciclo": 5,
    "nivel": "INFO",
    "msg": "Ciclo 5/28 aberto · janela 02/12 · 00h–06h"
   },
   {
-   "t": 980,
+   "t": 733,
    "etapa": "captar",
    "ciclo": 5,
    "nivel": "INFO",
    "msg": "Captação: 3 registros (E-mail vagas@ 3)"
   },
   {
-   "t": 982,
+   "t": 735,
    "etapa": "extrair",
    "ciclo": 5,
    "nivel": "INFO",
    "msg": "Extração: 3 currículos lidos (0 por OCR) · perfil cego: 5 dado(s) pessoal(is) fora da nota (idade, gênero, estado civil, endereço, foto)"
   },
   {
-   "t": 990,
+   "t": 743,
    "etapa": "deduplicar",
    "ciclo": 5,
    "nivel": "INFO",
    "msg": "Deduplicação: 1 candidatos novos, 0 mesclados (mesma pessoa por outro canal), 2 reentregas ignoradas"
   },
   {
-   "t": 994,
+   "t": 747,
    "etapa": "triar",
    "ciclo": 5,
    "nivel": "INFO",
    "msg": "Triagem: A 1 · B 0 · C 0 (nota 0-100 com evidência por requisito e citação da vaga)"
   },
   {
-   "t": 995,
+   "t": 748,
    "etapa": "fechar",
    "ciclo": 5,
    "nivel": "INFO",
    "msg": "Alerta (simulado): 1 candidatura(s) prioridade para o RH decidir: Eduardo Souza · Analista de e-commerce pleno (91)"
   },
   {
-   "t": 996,
+   "t": 750,
    "etapa": "fechar",
    "ciclo": 5,
    "nivel": "INFO",
-   "msg": "Ciclo 5 fechado · 1 candidaturas novas, 1 prioridade(s), 19.6 ms"
+   "msg": "Ciclo 5 fechado · 1 candidaturas novas, 1 prioridade(s), 17.6 ms"
   },
   {
-   "t": 996,
+   "t": 750,
    "etapa": "início",
    "ciclo": 6,
    "nivel": "INFO",
    "msg": "Ciclo 6/28 aberto · janela 02/12 · 06h–12h"
   },
   {
-   "t": 1002,
+   "t": 755,
    "etapa": "captar",
    "ciclo": 6,
    "nivel": "INFO",
    "msg": "Captação: 8 registros (E-mail vagas@ 5, Página de carreiras 2, Drive das lojas 1)"
   },
   {
-   "t": 1007,
+   "t": 761,
    "etapa": "extrair",
    "ciclo": 6,
    "nivel": "INFO",
    "msg": "Extração: 8 currículos lidos (1 por OCR, 1 com leitura a conferir) · perfil cego: 14 dado(s) pessoal(is) fora da nota (idade, gênero, estado civil, endereço, foto)"
   },
   {
-   "t": 1053,
+   "t": 803,
    "etapa": "deduplicar",
    "ciclo": 6,
    "nivel": "INFO",
    "msg": "Deduplicação: 3 candidatos novos, 4 mesclados (mesma pessoa por outro canal), 1 reentregas ignoradas"
   },
   {
-   "t": 1057,
+   "t": 806,
    "etapa": "lgpd",
    "ciclo": 6,
    "nivel": "INFO",
    "msg": "LGPD: 0 pedido(s) de exclusão, 0 cadastro(s) vencido(s) anonimizado(s), 1 currículo(s) aguardando consentimento"
   },
   {
-   "t": 1071,
+   "t": 814,
    "etapa": "triar",
    "ciclo": 6,
    "nivel": "INFO",
    "msg": "Triagem: A 0 · B 1 · C 2 (nota 0-100 com evidência por requisito e citação da vaga) · C vai para revisão humana, ninguém é reprovado pela IA"
   },
   {
-   "t": 1073,
+   "t": 815,
    "etapa": "fechar",
    "ciclo": 6,
    "nivel": "INFO",
-   "msg": "Ciclo 6 fechado · 4 candidaturas novas, 0 prioridade(s), 74.8 ms"
+   "msg": "Ciclo 6 fechado · 4 candidaturas novas, 0 prioridade(s), 64.5 ms"
   },
   {
-   "t": 1157,
+   "t": 870,
    "etapa": "início",
    "ciclo": 6,
    "nivel": "INFO",
    "msg": "RH (simulado) trabalhou a fila de 02/12: 12 para entrevista, 7 para o banco de talentos, 1 não seguir (com motivo), 1 leitura(s) de OCR conferida(s)"
   },
   {
-   "t": 1158,
+   "t": 870,
    "etapa": "início",
    "ciclo": 7,
    "nivel": "INFO",
    "msg": "Ciclo 7/28 aberto · janela 02/12 · 12h–18h"
   },
   {
-   "t": 1162,
+   "t": 875,
    "etapa": "captar",
    "ciclo": 7,
    "nivel": "INFO",
    "msg": "Captação: 8 registros (E-mail vagas@ 6, Página de carreiras 2)"
   },
   {
-   "t": 1168,
+   "t": 880,
    "etapa": "extrair",
    "ciclo": 7,
    "nivel": "INFO",
    "msg": "Extração: 8 currículos lidos (0 por OCR) · perfil cego: 24 dado(s) pessoal(is) fora da nota (idade, gênero, estado civil, endereço, foto)"
   },
   {
-   "t": 1214,
+   "t": 922,
    "etapa": "deduplicar",
    "ciclo": 7,
    "nivel": "INFO",
    "msg": "Deduplicação: 6 candidatos novos, 1 mesclados (mesma pessoa por outro canal), 1 reentregas ignoradas, 1 currículo(s) atualizado(s)"
   },
   {
-   "t": 1240,
+   "t": 947,
    "etapa": "triar",
    "ciclo": 7,
    "nivel": "INFO",
    "msg": "Triagem: A 3 · B 1 · C 3 (nota 0-100 com evidência por requisito e citação da vaga) · 1 vaga(s) sugerida(s) para currículo sem vaga · C vai para revisão humana, ninguém é reprovado pela IA"
   },
   {
-   "t": 1363,
+   "t": 1057,
    "etapa": "agendar",
    "ciclo": 7,
    "nivel": "INFO",
    "msg": "Agenda: 12 convite(s) com 3 horários livres (recrutadora + gestor, ≥ 24 h, preferência do candidato) · 0 entrevista(s) marcada(s)"
   },
   {
-   "t": 1363,
+   "t": 1058,
    "etapa": "fechar",
    "ciclo": 7,
    "nivel": "INFO",
    "msg": "Alerta (simulado): 3 candidatura(s) prioridade para o RH decidir: Gustavo Mendes · Auxiliar de estoque (CD) (78), Gabriela Batista · Analista de e-commerce pleno (90), Eduardo Araújo Souza · Auxiliar de estoque (CD) (90)"
   },
   {
-   "t": 1364,
+   "t": 1059,
    "etapa": "fechar",
    "ciclo": 7,
    "nivel": "INFO",
-   "msg": "Ciclo 7 fechado · 6 candidaturas novas, 3 prioridade(s), 205.0 ms"
+   "msg": "Ciclo 7 fechado · 6 candidaturas novas, 3 prioridade(s), 186.9 ms"
   },
   {
-   "t": 1365,
+   "t": 1060,
    "etapa": "início",
    "ciclo": 8,
    "nivel": "INFO",
    "msg": "Ciclo 8/28 aberto · janela 02/12 · 18h–24h"
   },
   {
-   "t": 1369,
+   "t": 1064,
    "etapa": "captar",
    "ciclo": 8,
    "nivel": "INFO",
    "msg": "Captação: 12 registros (E-mail vagas@ 8, Página de carreiras 3, Drive das lojas 1)"
   },
   {
-   "t": 1377,
+   "t": 1073,
    "etapa": "extrair",
    "ciclo": 8,
    "nivel": "INFO",
    "msg": "Extração: 12 currículos lidos (1 por OCR, 1 com leitura a conferir) · perfil cego: 24 dado(s) pessoal(is) fora da nota (idade, gênero, estado civil, endereço, foto)"
   },
   {
-   "t": 1432,
+   "t": 1120,
    "etapa": "deduplicar",
    "ciclo": 8,
    "nivel": "INFO",
    "msg": "Deduplicação: 6 candidatos novos, 2 mesclados (mesma pessoa por outro canal), 4 reentregas ignoradas"
   },
   {
-   "t": 1461,
+   "t": 1149,
    "etapa": "triar",
    "ciclo": 8,
    "nivel": "INFO",
    "msg": "Triagem: A 3 · B 2 · C 2 (nota 0-100 com evidência por requisito e citação da vaga) · 1 vaga(s) sugerida(s) para currículo sem vaga · C vai para revisão humana, ninguém é reprovado pela IA"
   },
   {
-   "t": 1465,
+   "t": 1152,
    "etapa": "agendar",
    "ciclo": 8,
    "nivel": "INFO",
    "msg": "Agenda: Cláudia Araújo Rocha escolheu 08/12 10:30 (Auxiliar de estoque (CD)) · convite enviado"
   },
   {
-   "t": 1470,
+   "t": 1156,
    "etapa": "agendar",
    "ciclo": 8,
    "nivel": "INFO",
    "msg": "Agenda: Henrique Rodrigues Monteiro escolheu 07/12 17:30 (Líder de loja (supervisor de turno)) · convite enviado"
   },
   {
-   "t": 1475,
+   "t": 1163,
    "etapa": "agendar",
    "ciclo": 8,
    "nivel": "INFO",
    "msg": "Agenda: Thiago Santos Tanaka escolheu 07/12 14:30 (Auxiliar de estoque (CD)) · convite enviado"
   },
   {
-   "t": 1479,
+   "t": 1171,
    "etapa": "agendar",
    "ciclo": 8,
    "nivel": "INFO",
    "msg": "Agenda: Ana Costa Costa escolheu 10/12 09:00 (Operador(a) de caixa) · convite enviado"
   },
   {
-   "t": 1483,
+   "t": 1175,
    "etapa": "agendar",
    "ciclo": 8,
    "nivel": "INFO",
    "msg": "Agenda: André Batista escolheu 04/12 10:30 (Operador(a) de caixa) · convite enviado"
   },
   {
-   "t": 1488,
+   "t": 1179,
    "etapa": "agendar",
    "ciclo": 8,
    "nivel": "INFO",
    "msg": "Agenda: Luana Pereira escolheu 04/12 16:00 (Líder de loja (supervisor de turno)) · convite enviado"
   },
   {
-   "t": 1492,
+   "t": 1182,
    "etapa": "agendar",
    "ciclo": 8,
    "nivel": "INFO",
    "msg": "Agenda: Sabrina Freitas escolheu 04/12 09:00 (Operador(a) de caixa) · convite enviado"
   },
   {
-   "t": 1497,
+   "t": 1185,
    "etapa": "agendar",
    "ciclo": 8,
    "nivel": "INFO",
    "msg": "Agenda: Sabrina Ferreira escolheu 10/12 09:30 (Operador(a) de caixa) · convite enviado"
   },
   {
-   "t": 1507,
+   "t": 1189,
    "etapa": "agendar",
    "ciclo": 8,
    "nivel": "INFO",
    "msg": "Agenda: Patrícia Costa Kowalski escolheu 08/12 09:30 (Líder de loja (supervisor de turno)) · convite enviado"
   },
   {
-   "t": 1512,
+   "t": 1193,
    "etapa": "agendar",
    "ciclo": 8,
    "nivel": "INFO",
    "msg": "Agenda: Fernanda Ferreira Costa escolheu 04/12 15:00 (Líder de loja (supervisor de turno)) · convite enviado"
   },
   {
-   "t": 1512,
+   "t": 1193,
    "etapa": "agendar",
    "ciclo": 8,
    "nivel": "INFO",
    "msg": "Agenda: 0 convite(s) com 3 horários livres (recrutadora + gestor, ≥ 24 h, preferência do candidato) · 10 entrevista(s) marcada(s)"
   },
   {
-   "t": 1513,
+   "t": 1193,
    "etapa": "fechar",
    "ciclo": 8,
    "nivel": "INFO",
    "msg": "Alerta (simulado): 3 candidatura(s) prioridade para o RH decidir: Rosana Pinto Oliveira · Analista de e-commerce pleno (100), Lucas Martins · Auxiliar de estoque (CD) (78), Sam Pereira Rodrigues · Auxiliar de estoque (CD) (90)"
   },
   {
-   "t": 1515,
+   "t": 1195,
    "etapa": "fechar",
    "ciclo": 8,
    "nivel": "INFO",
-   "msg": "Ciclo 8 fechado · 7 candidaturas novas, 3 prioridade(s), 147.4 ms"
+   "msg": "Ciclo 8 fechado · 7 candidaturas novas, 3 prioridade(s), 132.8 ms"
   },
   {
-   "t": 1515,
+   "t": 1195,
    "etapa": "início",
    "ciclo": 9,
    "nivel": "INFO",
    "msg": "Ciclo 9/28 aberto · janela 03/12 · 00h–06h"
   },
   {
-   "t": 1520,
+   "t": 1199,
    "etapa": "captar",
    "ciclo": 9,
    "nivel": "INFO",
    "msg": "Captação: 2 registros (Drive das lojas 2)"
   },
   {
-   "t": 1522,
+   "t": 1201,
    "etapa": "extrair",
    "ciclo": 9,
    "nivel": "INFO",
    "msg": "Extração: 2 currículos lidos (2 por OCR, 2 com leitura a conferir) · perfil cego: 6 dado(s) pessoal(is) fora da nota (idade, gênero, estado civil, endereço, foto)"
   },
   {
-   "t": 1547,
+   "t": 1209,
    "etapa": "deduplicar",
    "ciclo": 9,
    "nivel": "INFO",
    "msg": "Deduplicação: 1 candidatos novos, 0 mesclados (mesma pessoa por outro canal), 1 reentregas ignoradas"
   },
   {
-   "t": 1552,
+   "t": 1212,
    "etapa": "triar",
    "ciclo": 9,
    "nivel": "INFO",
    "msg": "Triagem: A 0 · B 0 · C 1 (nota 0-100 com evidência por requisito e citação da vaga) · C vai para revisão humana, ninguém é reprovado pela IA"
   },
   {
-   "t": 1553,
+   "t": 1213,
    "etapa": "fechar",
    "ciclo": 9,
    "nivel": "INFO",
-   "msg": "Ciclo 9 fechado · 1 candidaturas novas, 0 prioridade(s), 36.7 ms"
+   "msg": "Ciclo 9 fechado · 1 candidaturas novas, 0 prioridade(s), 16.6 ms"
   },
   {
-   "t": 1554,
+   "t": 1213,
    "etapa": "início",
    "ciclo": 10,
    "nivel": "INFO",
    "msg": "Ciclo 10/28 aberto · janela 03/12 · 06h–12h"
   },
   {
-   "t": 1554,
+   "t": 1213,
    "etapa": "captar",
    "ciclo": 10,
    "nivel": "WARNING",
    "msg": "E-mail vagas@: tentativa 1/3 falhou (IMAP: tempo esgotado na caixa vagas@)"
   },
   {
-   "t": 1555,
+   "t": 1214,
    "etapa": "captar",
    "ciclo": 10,
    "nivel": "WARNING",
    "msg": "E-mail vagas@: recuperada na tentativa 2 (retry com backoff)"
   },
   {
-   "t": 1559,
+   "t": 1217,
    "etapa": "captar",
    "ciclo": 10,
    "nivel": "INFO",
    "msg": "Captação: 8 registros (E-mail vagas@ 1, Página de carreiras 5, Drive das lojas 2)"
   },
   {
-   "t": 1564,
+   "t": 1223,
    "etapa": "extrair",
    "ciclo": 10,
    "nivel": "INFO",
    "msg": "Extração: 8 currículos lidos (2 por OCR) · perfil cego: 18 dado(s) pessoal(is) fora da nota (idade, gênero, estado civil, endereço, foto)"
   },
   {
-   "t": 1623,
+   "t": 1264,
    "etapa": "deduplicar",
    "ciclo": 10,
    "nivel": "INFO",
    "msg": "Deduplicação: 8 candidatos novos, 0 mesclados (mesma pessoa por outro canal), 0 reentregas ignoradas"
   },
   {
-   "t": 1627,
+   "t": 1268,
    "etapa": "lgpd",
    "ciclo": 10,
    "nivel": "INFO",
    "msg": "LGPD: 0 pedido(s) de exclusão, 0 cadastro(s) vencido(s) anonimizado(s), 1 currículo(s) aguardando consentimento"
   },
   {
-   "t": 1654,
+   "t": 1315,
    "etapa": "triar",
    "ciclo": 10,
    "nivel": "INFO",
    "msg": "Triagem: A 2 · B 3 · C 2 (nota 0-100 com evidência por requisito e citação da vaga) · C vai para revisão humana, ninguém é reprovado pela IA"
   },
   {
-   "t": 1654,
+   "t": 1316,
    "etapa": "fechar",
    "ciclo": 10,
    "nivel": "INFO",
    "msg": "Alerta (simulado): 2 candidatura(s) prioridade para o RH decidir: Marta Ramos Rodrigues · Líder de loja (supervisor de turno) (83), Sabrina Mendes Kowalski · Operador(a) de caixa (100)"
   },
   {
-   "t": 1656,
+   "t": 1317,
    "etapa": "fechar",
    "ciclo": 10,
    "nivel": "INFO",
-   "msg": "Ciclo 10 fechado · 8 candidaturas novas, 2 prioridade(s), 100.0 ms"
+   "msg": "Ciclo 10 fechado · 8 candidaturas novas, 2 prioridade(s), 102.1 ms"
   },
   {
-   "t": 1741,
+   "t": 1359,
    "etapa": "início",
    "ciclo": 10,
    "nivel": "INFO",
    "msg": "RH (simulado) trabalhou a fila de 03/12: 7 para entrevista, 5 para o banco de talentos, 3 não seguir (com motivo), 2 leitura(s) de OCR conferida(s)"
   },
   {
-   "t": 1741,
+   "t": 1359,
    "etapa": "início",
    "ciclo": 11,
    "nivel": "INFO",
    "msg": "Ciclo 11/28 aberto · janela 03/12 · 12h–18h"
   },
   {
-   "t": 1747,
+   "t": 1363,
    "etapa": "captar",
    "ciclo": 11,
    "nivel": "INFO",
    "msg": "Captação: 11 registros (E-mail vagas@ 4, Página de carreiras 5, Drive das lojas 2)"
   },
   {
-   "t": 1753,
+   "t": 1370,
    "etapa": "extrair",
    "ciclo": 11,
    "nivel": "INFO",
    "msg": "Extração: 10 currículos lidos (2 por OCR) · perfil cego: 20 dado(s) pessoal(is) fora da nota (idade, gênero, estado civil, endereço, foto)"
   },
   {
-   "t": 1873,
+   "t": 1419,
    "etapa": "deduplicar",
    "ciclo": 11,
    "nivel": "INFO",
    "msg": "Deduplicação: 6 candidatos novos, 3 mesclados (mesma pessoa por outro canal), 1 reentregas ignoradas, 1 currículo(s) atualizado(s)"
   },
   {
-   "t": 1880,
+   "t": 1423,
    "etapa": "lgpd",
    "ciclo": 11,
    "nivel": "WARNING",
    "msg": "LGPD: pedido de exclusão atendido · 1 candidatura(s) encerrada(s), entrevistas canceladas, dados anonimizados (tit-d07d81e3080a)"
   },
   {
-   "t": 1880,
+   "t": 1424,
    "etapa": "lgpd",
    "ciclo": 11,
    "nivel": "WARNING",
    "msg": "LGPD: 1 pedido(s) de exclusão, 0 cadastro(s) vencido(s) anonimizado(s), 0 currículo(s) aguardando consentimento"
   },
   {
-   "t": 1926,
+   "t": 1447,
    "etapa": "triar",
    "ciclo": 11,
    "nivel": "INFO",
    "msg": "Triagem: A 3 · B 2 · C 3 (nota 0-100 com evidência por requisito e citação da vaga) · 1 vaga(s) sugerida(s) para currículo sem vaga · C vai para revisão humana, ninguém é reprovado pela IA"
   },
   {
-   "t": 2004,
+   "t": 1523,
    "etapa": "agendar",
    "ciclo": 11,
    "nivel": "INFO",
    "msg": "Agenda: 7 convite(s) com 3 horários livres (recrutadora + gestor, ≥ 24 h, preferência do candidato) · 0 entrevista(s) marcada(s)"
   },
   {
-   "t": 2005,
+   "t": 1524,
    "etapa": "fechar",
    "ciclo": 11,
    "nivel": "INFO",
    "msg": "Alerta (simulado): 3 candidatura(s) prioridade para o RH decidir: Caio Tanaka Pereira · Operador(a) de caixa (100), Daniela Castro Rodrigues · Líder de loja (supervisor de turno) (100), Wesley Vieira Ribeiro · Auxiliar de estoque (CD) (78)"
   },
   {
-   "t": 2006,
+   "t": 1525,
    "etapa": "fechar",
    "ciclo": 11,
    "nivel": "INFO",
-   "msg": "Ciclo 11 fechado · 7 candidaturas novas, 3 prioridade(s), 263.1 ms"
+   "msg": "Ciclo 11 fechado · 7 candidaturas novas, 3 prioridade(s), 163.8 ms"
   },
   {
-   "t": 2007,
+   "t": 1525,
    "etapa": "início",
    "ciclo": 12,
    "nivel": "INFO",
    "msg": "Ciclo 12/28 aberto · janela 03/12 · 18h–24h"
   },
   {
-   "t": 2012,
+   "t": 1529,
    "etapa": "captar",
    "ciclo": 12,
    "nivel": "INFO",
    "msg": "Captação: 6 registros (E-mail vagas@ 4, Página de carreiras 2)"
   },
   {
-   "t": 2015,
+   "t": 1532,
    "etapa": "extrair",
    "ciclo": 12,
    "nivel": "INFO",
    "msg": "Extração: 5 currículos lidos (0 por OCR) · perfil cego: 2 dado(s) pessoal(is) fora da nota (idade, gênero, estado civil, endereço, foto)"
   },
   {
-   "t": 2065,
+   "t": 1556,
    "etapa": "deduplicar",
    "ciclo": 12,
    "nivel": "INFO",
    "msg": "Deduplicação: 4 candidatos novos, 1 mesclados (mesma pessoa por outro canal), 1 reentregas ignoradas, 1 currículo(s) atualizado(s) · 1 e-mail(s) sem currículo: pedido enviado"
   },
   {
-   "t": 2079,
+   "t": 1566,
    "etapa": "triar",
    "ciclo": 12,
    "nivel": "INFO",
    "msg": "Triagem: A 1 · B 0 · C 3 (nota 0-100 com evidência por requisito e citação da vaga) · C vai para revisão humana, ninguém é reprovado pela IA"
   },
   {
-   "t": 2084,
+   "t": 1570,
    "etapa": "agendar",
    "ciclo": 12,
    "nivel": "INFO",
    "msg": "Agenda: Rosana Pinto Oliveira escolheu 07/12 09:30 (Analista de e-commerce pleno) · convite enviado"
   },
   {
-   "t": 2089,
+   "t": 1573,
    "etapa": "agendar",
    "ciclo": 12,
    "nivel": "INFO",
    "msg": "Agenda: Gustavo Mendes escolheu 08/12 16:00 (Auxiliar de estoque (CD)) · convite enviado"
   },
   {
-   "t": 2093,
+   "t": 1576,
    "etapa": "agendar",
    "ciclo": 12,
    "nivel": "INFO",
    "msg": "Agenda: Gabriela Batista escolheu 09/12 09:30 (Analista de e-commerce pleno) · convite enviado"
   },
   {
-   "t": 2097,
+   "t": 1579,
    "etapa": "agendar",
    "ciclo": 12,
    "nivel": "INFO",
    "msg": "Agenda: Aline Ramos Machado escolheu 08/12 14:00 (Operador(a) de caixa) · convite enviado"
   },
   {
-   "t": 2117,
+   "t": 1582,
    "etapa": "agendar",
    "ciclo": 12,
    "nivel": "INFO",
    "msg": "Agenda: Eduardo Araújo Souza escolheu 07/12 11:00 (Auxiliar de estoque (CD)) · convite enviado"
   },
   {
-   "t": 2121,
+   "t": 1585,
    "etapa": "agendar",
    "ciclo": 12,
    "nivel": "INFO",
    "msg": "Agenda: Carlos Pereira escolheu 10/12 10:00 (Auxiliar de estoque (CD)) · convite enviado"
   },
   {
-   "t": 2125,
+   "t": 1588,
    "etapa": "agendar",
    "ciclo": 12,
    "nivel": "INFO",
    "msg": "Agenda: Sam Pereira Rodrigues escolheu 07/12 10:00 (Auxiliar de estoque (CD)) · convite enviado"
   },
   {
-   "t": 2125,
+   "t": 1589,
    "etapa": "agendar",
    "ciclo": 12,
    "nivel": "INFO",
    "msg": "Agenda: 0 convite(s) com 3 horários livres (recrutadora + gestor, ≥ 24 h, preferência do candidato) · 7 entrevista(s) marcada(s)"
   },
   {
-   "t": 2125,
+   "t": 1589,
    "etapa": "fechar",
    "ciclo": 12,
    "nivel": "INFO",
    "msg": "Alerta (simulado): 1 candidatura(s) prioridade para o RH decidir: Paulo Machado · Analista de e-commerce pleno (81)"
   },
   {
-   "t": 2127,
+   "t": 1590,
    "etapa": "fechar",
    "ciclo": 12,
    "nivel": "INFO",
-   "msg": "Ciclo 12 fechado · 3 candidaturas novas, 1 prioridade(s), 118.1 ms"
+   "msg": "Ciclo 12 fechado · 3 candidaturas novas, 1 prioridade(s), 63.4 ms"
   },
   {
-   "t": 2127,
+   "t": 1590,
    "etapa": "início",
    "ciclo": 13,
    "nivel": "INFO",
    "msg": "Ciclo 13/28 aberto · janela 04/12 · 00h–06h"
   },
   {
-   "t": 2133,
+   "t": 1594,
    "etapa": "captar",
    "ciclo": 13,
    "nivel": "INFO",
    "msg": "Captação: 2 registros (E-mail vagas@ 1, Drive das lojas 1)"
   },
   {
-   "t": 2134,
+   "t": 1595,
    "etapa": "extrair",
    "ciclo": 13,
    "nivel": "INFO",
    "msg": "Extração: 2 currículos lidos (1 por OCR) · perfil cego: 5 dado(s) pessoal(is) fora da nota (idade, gênero, estado civil, endereço, foto)"
   },
   {
-   "t": 2146,
+   "t": 1603,
    "etapa": "deduplicar",
    "ciclo": 13,
    "nivel": "INFO",
    "msg": "Deduplicação: 1 candidatos novos, 1 mesclados (mesma pessoa por outro canal), 0 reentregas ignoradas"
   },
   {
-   "t": 2152,
+   "t": 1608,
    "etapa": "triar",
    "ciclo": 13,
    "nivel": "INFO",
    "msg": "Triagem: A 0 · B 0 · C 1 (nota 0-100 com evidência por requisito e citação da vaga) · 1 vaga(s) sugerida(s) para currículo sem vaga · C vai para revisão humana, ninguém é reprovado pela IA"
   },
   {
-   "t": 2154,
+   "t": 1609,
    "etapa": "fechar",
    "ciclo": 13,
    "nivel": "INFO",
-   "msg": "Ciclo 13 fechado · 1 candidaturas novas, 0 prioridade(s), 24.7 ms"
+   "msg": "Ciclo 13 fechado · 1 candidaturas novas, 0 prioridade(s), 17.8 ms"
   },
   {
-   "t": 2154,
+   "t": 1610,
    "etapa": "início",
    "ciclo": 14,
    "nivel": "INFO",
    "msg": "Ciclo 14/28 aberto · janela 04/12 · 06h–12h"
   },
   {
-   "t": 2159,
+   "t": 1613,
    "etapa": "captar",
    "ciclo": 14,
    "nivel": "INFO",
    "msg": "Captação: 4 registros (E-mail vagas@ 2, Página de carreiras 2)"
   },
   {
-   "t": 2162,
+   "t": 1617,
    "etapa": "extrair",
    "ciclo": 14,
    "nivel": "INFO",
    "msg": "Extração: 4 currículos lidos (0 por OCR) · perfil cego: 8 dado(s) pessoal(is) fora da nota (idade, gênero, estado civil, endereço, foto)"
   },
   {
-   "t": 2195,
+   "t": 1637,
    "etapa": "deduplicar",
    "ciclo": 14,
    "nivel": "INFO",
    "msg": "Deduplicação: 4 candidatos novos, 0 mesclados (mesma pessoa por outro canal), 0 reentregas ignoradas"
   },
   {
-   "t": 2211,
+   "t": 1650,
    "etapa": "triar",
    "ciclo": 14,
    "nivel": "INFO",
    "msg": "Triagem: A 2 · B 1 · C 1 (nota 0-100 com evidência por requisito e citação da vaga) · C vai para revisão humana, ninguém é reprovado pela IA"
   },
   {
-   "t": 2212,
+   "t": 1650,
    "etapa": "fechar",
    "ciclo": 14,
    "nivel": "INFO",
    "msg": "Alerta (simulado): 2 candidatura(s) prioridade para o RH decidir: Diego Tanaka · Auxiliar de estoque (CD) (100), Marta Tanaka · Auxiliar de estoque (CD) (90)"
   },
   {
-   "t": 2213,
+   "t": 1651,
    "etapa": "fechar",
    "ciclo": 14,
    "nivel": "INFO",
-   "msg": "Ciclo 14 fechado · 4 candidaturas novas, 2 prioridade(s), 57.1 ms"
+   "msg": "Ciclo 14 fechado · 4 candidaturas novas, 2 prioridade(s), 40.2 ms"
   },
   {
-   "t": 2281,
+   "t": 1706,
    "etapa": "início",
    "ciclo": 14,
    "nivel": "INFO",
    "msg": "RH (simulado) trabalhou a fila de 04/12: 13 para entrevista, 9 para o banco de talentos, 0 não seguir (com motivo)"
   },
   {
-   "t": 2281,
+   "t": 1706,
    "etapa": "início",
    "ciclo": 15,
    "nivel": "INFO",
    "msg": "Ciclo 15/28 aberto · janela 04/12 · 12h–18h"
   },
   {
-   "t": 2286,
+   "t": 1710,
    "etapa": "captar",
    "ciclo": 15,
    "nivel": "INFO",
    "msg": "Captação: 7 registros (E-mail vagas@ 3, Página de carreiras 2, Drive das lojas 2)"
   },
   {
-   "t": 2290,
+   "t": 1715,
    "etapa": "extrair",
    "ciclo": 15,
    "nivel": "INFO",
    "msg": "Extração: 7 currículos lidos (2 por OCR) · perfil cego: 32 dado(s) pessoal(is) fora da nota (idade, gênero, estado civil, endereço, foto)"
   },
   {
-   "t": 2366,
+   "t": 1749,
    "etapa": "deduplicar",
    "ciclo": 15,
    "nivel": "INFO",
    "msg": "Deduplicação: 7 candidatos novos, 0 mesclados (mesma pessoa por outro canal), 0 reentregas ignoradas"
   },
   {
-   "t": 2408,
+   "t": 1769,
    "etapa": "triar",
    "ciclo": 15,
    "nivel": "INFO",
    "msg": "Triagem: A 1 · B 1 · C 5 (nota 0-100 com evidência por requisito e citação da vaga) · C vai para revisão humana, ninguém é reprovado pela IA"
   },
   {
-   "t": 2594,
+   "t": 1926,
    "etapa": "agendar",
    "ciclo": 15,
    "nivel": "INFO",
    "msg": "Agenda: 13 convite(s) com 3 horários livres (recrutadora + gestor, ≥ 24 h, preferência do candidato) · 0 entrevista(s) marcada(s)"
   },
   {
-   "t": 2594,
+   "t": 1926,
    "etapa": "fechar",
    "ciclo": 15,
    "nivel": "INFO",
    "msg": "Alerta (simulado): 1 candidatura(s) prioridade para o RH decidir: Rafaela Oliveira · Operador(a) de caixa (100)"
   },
   {
-   "t": 2595,
+   "t": 1927,
    "etapa": "fechar",
    "ciclo": 15,
    "nivel": "INFO",
-   "msg": "Ciclo 15 fechado · 7 candidaturas novas, 1 prioridade(s), 312.2 ms"
+   "msg": "Ciclo 15 fechado · 7 candidaturas novas, 1 prioridade(s), 219.4 ms"
   },
   {
-   "t": 2596,
+   "t": 1928,
    "etapa": "início",
    "ciclo": 16,
    "nivel": "INFO",
    "msg": "Ciclo 16/28 aberto · janela 04/12 · 18h–24h"
   },
   {
-   "t": 2601,
+   "t": 1931,
    "etapa": "captar",
    "ciclo": 16,
    "nivel": "INFO",
    "msg": "Captação: 4 registros (E-mail vagas@ 2, Página de carreiras 2)"
   },
   {
-   "t": 2604,
+   "t": 1935,
    "etapa": "extrair",
    "ciclo": 16,
    "nivel": "INFO",
    "msg": "Extração: 4 currículos lidos (1 por OCR) · perfil cego: 14 dado(s) pessoal(is) fora da nota (idade, gênero, estado civil, endereço, foto)"
   },
   {
-   "t": 2633,
+   "t": 1953,
    "etapa": "deduplicar",
    "ciclo": 16,
    "nivel": "INFO",
    "msg": "Deduplicação: 2 candidatos novos, 2 mesclados (mesma pessoa por outro canal), 0 reentregas ignoradas"
   },
   {
-   "t": 2644,
+   "t": 1962,
    "etapa": "triar",
    "ciclo": 16,
    "nivel": "INFO",
    "msg": "Triagem: A 1 · B 0 · C 2 (nota 0-100 com evidência por requisito e citação da vaga) · C vai para revisão humana, ninguém é reprovado pela IA"
   },
   {
-   "t": 2648,
+   "t": 1965,
    "etapa": "agendar",
    "ciclo": 16,
    "nivel": "INFO",
    "msg": "Agenda: Eduardo Almeida escolheu 08/12 14:30 (Operador(a) de caixa) · convite enviado"
   },
   {
-   "t": 2653,
+   "t": 1969,
    "etapa": "agendar",
    "ciclo": 16,
    "nivel": "INFO",
    "msg": "Agenda: Caio Tanaka Pereira escolheu 09/12 09:00 (Operador(a) de caixa) · convite enviado"
   },
   {
-   "t": 2658,
+   "t": 1972,
    "etapa": "agendar",
    "ciclo": 16,
    "nivel": "INFO",
    "msg": "Agenda: Rosana Mendes Rodrigues escolheu 11/12 13:00 (Auxiliar de estoque (CD)) · convite enviado"
   },
   {
-   "t": 2662,
+   "t": 1975,
    "etapa": "agendar",
    "ciclo": 16,
    "nivel": "INFO",
    "msg": "Agenda: Wesley Cardoso Barbosa escolheu 14/12 09:30 (Analista de e-commerce pleno) · convite enviado"
   },
   {
-   "t": 2667,
+   "t": 1979,
    "etapa": "agendar",
    "ciclo": 16,
    "nivel": "INFO",
    "msg": "Agenda: Marta Ramos Rodrigues escolheu 11/12 09:00 (Líder de loja (supervisor de turno)) · convite enviado"
   },
   {
-   "t": 2671,
+   "t": 1982,
    "etapa": "agendar",
    "ciclo": 16,
    "nivel": "INFO",
    "msg": "Agenda: Paulo Machado escolheu 10/12 13:00 (Analista de e-commerce pleno) · convite enviado"
   },
   {
-   "t": 2675,
+   "t": 1986,
    "etapa": "agendar",
    "ciclo": 16,
    "nivel": "INFO",
    "msg": "Agenda: Sabrina Mendes Kowalski escolheu 09/12 11:30 (Operador(a) de caixa) · convite enviado"
   },
   {
-   "t": 2680,
+   "t": 1989,
    "etapa": "agendar",
    "ciclo": 16,
    "nivel": "INFO",
    "msg": "Agenda: Lucas Martins escolheu 10/12 13:30 (Auxiliar de estoque (CD)) · convite enviado"
   },
   {
-   "t": 2684,
+   "t": 1992,
    "etapa": "agendar",
    "ciclo": 16,
    "nivel": "INFO",
    "msg": "Agenda: Gustavo Rocha Almeida escolheu 11/12 09:30 (Auxiliar de estoque (CD)) · convite enviado"
   },
   {
-   "t": 2688,
+   "t": 1996,
    "etapa": "agendar",
    "ciclo": 16,
    "nivel": "INFO",
    "msg": "Agenda: Sam Costa Kowalski escolheu 10/12 16:30 (Analista de e-commerce pleno) · convite enviado"
   },
   {
-   "t": 2714,
+   "t": 1999,
    "etapa": "agendar",
    "ciclo": 16,
    "nivel": "INFO",
    "msg": "Agenda: Wesley Vieira Ribeiro escolheu 09/12 14:00 (Auxiliar de estoque (CD)) · convite enviado"
   },
   {
-   "t": 2719,
+   "t": 2003,
    "etapa": "agendar",
    "ciclo": 16,
    "nivel": "INFO",
    "msg": "Agenda: Diego Tanaka escolheu 08/12 09:00 (Auxiliar de estoque (CD)) · convite enviado"
   },
   {
-   "t": 2719,
+   "t": 2003,
    "etapa": "agendar",
    "ciclo": 16,
    "nivel": "INFO",
    "msg": "Agenda: 0 convite(s) com 3 horários livres (recrutadora + gestor, ≥ 24 h, preferência do candidato) · 12 entrevista(s) marcada(s)"
   },
   {
-   "t": 2719,
+   "t": 2003,
    "etapa": "fechar",
    "ciclo": 16,
    "nivel": "INFO",
    "msg": "Alerta (simulado): 1 candidatura(s) prioridade para o RH decidir: Henrique Rodrigues Santos · Auxiliar de estoque (CD) (100)"
   },
   {
-   "t": 2720,
+   "t": 2004,
    "etapa": "fechar",
    "ciclo": 16,
    "nivel": "INFO",
-   "msg": "Ciclo 16 fechado · 3 candidaturas novas, 1 prioridade(s), 122.9 ms"
+   "msg": "Ciclo 16 fechado · 3 candidaturas novas, 1 prioridade(s), 75.1 ms"
   },
   {
-   "t": 2721,
+   "t": 2005,
    "etapa": "início",
    "ciclo": 17,
    "nivel": "INFO",
    "msg": "Ciclo 17/28 aberto · janela 05/12 · 00h–06h"
   },
   {
-   "t": 2726,
+   "t": 2008,
    "etapa": "captar",
    "ciclo": 17,
    "nivel": "INFO",
    "msg": "Captação: 1 registros (Página de carreiras 1)"
   },
   {
-   "t": 2726,
+   "t": 2009,
    "etapa": "extrair",
    "ciclo": 17,
    "nivel": "INFO",
    "msg": "Extração: 1 currículos lidos (0 por OCR) · perfil cego: 0 dado(s) pessoal(is) fora da nota (idade, gênero, estado civil, endereço, foto)"
   },
   {
-   "t": 2734,
+   "t": 2015,
    "etapa": "deduplicar",
    "ciclo": 17,
    "nivel": "INFO",
    "msg": "Deduplicação: 1 candidatos novos, 0 mesclados (mesma pessoa por outro canal), 0 reentregas ignoradas"
   },
   {
-   "t": 2738,
+   "t": 2018,
    "etapa": "triar",
    "ciclo": 17,
    "nivel": "INFO",
    "msg": "Triagem: A 0 · B 1 · C 0 (nota 0-100 com evidência por requisito e citação da vaga)"
   },
   {
-   "t": 2740,
+   "t": 2019,
    "etapa": "fechar",
    "ciclo": 17,
    "nivel": "INFO",
-   "msg": "Ciclo 17 fechado · 1 candidaturas novas, 0 prioridade(s), 17.3 ms"
+   "msg": "Ciclo 17 fechado · 1 candidaturas novas, 0 prioridade(s), 13.0 ms"
   },
   {
-   "t": 2740,
+   "t": 2019,
    "etapa": "início",
    "ciclo": 18,
    "nivel": "INFO",
    "msg": "Ciclo 18/28 aberto · janela 05/12 · 06h–12h"
   },
   {
-   "t": 2743,
+   "t": 2021,
    "etapa": "captar",
    "ciclo": 18,
    "nivel": "WARNING",
    "msg": "Drive das lojas: tentativa 1/3 falhou (HTTP 503 da API do Drive)"
   },
   {
-   "t": 2743,
+   "t": 2021,
    "etapa": "captar",
    "ciclo": 18,
    "nivel": "WARNING",
    "msg": "Drive das lojas: tentativa 2/3 falhou (HTTP 503 da API do Drive)"
   },
   {
-   "t": 2743,
+   "t": 2021,
    "etapa": "captar",
    "ciclo": 18,
    "nivel": "WARNING",
    "msg": "Drive das lojas: tentativa 3/3 falhou (HTTP 503 da API do Drive)"
   },
   {
-   "t": 2743,
+   "t": 2021,
    "etapa": "captar",
    "ciclo": 18,
    "nivel": "ERROR",
    "msg": "Drive das lojas: 3 tentativas sem sucesso · cursor mantido em 05/12 06h para recuperar no próximo ciclo"
   },
   {
-   "t": 2744,
+   "t": 2022,
    "etapa": "captar",
    "ciclo": 18,
    "nivel": "INFO",
    "msg": "Captação: 4 registros (E-mail vagas@ 1, Página de carreiras 3)"
   },
   {
-   "t": 2748,
+   "t": 2026,
    "etapa": "extrair",
    "ciclo": 18,
    "nivel": "INFO",
    "msg": "Extração: 4 currículos lidos (0 por OCR) · perfil cego: 5 dado(s) pessoal(is) fora da nota (idade, gênero, estado civil, endereço, foto)"
   },
   {
-   "t": 2774,
+   "t": 2044,
    "etapa": "deduplicar",
    "ciclo": 18,
    "nivel": "INFO",
    "msg": "Deduplicação: 3 candidatos novos, 0 mesclados (mesma pessoa por outro canal), 1 reentregas ignoradas"
   },
   {
-   "t": 2785,
+   "t": 2053,
    "etapa": "triar",
    "ciclo": 18,
    "nivel": "INFO",
    "msg": "Triagem: A 2 · B 1 · C 0 (nota 0-100 com evidência por requisito e citação da vaga)"
   },
   {
-   "t": 2786,
+   "t": 2053,
    "etapa": "fechar",
    "ciclo": 18,
    "nivel": "INFO",
    "msg": "Alerta (simulado): 2 candidatura(s) prioridade para o RH decidir: Elaine Machado Moreira · Líder de loja (supervisor de turno) (100), Carla Rocha · Líder de loja (supervisor de turno) (100)"
   },
   {
-   "t": 2786,
+   "t": 2054,
    "etapa": "fechar",
    "ciclo": 18,
    "nivel": "WARNING",
    "msg": "Alerta (simulado): Fonte Drive das lojas falhou 3x (HTTP 503 da API do Drive); cursor mantido, recupera no próximo ciclo"
   },
   {
-   "t": 2787,
+   "t": 2055,
    "etapa": "fechar",
    "ciclo": 18,
    "nivel": "INFO",
-   "msg": "Ciclo 18 fechado · 3 candidaturas novas, 2 prioridade(s), 45.0 ms"
+   "msg": "Ciclo 18 fechado · 3 candidaturas novas, 2 prioridade(s), 33.7 ms"
   },
   {
-   "t": 2788,
+   "t": 2055,
    "etapa": "início",
    "ciclo": 19,
    "nivel": "INFO",
    "msg": "Ciclo 19/28 aberto · janela 05/12 · 12h–18h"
   },
   {
-   "t": 2793,
+   "t": 2059,
    "etapa": "captar",
    "ciclo": 19,
    "nivel": "INFO",
    "msg": "Captação: 8 registros (E-mail vagas@ 2, Página de carreiras 5, Drive das lojas 1)"
   },
   {
-   "t": 2799,
+   "t": 2065,
    "etapa": "extrair",
    "ciclo": 19,
    "nivel": "INFO",
    "msg": "Extração: 8 currículos lidos (1 por OCR, 1 com leitura a conferir) · perfil cego: 18 dado(s) pessoal(is) fora da nota (idade, gênero, estado civil, endereço, foto)"
   },
   {
-   "t": 2860,
+   "t": 2099,
    "etapa": "deduplicar",
    "ciclo": 19,
    "nivel": "INFO",
    "msg": "Deduplicação: 7 candidatos novos, 0 mesclados (mesma pessoa por outro canal), 1 reentregas ignoradas"
   },
   {
-   "t": 2888,
+   "t": 2122,
    "etapa": "triar",
    "ciclo": 19,
    "nivel": "INFO",
    "msg": "Triagem: A 2 · B 3 · C 2 (nota 0-100 com evidência por requisito e citação da vaga) · 1 vaga(s) sugerida(s) para currículo sem vaga · C vai para revisão humana, ninguém é reprovado pela IA"
   },
   {
-   "t": 2889,
+   "t": 2123,
    "etapa": "fechar",
    "ciclo": 19,
    "nivel": "INFO",
    "msg": "Alerta (simulado): 2 candidatura(s) prioridade para o RH decidir: Lucas Monteiro Monteiro · Operador(a) de caixa (100), Fernanda Ramos Santos · Auxiliar de estoque (CD) (78)"
   },
   {
-   "t": 2890,
+   "t": 2124,
    "etapa": "fechar",
    "ciclo": 19,
    "nivel": "INFO",
-   "msg": "Ciclo 19 fechado · 7 candidaturas novas, 2 prioridade(s), 100.2 ms"
+   "msg": "Ciclo 19 fechado · 7 candidaturas novas, 2 prioridade(s), 67.0 ms"
   },
   {
-   "t": 2891,
+   "t": 2124,
    "etapa": "início",
    "ciclo": 20,
    "nivel": "INFO",
    "msg": "Ciclo 20/28 aberto · janela 05/12 · 18h–24h"
   },
   {
-   "t": 2914,
+   "t": 2128,
    "etapa": "captar",
    "ciclo": 20,
    "nivel": "INFO",
    "msg": "Captação: 13 registros (E-mail vagas@ 6, Página de carreiras 5, Drive das lojas 2)"
   },
   {
-   "t": 2922,
+   "t": 2136,
    "etapa": "extrair",
    "ciclo": 20,
    "nivel": "INFO",
    "msg": "Extração: 13 currículos lidos (2 por OCR, 2 com leitura a conferir) · perfil cego: 34 dado(s) pessoal(is) fora da nota (idade, gênero, estado civil, endereço, foto)"
   },
   {
-   "t": 3016,
+   "t": 2198,
    "etapa": "deduplicar",
    "ciclo": 20,
    "nivel": "INFO",
    "msg": "Deduplicação: 10 candidatos novos, 2 mesclados (mesma pessoa por outro canal), 1 reentregas ignoradas"
   },
   {
-   "t": 3020,
+   "t": 2201,
    "etapa": "lgpd",
    "ciclo": 20,
    "nivel": "INFO",
    "msg": "LGPD: 0 pedido(s) de exclusão, 0 cadastro(s) vencido(s) anonimizado(s), 1 currículo(s) aguardando consentimento"
   },
   {
-   "t": 3060,
+   "t": 2228,
    "etapa": "triar",
    "ciclo": 20,
    "nivel": "INFO",
    "msg": "Triagem: A 2 · B 2 · C 5 (nota 0-100 com evidência por requisito e citação da vaga) · 1 vaga(s) sugerida(s) para currículo sem vaga · C vai para revisão humana, ninguém é reprovado pela IA"
   },
   {
-   "t": 3060,
+   "t": 2229,
    "etapa": "fechar",
    "ciclo": 20,
    "nivel": "INFO",
    "msg": "Alerta (simulado): 2 candidatura(s) prioridade para o RH decidir: Eduarda Martins · Operador(a) de caixa (100), Sabrina Nunes Teixeira · Operador(a) de caixa (100)"
   },
   {
-   "t": 3062,
+   "t": 2230,
    "etapa": "fechar",
    "ciclo": 20,
    "nivel": "INFO",
-   "msg": "Ciclo 20 fechado · 10 candidaturas novas, 2 prioridade(s), 169.2 ms"
+   "msg": "Ciclo 20 fechado · 10 candidaturas novas, 2 prioridade(s), 104.2 ms"
   },
   {
-   "t": 3063,
+   "t": 2231,
    "etapa": "início",
    "ciclo": 21,
    "nivel": "INFO",
    "msg": "Ciclo 21/28 aberto · janela 06/12 · 00h–06h"
   },
   {
-   "t": 3068,
+   "t": 2234,
    "etapa": "captar",
    "ciclo": 21,
    "nivel": "INFO",
    "msg": "Captação: 2 registros (E-mail vagas@ 1, Drive das lojas 1)"
   },
   {
-   "t": 3069,
+   "t": 2235,
    "etapa": "extrair",
    "ciclo": 21,
    "nivel": "INFO",
    "msg": "Extração: 2 currículos lidos (1 por OCR, 1 com leitura a conferir) · perfil cego: 10 dado(s) pessoal(is) fora da nota (idade, gênero, estado civil, endereço, foto)"
   },
   {
-   "t": 3077,
+   "t": 2240,
    "etapa": "deduplicar",
    "ciclo": 21,
    "nivel": "INFO",
    "msg": "Deduplicação: 1 candidatos novos, 0 mesclados (mesma pessoa por outro canal), 1 reentregas ignoradas"
   },
   {
-   "t": 3081,
+   "t": 2243,
    "etapa": "triar",
    "ciclo": 21,
    "nivel": "INFO",
    "msg": "Triagem: A 0 · B 0 · C 1 (nota 0-100 com evidência por requisito e citação da vaga) · C vai para revisão humana, ninguém é reprovado pela IA"
   },
   {
-   "t": 3083,
+   "t": 2244,
    "etapa": "fechar",
    "ciclo": 21,
    "nivel": "INFO",
-   "msg": "Ciclo 21 fechado · 1 candidaturas novas, 0 prioridade(s), 18.4 ms"
+   "msg": "Ciclo 21 fechado · 1 candidaturas novas, 0 prioridade(s), 12.4 ms"
   },
   {
-   "t": 3083,
+   "t": 2244,
    "etapa": "início",
    "ciclo": 22,
    "nivel": "INFO",
    "msg": "Ciclo 22/28 aberto · janela 06/12 · 06h–12h"
   },
   {
-   "t": 3089,
+   "t": 2247,
    "etapa": "captar",
    "ciclo": 22,
    "nivel": "INFO",
    "msg": "Captação: 8 registros (E-mail vagas@ 1, Página de carreiras 6, Drive das lojas 1)"
   },
   {
-   "t": 3093,
+   "t": 2252,
    "etapa": "extrair",
    "ciclo": 22,
    "nivel": "INFO",
    "msg": "Extração: 7 currículos lidos (1 por OCR) · perfil cego: 5 dado(s) pessoal(is) fora da nota (idade, gênero, estado civil, endereço, foto)"
   },
   {
-   "t": 3165,
+   "t": 2288,
    "etapa": "deduplicar",
    "ciclo": 22,
    "nivel": "INFO",
    "msg": "Deduplicação: 5 candidatos novos, 2 mesclados (mesma pessoa por outro canal), 0 reentregas ignoradas"
   },
   {
-   "t": 3167,
+   "t": 2289,
    "etapa": "lgpd",
    "ciclo": 22,
    "nivel": "WARNING",
    "msg": "LGPD: pedido de exclusão de quem não está na base · resposta enviada ao titular"
   },
   {
-   "t": 3167,
+   "t": 2290,
    "etapa": "lgpd",
    "ciclo": 22,
    "nivel": "WARNING",
    "msg": "LGPD: 1 pedido(s) de exclusão, 0 cadastro(s) vencido(s) anonimizado(s), 0 currículo(s) aguardando consentimento"
   },
   {
-   "t": 3192,
+   "t": 2314,
    "etapa": "triar",
    "ciclo": 22,
    "nivel": "INFO",
    "msg": "Triagem: A 2 · B 3 · C 2 (nota 0-100 com evidência por requisito e citação da vaga) · C vai para revisão humana, ninguém é reprovado pela IA"
   },
   {
-   "t": 3193,
+   "t": 2315,
    "etapa": "fechar",
    "ciclo": 22,
    "nivel": "INFO",
    "msg": "Alerta (simulado): 2 candidatura(s) prioridade para o RH decidir: Camila Gomes · Analista de e-commerce pleno (91), Gustavo Nunes · Operador(a) de caixa (100)"
   },
   {
-   "t": 3194,
+   "t": 2316,
    "etapa": "fechar",
    "ciclo": 22,
    "nivel": "INFO",
-   "msg": "Ciclo 22 fechado · 7 candidaturas novas, 2 prioridade(s), 109.0 ms"
+   "msg": "Ciclo 22 fechado · 7 candidaturas novas, 2 prioridade(s), 69.8 ms"
   },
   {
-   "t": 3195,
+   "t": 2316,
    "etapa": "início",
    "ciclo": 23,
    "nivel": "INFO",
    "msg": "Ciclo 23/28 aberto · janela 06/12 · 12h–18h"
   },
   {
-   "t": 3199,
+   "t": 2319,
    "etapa": "captar",
    "ciclo": 23,
    "nivel": "INFO",
    "msg": "Captação: 7 registros (Página de carreiras 5, Drive das lojas 2)"
   },
   {
-   "t": 3204,
+   "t": 2324,
    "etapa": "extrair",
    "ciclo": 23,
    "nivel": "INFO",
    "msg": "Extração: 7 currículos lidos (2 por OCR) · perfil cego: 11 dado(s) pessoal(is) fora da nota (idade, gênero, estado civil, endereço, foto)"
   },
   {
-   "t": 3248,
+   "t": 2353,
    "etapa": "deduplicar",
    "ciclo": 23,
    "nivel": "INFO",
    "msg": "Deduplicação: 6 candidatos novos, 0 mesclados (mesma pessoa por outro canal), 1 reentregas ignoradas"
   },
   {
-   "t": 3252,
+   "t": 2356,
    "etapa": "lgpd",
    "ciclo": 23,
    "nivel": "INFO",
    "msg": "LGPD: 0 pedido(s) de exclusão, 0 cadastro(s) vencido(s) anonimizado(s), 1 currículo(s) aguardando consentimento"
   },
   {
-   "t": 3274,
+   "t": 2369,
    "etapa": "triar",
    "ciclo": 23,
    "nivel": "INFO",
    "msg": "Triagem: A 1 · B 2 · C 2 (nota 0-100 com evidência por requisito e citação da vaga) · C vai para revisão humana, ninguém é reprovado pela IA"
   },
   {
-   "t": 3275,
+   "t": 2370,
    "etapa": "fechar",
    "ciclo": 23,
    "nivel": "INFO",
    "msg": "Alerta (simulado): 1 candidatura(s) prioridade para o RH decidir: Sérgio Dias Teixeira · Auxiliar de estoque (CD) (100)"
   },
   {
-   "t": 3276,
+   "t": 2371,
    "etapa": "fechar",
    "ciclo": 23,
    "nivel": "INFO",
-   "msg": "Ciclo 23 fechado · 6 candidaturas novas, 1 prioridade(s), 79.7 ms"
+   "msg": "Ciclo 23 fechado · 6 candidaturas novas, 1 prioridade(s), 53.2 ms"
   },
   {
-   "t": 3277,
+   "t": 2371,
    "etapa": "início",
    "ciclo": 24,
    "nivel": "INFO",
    "msg": "Ciclo 24/28 aberto · janela 06/12 · 18h–24h"
   },
   {
-   "t": 3282,
+   "t": 2374,
    "etapa": "captar",
    "ciclo": 24,
    "nivel": "INFO",
    "msg": "Captação: 9 registros (E-mail vagas@ 5, Página de carreiras 4)"
   },
   {
-   "t": 3287,
+   "t": 2380,
    "etapa": "extrair",
    "ciclo": 24,
    "nivel": "INFO",
    "msg": "Extração: 9 currículos lidos (0 por OCR) · perfil cego: 19 dado(s) pessoal(is) fora da nota (idade, gênero, estado civil, endereço, foto)"
   },
   {
-   "t": 3367,
+   "t": 2418,
    "etapa": "deduplicar",
    "ciclo": 24,
    "nivel": "INFO",
    "msg": "Deduplicação: 8 candidatos novos, 0 mesclados (mesma pessoa por outro canal), 1 reentregas ignoradas"
   },
   {
-   "t": 3399,
+   "t": 2444,
    "etapa": "triar",
    "ciclo": 24,
    "nivel": "INFO",
    "msg": "Triagem: A 1 · B 2 · C 5 (nota 0-100 com evidência por requisito e citação da vaga) · C vai para revisão humana, ninguém é reprovado pela IA"
   },
   {
-   "t": 3400,
+   "t": 2445,
    "etapa": "fechar",
    "ciclo": 24,
    "nivel": "INFO",
    "msg": "Alerta (simulado): 1 candidatura(s) prioridade para o RH decidir: Rafaela Ramos · Analista de e-commerce pleno (100)"
   },
   {
-   "t": 3401,
+   "t": 2446,
    "etapa": "fechar",
    "ciclo": 24,
    "nivel": "INFO",
-   "msg": "Ciclo 24 fechado · 8 candidaturas novas, 1 prioridade(s), 122.6 ms"
+   "msg": "Ciclo 24 fechado · 8 candidaturas novas, 1 prioridade(s), 73.2 ms"
   },
   {
-   "t": 3402,
+   "t": 2446,
    "etapa": "início",
    "ciclo": 25,
    "nivel": "INFO",
    "msg": "Ciclo 25/28 aberto · janela 07/12 · 00h–06h"
   },
   {
-   "t": 3407,
+   "t": 2450,
    "etapa": "captar",
    "ciclo": 25,
    "nivel": "INFO",
    "msg": "Captação: 3 registros (Página de carreiras 1, Drive das lojas 2)"
   },
   {
-   "t": 3409,
+   "t": 2452,
    "etapa": "extrair",
    "ciclo": 25,
    "nivel": "INFO",
    "msg": "Extração: 3 currículos lidos (2 por OCR, 1 com leitura a conferir) · perfil cego: 6 dado(s) pessoal(is) fora da nota (idade, gênero, estado civil, endereço, foto)"
   },
   {
-   "t": 3437,
+   "t": 2467,
    "etapa": "deduplicar",
    "ciclo": 25,
    "nivel": "INFO",
    "msg": "Deduplicação: 3 candidatos novos, 0 mesclados (mesma pessoa por outro canal), 0 reentregas ignoradas"
   },
   {
-   "t": 3442,
+   "t": 2470,
    "etapa": "lgpd",
    "ciclo": 25,
    "nivel": "INFO",
    "msg": "LGPD: 0 pedido(s) de exclusão, 0 cadastro(s) vencido(s) anonimizado(s), 1 currículo(s) aguardando consentimento"
   },
   {
-   "t": 3450,
+   "t": 2476,
    "etapa": "triar",
    "ciclo": 25,
    "nivel": "INFO",
    "msg": "Triagem: A 1 · B 0 · C 1 (nota 0-100 com evidência por requisito e citação da vaga) · C vai para revisão humana, ninguém é reprovado pela IA"
   },
   {
-   "t": 3450,
+   "t": 2477,
    "etapa": "fechar",
    "ciclo": 25,
    "nivel": "INFO",
    "msg": "Alerta (simulado): 1 candidatura(s) prioridade para o RH decidir: Sueli Nunes · Líder de loja (supervisor de turno) (100)"
   },
   {
-   "t": 3451,
+   "t": 2478,
    "etapa": "fechar",
    "ciclo": 25,
    "nivel": "INFO",
-   "msg": "Ciclo 25 fechado · 3 candidaturas novas, 1 prioridade(s), 47.7 ms"
+   "msg": "Ciclo 25 fechado · 3 candidaturas novas, 1 prioridade(s), 30.1 ms"
   },
   {
-   "t": 3452,
+   "t": 2478,
    "etapa": "início",
    "ciclo": 26,
    "nivel": "INFO",
    "msg": "Ciclo 26/28 aberto · janela 07/12 · 06h–12h"
   },
   {
-   "t": 3457,
+   "t": 2481,
    "etapa": "captar",
    "ciclo": 26,
    "nivel": "INFO",
    "msg": "Captação: 7 registros (E-mail vagas@ 3, Página de carreiras 4)"
   },
   {
-   "t": 3462,
+   "t": 2486,
    "etapa": "extrair",
    "ciclo": 26,
    "nivel": "INFO",
    "msg": "Extração: 7 currículos lidos (0 por OCR) · perfil cego: 8 dado(s) pessoal(is) fora da nota (idade, gênero, estado civil, endereço, foto)"
   },
   {
-   "t": 3530,
+   "t": 2516,
    "etapa": "deduplicar",
    "ciclo": 26,
    "nivel": "INFO",
    "msg": "Deduplicação: 4 candidatos novos, 3 mesclados (mesma pessoa por outro canal), 0 reentregas ignoradas, 1 currículo(s) atualizado(s)"
   },
   {
-   "t": 3551,
+   "t": 2532,
    "etapa": "triar",
    "ciclo": 26,
    "nivel": "INFO",
    "msg": "Triagem: A 2 · B 2 · C 2 (nota 0-100 com evidência por requisito e citação da vaga) · C vai para revisão humana, ninguém é reprovado pela IA"
   },
   {
-   "t": 3552,
+   "t": 2533,
    "etapa": "fechar",
    "ciclo": 26,
    "nivel": "INFO",
    "msg": "Alerta (simulado): 2 candidatura(s) prioridade para o RH decidir: Gustavo Ribeiro · Auxiliar de estoque (CD) (90), Sérgio Monteiro · Operador(a) de caixa (100)"
   },
   {
-   "t": 3553,
+   "t": 2534,
    "etapa": "fechar",
    "ciclo": 26,
    "nivel": "INFO",
-   "msg": "Ciclo 26 fechado · 5 candidaturas novas, 2 prioridade(s), 99.3 ms"
+   "msg": "Ciclo 26 fechado · 5 candidaturas novas, 2 prioridade(s), 54.1 ms"
   },
   {
-   "t": 3554,
+   "t": 2535,
    "etapa": "início",
    "ciclo": 27,
    "nivel": "INFO",
    "msg": "Ciclo 27/28 aberto · janela 07/12 · 12h–18h"
   },
   {
-   "t": 3559,
+   "t": 2538,
    "etapa": "captar",
    "ciclo": 27,
    "nivel": "INFO",
    "msg": "Captação: 3 registros (E-mail vagas@ 1, Drive das lojas 2)"
   },
   {
-   "t": 3561,
+   "t": 2540,
    "etapa": "extrair",
    "ciclo": 27,
    "nivel": "INFO",
    "msg": "Extração: 3 currículos lidos (2 por OCR) · perfil cego: 6 dado(s) pessoal(is) fora da nota (idade, gênero, estado civil, endereço, foto)"
   },
   {
-   "t": 3583,
+   "t": 2557,
    "etapa": "deduplicar",
    "ciclo": 27,
    "nivel": "INFO",
    "msg": "Deduplicação: 3 candidatos novos, 0 mesclados (mesma pessoa por outro canal), 0 reentregas ignoradas"
   },
   {
-   "t": 3596,
+   "t": 2567,
    "etapa": "triar",
    "ciclo": 27,
    "nivel": "INFO",
    "msg": "Triagem: A 1 · B 0 · C 2 (nota 0-100 com evidência por requisito e citação da vaga) · 1 vaga(s) sugerida(s) para currículo sem vaga · C vai para revisão humana, ninguém é reprovado pela IA"
   },
   {
-   "t": 3597,
+   "t": 2568,
    "etapa": "fechar",
    "ciclo": 27,
    "nivel": "INFO",
    "msg": "Alerta (simulado): 1 candidatura(s) prioridade para o RH decidir: Tatiane Rocha · Auxiliar de estoque (CD) (90)"
   },
   {
-   "t": 3598,
+   "t": 2569,
    "etapa": "fechar",
    "ciclo": 27,
    "nivel": "INFO",
-   "msg": "Ciclo 27 fechado · 3 candidaturas novas, 1 prioridade(s), 42.4 ms"
+   "msg": "Ciclo 27 fechado · 3 candidaturas novas, 1 prioridade(s), 32.6 ms"
   },
   {
-   "t": 3599,
+   "t": 2569,
    "etapa": "início",
    "ciclo": 28,
    "nivel": "INFO",
    "msg": "Ciclo 28/28 aberto · janela 07/12 · 18h–24h"
   },
   {
-   "t": 3604,
+   "t": 2573,
    "etapa": "captar",
    "ciclo": 28,
    "nivel": "INFO",
    "msg": "Captação: 9 registros (E-mail vagas@ 5, Página de carreiras 3, Drive das lojas 1)"
   },
   {
-   "t": 3609,
+   "t": 2578,
    "etapa": "extrair",
    "ciclo": 28,
    "nivel": "INFO",
    "msg": "Extração: 8 currículos lidos (1 por OCR) · perfil cego: 5 dado(s) pessoal(is) fora da nota (idade, gênero, estado civil, endereço, foto)"
   },
   {
-   "t": 3664,
+   "t": 2612,
    "etapa": "deduplicar",
    "ciclo": 28,
    "nivel": "INFO",
    "msg": "Deduplicação: 5 candidatos novos, 3 mesclados (mesma pessoa por outro canal), 1 reentregas ignoradas · 1 e-mail(s) sem currículo: pedido enviado"
   },
   {
-   "t": 3703,
+   "t": 2626,
    "etapa": "triar",
    "ciclo": 28,
    "nivel": "INFO",
    "msg": "Triagem: A 1 · B 1 · C 3 (nota 0-100 com evidência por requisito e citação da vaga) · C vai para revisão humana, ninguém é reprovado pela IA"
   },
   {
-   "t": 3703,
+   "t": 2626,
    "etapa": "fechar",
    "ciclo": 28,
    "nivel": "INFO",
    "msg": "Alerta (simulado): 1 candidatura(s) prioridade para o RH decidir: Marcelo Teixeira Oliveira · Analista de e-commerce pleno (91)"
   },
   {
-   "t": 3705,
+   "t": 2627,
    "etapa": "fechar",
    "ciclo": 28,
    "nivel": "INFO",
-   "msg": "Ciclo 28 fechado · 5 candidaturas novas, 1 prioridade(s), 104.2 ms"
+   "msg": "Ciclo 28 fechado · 5 candidaturas novas, 1 prioridade(s), 56.5 ms"
   },
   {
-   "t": 4025,
+   "t": 2961,
    "etapa": "relatorios",
    "ciclo": null,
    "nivel": "INFO",
    "msg": "Relatórios diário e semanal gerados (HTML + PDF) · e-mail para rh@sabia.exemplo: simulado"
   },
   {
-   "t": 4153,
+   "t": 3106,
    "etapa": "avaliacao",
    "ciclo": null,
    "nivel": "INFO",
    "msg": "Avaliação automática: 32/32 casos · gate aprovado"
   },
   {
-   "t": 4279,
+   "t": 3237,
    "etapa": "início",
    "ciclo": null,
    "nivel": "INFO",
